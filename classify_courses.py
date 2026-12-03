@@ -4,7 +4,7 @@ Rules:
   * 100+ level course → HS credits = quarter_credits / 5
   * Sub-100 level course → flagged for Fresh Start (Open Doors) discussion; HS value left null
   * Variable-credit courses (e.g. ABE20) → HS min/max
-Credit types follow WA SBE 24-credit framework (subdivided per James's spec).
+Credit types follow WA SBE 24-credit framework (subdivided per the Director of Research and Assessment's spec).
 
 CLI:
   python classify_courses.py                  # reclassify the merged dataset in place
@@ -21,7 +21,7 @@ SRC = Path("ctc-courses-classified.json")  # merged dataset (default)
 OUT = Path("ctc-courses-classified.json")
 
 # ----- Credit type taxonomy -----
-# Per WA SBE + James's clarifications.
+# Per WA SBE + the Director of Research and Assessment's clarifications.
 TYPES = [
     "ELA",
     "Math",

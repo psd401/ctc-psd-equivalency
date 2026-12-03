@@ -27,5 +27,5 @@ CTC↔PSD course-equivalency pipeline (Python). Scrapes 6 WA community/technical
 - Platform parsers under `parsers/` (Coursedog / Acalog / SmartCatalog / Drupal).
 
 ## Workflow
-- James does manual review, then hands back classification overrides via files (e.g. `prefix-decisions.txt`). Apply those as authoritative.
+- The Director of Research and Assessment does manual review, then hands back classification overrides via files (e.g. `prefix-decisions.txt`). Apply those as authoritative.
 - Discuss/confirm before building; he approves in #.# numbered points.
