@@ -17,7 +17,7 @@ DATA = HERE / "ctc-courses-classified.json"
 OUT_DEC = HERE / "ctc-psd-decisions.html"
 OUT_PUB = HERE / "ctc-psd-equivalency.html"
 
-# Set this once James deploys the Apps Script Web App. Until then the HTML
+# Set this once the Director of Research and Assessment deploys the Apps Script Web App. Until then the HTML
 # still works — it just shows "Decisions backend not configured" instead of
 # attempting fetches.
 APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzWhXfKmN7ryC8wiPXypvHmChGvQ9LdCKPDu6EolyNODNARsdfF41wpG_9GF2cdWWIJ/exec"
