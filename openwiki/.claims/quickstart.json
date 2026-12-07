@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:12a31a788a00525d8f14dc393079ee5bfdb0eb1e4aba707bd8096c8748ecba06",
+  "claims": [
+    {
+      "id": "claim_c36fca117b7040d094fb2d0fa75edf04",
+      "statement": "The repository is a flat set of Python scripts and shell wrappers with no package manifest and no test suite; no test files exist in the checkout, and validate_dataset.py is the quality gate.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L48-L52",
+          "version": "repo-lines-v1:sha256:8af80624d20cda5c0650fe59443e6d35f5f8182cfe8b245665def03b644619ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUzZmIyNDkxNmFhOTlkNmQ1N2IxMjY3MzVkNWNkM2U0YmQ5ZWU2ZDA0ZTdhMWFjNWJhMTkyM2E0ZDExMmEwZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGE2NjA1YmQ3YzZkMDEwOGJhNTI1MjY2YTc3ZWM4YTY2NzJiMzUxYWQ2NmJmOTc4Yjc1MDE0MGE5NGViYTM2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjhkN2M3OTU0NzA1NDk1OGI2YTBmOGQ0YjhhMmYyMjExYzZlYzA1Mzc0OTYzYjQ1N2JhNjdjODQ3NWM1NmY5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDcxNTkzZTRlYzE5N2U4MDhhMDg2Y2VjOTRkMmFjMGZkMTU4NzQwYmQzMzA1MWEyZWEyMGNjZDliNjFmMGMyMSJ9"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L1-L26",
+          "version": "repo-lines-v1:sha256:d6f216a3afa9e87fde737ffbe1269797ad59b18f51716c985312a3387424be6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjlkNzBkY2QxYzU2MmUyNDA0ZTU4ODVlMTI1N2Y0M2RhZDI4NjYyYThiNzkwNjE4OTU5MmM3YzViM2Q0Zjg1NzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MzI2ZGIxNzQzZmFmZTQzM2QzZTIyNWMxM2U3N2M3MzA3Njg0NzNjMDU4Mzk0N2JjMWNjZmQwYWM4NWU2ZTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijg2ZmQyYThkNmNkMGYwZmQxNmQzMjg0YzM1N2U3MzMwZmUwMjM4MDg3YTA4OTcwZjUzYjIxNGIxZjEyZGRjZTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7df4e1717de6478c98271e2f589091bd",
+      "statement": "The parser registry maps Tacoma (tcc) to the live Coursedog parser as of 2026-09-02, keeps tcc-pdf for reproducing older scrapes from archived PDF text, maps Olympic, Green River and Pierce to the Acalog parser, Clover Park to SmartCatalog, and Bates to Drupal.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/__init__.py#L7-L21",
+          "version": "repo-lines-v1:sha256:f2ce7ebe6d967d1ac0e07213e789de95f323775291dcf046d87d4f5bad7415e6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkMGFkMmJlOGYxNjZjZTIyNDJhYTdkZjBiNDA3ODRkZTE5NDQxMzQ1NWIwZDdkNTNjNDMyZGNhZWYxN2E4ZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY0ZDI5NjM1NmNkNjgwMTNiNjA5NTNlMTgxOGE0M2IzZTdiY2E5OWM0ODM5YTY2YjkwNTZiMTY5M2I4MThjNDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjMmIzNTcwMzQ3M2IwMzc3NGQzMDdmYTZkYWYzOTliNGIyZDAxOTZjY2NkNWI1MTA0MjI1MWZmZWFmYWRlYmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e93b55e9242c46028349be0202eb0443",
+      "statement": "build_dataset.py INSTITUTIONS enables all six colleges (tcc, olympic, greenriver, pierce, cloverpark, bates), each bound to the parser registry key that matches its platform, so Tacoma is read live from Coursedog in the default run.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L31-L130",
+          "version": "repo-lines-v1:sha256:adc1cc8682d5162187f454fe587e39424c874d072ad099db57f24cccb4727559:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAwLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiJhOGQ0NDA5MGEyY2YyNGJiYjg1MzBhZWUwNWM3OThjZTdjZjlmNDc1Yjk2NjliZjI1YmM5YzhkMDQwZDUwYWZhIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI0MTJjYTM0NWNjZjc1YmY5YzA4MDZiY2U2OTViZThkZTgwOGI3OTk4NDI1MWE3YTU0ZDIwMmNmNjEwMWRkNDUxIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI1Y2EyODE4NDBkYzhmYWRmYzg4YjkzYzA0YzQ0NzlmYWQzZTBhYzM1ZWY0NWQyYjc2NzdjNGY5ZGE1NjkzYzgzIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiI2MTMxNDdkNDg3OGY2ODU3ZTk3OGYxZGUxOWMwMWI5NjBlMWMyYmIzMDFiOWY1NDBjZDRhMDg0MmZkMzk0MGNjIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_6bfdea09273b4326a37bf01c2ea6c25f",
+      "statement": "A scrape that yields fewer records than COLLAPSE_THRESHOLD times the prior on-disk count raises an error and refuses to overwrite that college's file; FORCE_SCRAPE=1 sets the threshold to zero to allow a real drop.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L133-L163",
+          "version": "repo-lines-v1:sha256:3880d78b05e55079b219113974f63456eb7cd95afcf6c63c47701df399d470d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ODU1OGUxYzA4NzlhMDdmMDQ5NTdjMGVlYmM1MTQ5YjhjMzgyYzQ4OWRkN2Y5YmMxOWM5NTg5OWZkYmVmMzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhNmY4NmE0MDY4MGYxY2Q3MWE3NDM1ZWU4N2ZjNjA3N2JmMmUwY2Y0ZmRiZTRhYmM4MjRlNjhlZmViMDczZTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_91eb5a772db549e795e6aa0cd4b63a9b",
+      "statement": "build_dataset.py always merges per-college outputs and then re-runs classify_courses.py over the merged dataset, so rules added since a college was last scraped still apply, and any failed institution makes the run exit non-zero after the merge.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L197-L229",
+          "version": "repo-lines-v1:sha256:3eebefc0592bd2e2e6d7e80216f57962085cf297cf76745736051413e373fbd4:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxNzUyMTUzNmQxMDcwMmVkNjljZDAyNDRiOTI2NDkwYmU5YjQ2ZjdhZmQwYWQyMjE0YmM5Mjk5MDUwYzgyYjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYTIwODU4YWY2NDI0N2FhNDdmMzFkMWUwMDQ0ZjcxMDc1NmJkMjc0Y2Y1MmYwODk3ZjgxNTU3YzU1MjViZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc0Y2Y4MDg0ZGUyYmIzOGRkZjdmNWE5NDYxOTQzYzBiYjY0NzE2OGI1ZmNjMmEwNjhiMzNlZWVkYzcxMWU4MTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNDEzNDBjYzIzOWExNTljZTliNjAyMmU5ZjYzMjI4MzJlMmVhZDc2Y2FlOWU0NzU0ZDIxMGViOGZiNmQ1ZTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_da455af3b7ce426da5d20180a235ae0a",
+      "statement": "validate_dataset.py runs ten ordered checks (shape, coverage, credits, common courses, flags, derived credits, types, CCN consistency, classification freshness, catalog year); errors block a deploy, warnings are advisory unless --strict is used.",
+      "evidence": [
+        {
+          "resource": "repo://validate_dataset.py#L321-L363",
+          "version": "repo-lines-v1:sha256:4943c80bd9d8c1e0222388a5fd115e6fdcca3f4a09e599b861afa6172cb36963:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhmOTA3MzM3YWNkOTlmNDAzNjk3NDc1YTZmYWZkZGQyNjgyNzJhODRkMTRlOTdhMDkyYTg0NjA5MTU1NmYyZTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4ZTk5MjMyY2QzYTMwOWY1MGNiZDZmNjYyMTI3ZWVhYWZjZTFmNzM2MjkyZGVmYjExM2Q5ODFhMjBjN2Q4NTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg3OGMzNWU1NzAwYjczZjViNTQ2ZjNjZWUzZjhiZGQyODUzZTZjMmY1ODkwMDdkNDVhZjRjNTJjMTg4YWE2OTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0db80e939e154a2690190513c7553431",
+      "statement": "The validator's classification-freshness check re-runs classify() over every stored record and reports stale classifications, because merged records can carry superseded rules while still being well-formed.",
+      "evidence": [
+        {
+          "resource": "repo://validate_dataset.py#L254-L304",
+          "version": "repo-lines-v1:sha256:e8541cc1c32bd95d935636550dff5064739a43141108f84676872191d27a9591:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1YWQ4MzUyYmQ3NzEwYjNmZTlhZDlhMzI4YWU2YjBkNDQzNTc2MzNlMTk0NGNhNzUxMjI5M2NkOTBmMzM1NDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmNzVkZTFjMjVmZDQzOTA0NmUyZjkwZDQ1ZjI2Zjc0OTUyZDcwNzE0ZjQwYTY1ZDNhZmNlNmU1ODgzOGI4MmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5OGIwNjNkOWI0N2U2NTM3OTYyNTU3MmNjZTE5NzY2OWQ1NzY3ZTEyYzE4YmUwNzU2NTJiOGNkOTgxY2U4ZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY4NjEzN2YzNmM1ZDc4ZGU5YTFkZTNhYWFhYzAyZmUxYWM4ZmVjMzA5N2EwN2FhN2UwZjJlMDRiMDdkNmYxNmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_983b2e4cf38c475286aaa876a01195f6",
+      "statement": "deploy.sh rebuilds the public HTML, gates publishing on validate_dataset.py unless SKIP_VALIDATE=1 is set, and stages only the public viewer (as docs/index.html) and its JSON sidecar; the decider tool is intentionally not deployed.",
+      "evidence": [
+        {
+          "resource": "repo://deploy.sh#L14-L49",
+          "version": "repo-lines-v1:sha256:e6ccd255844717650aadcaeb2af03d2b3b73b7553cf45d6c66731556426aaf4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg4ZmM2MzM2NjdkMDMwMDczMWJkZDg0NDcyZGM0MjRlMWY5YzY0MTc1ZWEyYmFkYjY2NjQ3MmQ5MWFlYjRlZmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiZmEyZTE3YmU3NDk5OTQwYmU1ZjJlNjk4MzkxZmVhNzI3ZmIxODYyN2IzMzhiY2NmMGMzNmUzNjMyMjMyY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFhYTYxYmNmMjA3NDc0MGFiNTA2NzU5ODAyMjRlNzhhMDFmNjNmMmQxNzE4NWY0ZDNjMWM5ZDNmYzZkMTJmNDkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3MGEyZjBlNmM2YjdiMzFmOGZlZjUxNmRmY2ZkMTU0NDFkOGRjMzczYWY1NWM1YjI0OTA5NWEzYWJlOTg1YzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a2442a1667a245e9a82feb2081da3465",
+      "statement": "Derived Pierce credits must carry the DERIVED credit review flag; the validator errors if a flagged record has no credit value, so a derived value with the flag stripped is treated as a failure.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py",
+          "version": "repo-file-v1:sha256:abaf26b307b2f95c7f0d22c00ebb917b608a43976798b665ff516a9b4f935397"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L194-L212",
+          "version": "repo-lines-v1:sha256:115c63188aab8e54b100006b93b0a05830d4cd9cb507617525b1ba32c60d27d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzNTdkZWQ2ZmM2ZDE1OWYzN2VjYjkzNTA3NjBlZjVmZDkzNmMzOGY2NzY4NzRiNTdhMjQzZmQ3YWJhN2JlMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZjk3MzZjNmVjMTRlZmNmNThmYzNjNjYxOTEwZDBhYTZhMDE4ZmFjMzFjMjIxNjc0OTg4NGM2MDk5OWFmMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkNmNmYjZhMjdhOWE2NjJmNzFkMDJiZjlkZWE1Zjc5YTZlOWNlNTZiYzVmOGI3ZGM0YTQ0ZjUwYmZhZGY4NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjNzkxNWVjODBkMTY4OWU0Zjk1Y2Y2ZjIzYzg4YjYyMDMzMzY0ZDViM2ExNDVmNDA3Y2ViMjMzOWMzMGFlMTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1c6af3e694124989a4a9853713e1ef43",
+      "statement": "hs_credits is credits_total divided by 5, and five of six colleges publish a credit figure while Pierce publishes only contact hours and has its credits derived from lecture/10 + lab/20 + clinical/30.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L38-L46",
+          "version": "repo-lines-v1:sha256:f4de8aec8c487afcccd71a30c0e1286f867e36c09ea54c178989dd99bcddb124:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTZkYzhiNWExZjY3MTg5NjAzZWU4Y2FhYzU2N2M0ZTVhNzNmNTczNDk4ZTYyNzc2OGY0N2MyODE4NzllY2FmZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTI2NDBmNDJjNzY3YWYzMGY5NTBhNDU1MjU4YmNlYTI4MDYxYzRmNTRmMGM3NDI5ZTZjZjljOTFhNGE3YmRiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGRhNmE0YjVjNDRiNGRmYTUxNTYyY2Q3N2Y2OTI2ZDExMGNhY2JiNzRkOGM4ODk0MTVlNWJiZmZlZmNiZDNiMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTIwNDk0MTA5MzJhN2I5NzhhNDBkZmU2MWIzMWI0ZjQ2MWE4MWExNjFhZTI0NzdmZWEwMjUyYTkzYzkzNzE2ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5ab47197dc5e4c9c865e1b33b2ed217b",
+      "statement": "The decider tool is generated by build_html.py and posts decisions to an Apps Script URL (APPS_SCRIPT_URL, postDecision), while the public viewer is the only output copied into docs/ for GitHub Pages.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L23-L23",
+          "version": "repo-lines-v1:sha256:2fb46c94d0da8db0829613059695618bfa672205d16895efd310705f5c95ad04:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZiNDZjOTRkMGRhOGRiMDgyOTYxMzA1OTY5NTYxOGJmYTY3MjIwNWQxNjg5NWVmZDMxMDcwNWY1Yzk1YWQwNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZiNDZjOTRkMGRhOGRiMDgyOTYxMzA1OTY5NTYxOGJmYTY3MjIwNWQxNjg5NWVmZDMxMDcwNWY1Yzk1YWQwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWVmNzBkODU1YWI4MzQxNTMxYTNlYWVkMmI4ZDZhNTg5NDZkNGU4NTMzZmNkOTllYjI4YjM5ZjkwZTc0NDVlYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDVkMmUxNmViODE1N2EzOTgxM2U0ZDJlYjE1NzFkM2ZkNmVjNjI0ZTgxMWIyMmYzMzk4ODlhZWI5OGIyYTE3ZCJ9"
+        },
+        {
+          "resource": "repo://deploy.sh#L41-L49",
+          "version": "repo-lines-v1:sha256:c67e6e2805a62cfc2f5cb521c797ba57a70a61f1440cc7b3dd6f774216d45711:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ1ZjMxZWRlZGZhMzA3MjhlOTE2ZmRkNWMyMGIxNTkxMzhmNmQ0YTRkMzhlNzdjODY2NzQ2YjhjOTRmYTE1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGJmYTJlMTdiZTc0OTk5NDBiZTVmMmU2OTgzOTFmZWE3MjdmYjE4NjI3YjMzOGJjY2YwYzM2ZTM2MzIyMzJjZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGFlN2ZjNGRmMDQ4MjRjMDBhNTVlYzg4Y2Q3Y2FlMjljNWYwYTExNTM3MTNkYmNkNGI3NWFhYTk0MTA2YzcyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzcwYTJmMGU2YzZiN2IzMWY4ZmVmNTE2ZGZjZmQxNTQ0MWQ4ZGMzNzNhZjU1YzViMjQ5MDk1YTNhYmU5ODVjOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a639fe21cbd741a9a1fdda0e076ef7af",
+      "statement": "The .openwikiignore file excludes audit artifacts, the decisions_setup/ runbook, the decider HTML, the audit and normalization scripts, catalogs, archives and generated datasets from this wiki.",
+      "evidence": [
+        {
+          "resource": "repo://.openwikiignore#L1-L31",
+          "version": "repo-lines-v1:sha256:6ca37a2aaec69d63e4b7c16fb821f7c8e57903ed94fface0930ba0df28e3f075:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgzYWRkYjI2N2IxOTRiNTZlMTU1M2YxM2Y4ZjA0YmQ5M2M3NzA2YzRkMWFhNjc2ZWU3MDhhNWJhYTkwYTQ1NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY4ZTk1YjYxN2EyN2QxZDNlMGY1OTVlYTcyNzY0MGJlYTY5NjY3ZmFiNjA5MzU2MTQwNmI0NWYxMWY5YWViNmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6aac0d8a24f7410fa8aaa0ede161f2ee",
+      "statement": "apply_audit_decisions.py, cleanup_elective.py, normalize_ccn_decisions.py and decisions_setup/ are referenced by README and PIPELINE but are not present in this checkout.",
+      "evidence": [
+        {
+          "resource": "repo://.openwikiignore#L8-L15",
+          "version": "repo-lines-v1:sha256:5313989446c0c6a09996f36588112f0c60b6eff1f381817c956a14a8da5ce857:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGE5MTliN2RiNTRjZDRlYmIwYWFhMzMwYjcyNTViZjBjYjNjMzE3OGUxZjI1ODEyNzc2MGVhMzIzMmUyMzA5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzlkZGNkYjI5ZWJjNGRjODQ5NTRkZTVkY2MwNzUwN2UwZGUxY2JiNzZlZmJmMjg5ZjRlOWFkN2I1ZDdhMWI4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjUzM2IzYzAwOGVmZDgyNDE2Yzg2MDFkODFhYmNkYWFjOWFjODIzMmUxMmI2ZjE1NmYxYmM3YTI4MjhmMGExYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzk1NWJjNmE1OWFhZDFjNDU1MTNiZWJmNWQyZDVjZGMyNjI3NTVkOWIyZWEyMTc2NDE3MjAwOWQ3OWE3MGQ5OCJ9"
+        },
+        {
+          "resource": "repo://README.md#L93-L95",
+          "version": "repo-lines-v1:sha256:d05d0853457293cc1ee7b7a2bd893c500525cd6790a5e35b20384c059502b102:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTEzMjA3NmM3NjI2OWMzMGRkNDE0YTMyZjI4NWEyNDZiMzVjZGUxM2ExM2JlNzllYTI1MDdkZTE3ZGZmYWMyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDRhZTk1MmU2MzNmMzE0ZGJjZmY1MmE4MGZmNGE0ZjgyYzJhZGQxNzIwODMyMTM4NWYzYTEzOTU0YjhmOGNhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmJhZTFlMzJiYjc1MjRlZDNjMTBlNDI2MjhmY2IzZTI1MDAzMjJlNmUwM2U4MmVhYTRlYzcyMjA0MmY2NTdmMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzhjYjQzMDc5ZWE4ZTkzYjgyZDc1MTgyZThkZDc0MjdkYTI0ZmFiZDVlODExYmJjODI1OGJiMmQ3MTNhODVjYyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}

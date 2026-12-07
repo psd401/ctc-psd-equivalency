@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:86a870030bf8db9a4e5378fd61e7a26e83e850b23414224e4dff82954aee2a74",
+  "claims": [
+    {
+      "id": "claim_6a58c508472e45fdbaa72d6e273f9080",
+      "statement": "The PARSERS registry maps tcc to coursedog.parse, tcc-pdf to tcc.parse, olympic, greenriver and pierce to acalog.parse, cloverpark to smartcatalog.parse, and bates to drupal.parse.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/__init__.py#L9-L22",
+          "version": "repo-lines-v1:sha256:a2b5f4e1a7c41c3ef87ba1055bbe34d4cc012eacbd28439208d6699dc2fa8cbc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2ZWI5NDJkOTJhZjMwMmUwMjEyMTZkYjRiMWFkNmQzYzgzYzNiYmZkNTczOThjNDBlY2U5NTc2MmNjMzIzMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjZTNiYzFlMTM5ZDc5MGNiZDU4MTBkMDc4ODgzMmEwMzRhN2QzN2I3MTE3N2I2NjNjNjc5ODQ5YzRlMWFkN2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_24c9fd8422c443298f529eee69beda01",
+      "statement": "build_dataset.run_one resolves each institution's parser by its configured registry key in PARSERS and calls it with that institution's config; an unregistered key is logged and the institution is skipped.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L140-L147",
+          "version": "repo-lines-v1:sha256:70dea7030ed40afaba60d61cd37582de02f65ac07a808e37096cbf431b62ef8e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUzNWJhMGQzNjI2YWU5OTc0NjQxNzc5ODM4NjRiYmY5ZTdjMGZlZWI2MGE4YWVjNjI1Yjc3MDdiMjE4MmY4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY2Y2ExMDgyY2E4ZmRkNTA0ODZlNzljNzhjZWYyMjgzZjUxZTBkMmE3OTIxYjEzYTMzOTRmYTdlNjZkMzk0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2UxZDk2NzcyZWIxMjZmMTlkZDhmMTk2NjFjNWFhY2Q3YmU4NTgxYjYyOWZmNDg0OTBiZjY5MGU2YWI0YTkwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2NkYzFhYzU4YmJhMTE3ZTk2MzVmZWM0OTgyMzA4NzFkZTgxOGVkYzRlZmM1MDQ2ZTc5YjQwNTk0YzM1MzhkYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_524c933b8f70421ba86549364ed485cb",
+      "statement": "Every parser module exposes parse(config) returning an iterator of course records built with base.make_record, which normalizes the code, derives is_common_course and common_code, decodes entities, and defaults uploaded_at to the current date.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L225-L233",
+          "version": "repo-lines-v1:sha256:13433b6fbc1216c54f1411e335b5a47b664a1bbd8d5821357a0f8aba4afde300:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODJlZDNjZGE5MDBlMjBmOWE5YmZlOWRmNjdiNGZmYzA4ZmI2NzAyMmY1NWY1YjE3NmFmODI2ODMyNDYxNmJjZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY1OGM2ODUxNDBkNTFkMjIzZGNhYmJjYmY0M2UzMGRmNzNhZjBjNzVkNWJhZWFiNmMyMWY5NGNiNzM5NzkxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGZiZDAwOTMxNGJjMjcwODQxNjczNGEwMmFlNWZmMzlhMWU0OGEwNTBiZTkxZjQzYjJmYWE5MjAwMmM2MmJmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWZkMzdjY2EyZDZhODA2ZGQ3MWU1OGQ1NzUzZmM0NjZiYmQ0NDYxYzFiYmU0OTBkOGYzODkzYzhkMWQ0YmY4ZSJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L220-L251",
+          "version": "repo-lines-v1:sha256:f5aa8b97e5902800dbf79a2fe6de94902bec5b846bfe710d58a11883073ef113:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkNmFkMTAwZjQwM2QwOGIzY2QwYzUwMGY1MjM0Zjc0ZWZjOTEwY2Y0ZTE0MDc1ZTk5YWRmNzI0NTk2MDZjNDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjljMGRlODU3MGE3YWJiNDdmNTM3MmQxOWJjMzg1NTBmMWE2MWJiOGFlNzc5N2MxYjhlYzYxODQxZmFmNWZiYTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkYzNiYzQ5YzQ3NzZkNDdjNDE0MmQxMDdmMmM5MjgyMDdkNjYxY2E3ZDlmNThmOWM5NDhiZjBmMGY4OGZiZjAifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L287-L290",
+          "version": "repo-lines-v1:sha256:eae0cca854ca7264c53f6717b662b3a3defed2ccb97c333ff803fa0fde45cd81:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODJlZDNjZGE5MDBlMjBmOWE5YmZlOWRmNjdiNGZmYzA4ZmI2NzAyMmY1NWY1YjE3NmFmODI2ODMyNDYxNmJjZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGZkMzRlZDM1MzE1ZWMxYzI4MTJiMjZjZTI4YmNlYjkzMjNkNmVkNDNjOWQ4NTYzYzVhNmQyNzQ5MzRiYTM2MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ExMzVjYWFmYjczMjc4OTVmYmY1Yzc1YjVjNjAwZGU0ZjA3M2UyMjliODkyYTkwMmEyNzdiZWJjOGRkMGNiYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTczZDg0MGYyYTg0MjM3MDAxMjZmYzUxYWI4OTIxMWYyNjZlNmU3MjJjZDU1ZjEyMDAxYmNlYmMwOGNkZGZmNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0cb7a2d6d0b64b5ebd61799284650e0c",
+      "statement": "No INSTITUTIONS entry selects the tcc-pdf registry key; the legacy tcc.parse path reads a pre-extracted column-wise text file and is kept only to reproduce older archived scrapes, not for live TCC data.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L31-L53",
+          "version": "repo-lines-v1:sha256:29be304bec919ff8df15761a993d0089ddccca453fe50d94ee7f154f0cf00210:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4ZDQ0MDkwYTJjZjI0YmJiODUzMGFlZTA1Yzc5OGNlN2NmOWY0NzViOTY2OWJmMjViYzljOGQwNDBkNTBhZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjYTI4MTg0MGRjOGZhZGZjODhiOTNjMDRjNDQ3OWZhZDNlMGFjMzVlZjQ1ZDJiNzY3N2M0ZjlkYTU2OTNjODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxYjU1Mjg2MzI0YjI4OTdiZDQ5NmZjOTczZWI0ZmM4MjFjOThjNmM5MTcwOTI2Nzc3ODAzZGQyNjVlYmIwMDEifQ"
+        },
+        {
+          "resource": "repo://parsers/__init__.py#L10-L16",
+          "version": "repo-lines-v1:sha256:527c3bc60f9ac003c5bddb7d0e90f774dc13d9d47b3ca587128171d59a6f5a6a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTM4MjAxYTJiZGFjZTJmZDEwN2M3MGIxZTkyOGNhZTEwYmIyMzkxNGI5M2VjZTI2ZjBhNTgzNTNlYWJjZjE0NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjRkNGQyYTI3NzY5OTQwMWM1MTlkY2YxNDU5MGRjNDFkOWZhMDc4NzU2YzM3OTNlZjI2YzYxODRlNThmY2Y1YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzZkYjE0NGM2MGI1YWUxODQ2M2Y0YWQ5YTMxMmJkOTVjZDNlNjRmNTNiZTk5OWNjNjgyNjcwNmJmMGY2MmEwZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA2MjVlNTU2YjhiNjMzODViZjU2ZjVkNmJmMzI3M2RlZWU2ODkwM2FiZGNjM2FlNDRmZjNkN2E1MzdhZDNiYSJ9"
+        },
+        {
+          "resource": "repo://parsers/tcc.py#L1-L14",
+          "version": "repo-lines-v1:sha256:23d0bb355de9bdd568e5e2d1137cc11177c1855fdf8aac789e5726c7427d46eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxNTNmZjlmZmJjNjk4NzQyYTE5ZTU5Yzk4MTJlMWMyNGQ3YTU5OTAxZWFmMzQ2ODgzZDU2YzA3ZGRiNjk1NDkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzMDNlY2RkNGE0ZDEwZjE5YzczZmQ0MmZkMTI0MzdmZDMzNTRhODI2ODE2MDVkYTUyNTVhOTdhMzkwNjhkYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU2MDFlOTBjZmJiMzllNDJkZWFiYjdkZTVkZDMxMDk3ZjgzNTdhMzI1ZGQ5NWQyMjIxM2MxNmQyNzNkMWEzNmYifQ"
+        },
+        {
+          "resource": "repo://parsers/tcc.py#L158-L171",
+          "version": "repo-lines-v1:sha256:90d90d8eff39e9615f93e9af28ae0d73860607d38897677f5a38daa92660bea5:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyZWQzY2RhOTAwZTIwZjlhOWJmZTlkZjY3YjRmZmMwOGZiNjcwMjJmNTVmNWIxNzZhZjgyNjgzMjQ2MTZiY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3MDQ2ZmEzMzUzMTA1NWEwOGQwZTc2YzU1NzkwYWRmZjI4YzJiM2NmMTA5MjFhMzQ1OWRmNTBkYmI2OWM3NDQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhjYzRhN2QxY2M3OTZhYmEzZTQ2NzIzMzI3ZjUxN2U5ZjgxMTk4MmQyNTBmMDcwMjk4NmU0YjU3NjRhZDk1ODkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4f3948d8e48c4ad5838fd5437b8850ca",
+      "statement": "The Coursedog parser reads TCC's catalog live from the Coursedog search API, keeps only Active courses, and requires Origin and Referer headers matching the catalog host; HTTP failures raise CoursedogError with a hint about stale catalog_id or rejected headers.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/coursedog.py#L310-L313",
+          "version": "repo-lines-v1:sha256:9ef4499f5270880a02de5e70ea52f0b8f3e4a40483683e5c63355f6a6aedc886:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODc1OGI2MThkNzdkZTFjYjczZjhhYzQwYmUxMjk4YWI0Y2UyYWM3NzBkODBmMmFmNTIwMmQzOTcwZmJhYWU5MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjYzZjQ5M2ZlOGIzNDRkZDBhNGFmMTJiMjdjMTAxZGUwZWI1YzgwYzQ5NjAzZDViMzQxOWExZDAxM2YxODc2NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzMyNTdmOWFkNDgzMDJhYTEyZjVkODA5OWE4YjM5MGJlN2UxYWJhOTgwNmZjNGM4YmU0MmFhZjk5YTUyNGUzNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTViZWRmNGZiMDNlMTFhMjZjOTQzNDQ4ZTc0MTRlYjUyMjgyYjUyNWJhNjdiOTk0ODVhZTBhYzgyNzMyMTAwZSJ9"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L69-L100",
+          "version": "repo-lines-v1:sha256:5edf4ffcfdcf5c6e5e0c9ba2ee900cfc02d85747f635954400e557f30b015d4f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyYzliODEyMTZiNDM4OWU0ZGQ2MDVhNGEwYjkwZjAwZGMyYzA5MWY2YjliZmFkZGMyMjE2YTJkNGMxMjY0NzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5Mzk3ZWExYjYwMmUzZTIwNzJmYzA4ZTg3MTEyYTRlZDcxYzJlNGYwODY1ZjQ5ZDg0MTk4ZDIxZGNjMDE1MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyZDczYjY4Mjg1Y2NkOWFlZjg1ZWRjMjI2MmMyMmU5YjY1YTVlMGUwODE3ZjFkMDUwZDU2MGQ4MDNiZDU1NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVlZWRkMWExYmFkNGIyNjI1YTlhY2I1ODE0YjdhMzZjNjljY2JlZjgyYmQwM2Q5YTBhMzRlOTUyODhkODkxODEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3fa49fa490d04180bc696f0a883cb64c",
+      "statement": "Coursedog credits come from the catalog's CSV export, joined to active courses by position, and the parser aborts with CoursedogError if the CSV row count differs from the active count or if any description's first 120 normalized characters differ.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/coursedog.py#L118-L153",
+          "version": "repo-lines-v1:sha256:ab2a9fcf341f78fc4b8b3854135c24c087e14d0812ad3643275a5deb27635e5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MzYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5NTE0ZDA3ODIxNGVkNDM5YmNlMzZiZjRjNjdmZjkwNDg5MGY0NzQwYmIwOTQ2ZTU2Y2VlOGY0MzI0MTcyNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE4YjBlOTFiMzFhZTUzMTRhYjZmN2UyMDhmZDlkMTRmNGZlMGYwOWUyNzgyYTBjMzYzYWYxNDVhZWVlODBjMzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhjZTM4ZTBmZTMxYWEyZDY1MjQ4ZWI4NGU0YWFiZmFjOTcwN2ZjYjI2NGViZTkzZmQzNGEwM2VjYmFkNjNhYTUifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L315-L340",
+          "version": "repo-lines-v1:sha256:0b862217724cff7a0ba43bef8d5bb3010ef9569619e97a9ba6617bcbad023e32:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmOWE2ODUyNjdlMWE5Y2Q3MjQzZTNlZmVmNzk5ZmNmMjcyYzM1OGQ5MGY0ZTQzMzkxZGIwNjM0OWI2N2VlNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlZjljNzZhMjBmZWZhYWRiZmRhYTlhZTdhMGEyMDNkNWZiZmEyNWUzMGVhZjZiZGE4OTlhMDU4ZjIwOGYyYWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjUwN2NiYmRjNDkwNjAxNjQzZTk2NjBhNzIwNjM5NWVmOGU5NzdmM2EyN2VlNWVkNjRiMjViYjY1MTYxYTRjMWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a2ff8cf2630c47e4a6e66a2995ba6f21",
+      "statement": "Coursedog credit resolution prefers the JSON creditHours (the only source of min/max ranges), then a prior-scrape range from credits_fallback_path only when its minimum equals the CSV figure, then the CSV's single figure.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/coursedog.py#L173-L189",
+          "version": "repo-lines-v1:sha256:3a866bc77a572a2d6b58cd7b18a8d73532a627ac0224923e551d7196a0d6126f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxNjJhYThlMWYzNmNlYjQ3OTI1ZDAwMWE5ODc3N2NiZTA4NzM4MGU3MGZlOGNjNWQ5OGYwNzU0YTM1MTI1OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzMTY4NTQwYzE1Y2YzNDQ3OGFkZDYyMTA3NWE4NWI1NzVkYTgzZDRmMzQ2M2E1NTdiMGMyNzc0MzRiNjU2OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlNDY4MTBjYjY3ZTQ3MjQ5ODFlOTI2MjIyMTZhMjg1ZGUzMWNlMDViNjUwODQ2OGEyMTNmOTY1NWEwMjhiZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyN2Q5OTc1MjlhNGUzYjZhYTFmMWI5ODFkNDBjMzNlMjcxMTUxNTU1MmJhNGQwMTlhNTlkZTJkMGQ2OWMzNmYifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L347-L364",
+          "version": "repo-lines-v1:sha256:12c0ccf53b51f3a74d644e89a73cd56e2e6ce0be549f5a2491cea286528e83fd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM0Y2Q0NTJkNTRhY2ZkYmUwOTQ1NmE2ZWMxMmI1NmI0ODBmZTlhMWI4OTJiNTAwNTA3ZmY4MDMwMDAwMDY4ZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5ZWEzZTBhY2Q5OWNjY2IyMjQ1YmFmNjZmNzYyYjRmY2VkY2FhNTMxOWE5ZWY5Zjg0NmRjMDgxNWIzNGQ1MmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjODVkZGM1YzYwZTA1OTAwYTBiYjM5MDgxMzBlYWVmNzQwYTdiMDZjMjQ2Y2VhMWNhM2Q3ZDYzY2E0MjAwNmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMjExYjk3NWVkYTkxNTEyMjVjMjVmYzY4MTQ0OWY4ZTI5ODEzMjc5YzdkMWUzM2E0MzA4MWZjMDMzZGZiYzcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ced9b6805ef847c6b72ec1369247eab4",
+      "statement": "The Coursedog catalog_id changes each catalog year and effective_date is sent as effectiveDatesRange to select the catalog edition, so both must be updated together when the catalog edition changes.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L32-L53",
+          "version": "repo-lines-v1:sha256:6eee1178295d6e1c1c5b590dafd5964f3daaa3f40d89ab0462273b1918b7bca1:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjYTVlZGQ5ODIyMzRlMzc4YTEzYjg2ZDU0NzQ2ZWFkMDZiYjhlNTU1MGJmOTBhZjljNDhhZDFmZmU4ZTJkZWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2MTM2YWUwYTFmOWYxYjFiZGExNzJkODRlZWQxNzYyYjhkOTgwNzc1MmM5N2I3NGU1NDliZmM4OTE0NWJiM2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxYjU1Mjg2MzI0YjI4OTdiZDQ5NmZjOTczZWI0ZmM4MjFjOThjNmM5MTcwOTI2Nzc3ODAzZGQyNjVlYmIwMDEifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L69-L81",
+          "version": "repo-lines-v1:sha256:c5e041e498bba49e8930a360225549b695d559d2e1b806334c93181f2ac340fe:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyYzliODEyMTZiNDM4OWU0ZGQ2MDVhNGEwYjkwZjAwZGMyYzA5MWY2YjliZmFkZGMyMjE2YTJkNGMxMjY0NzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBmYThmY2Y5MDEwZmVlYWNjNjNjM2NhYmRiYzJmZTgyZGRhNWEzMGQ0YTMxNWJmYmJjMTNhYzQzZTMwYzE1MzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEyZDczYjY4Mjg1Y2NkOWFlZjg1ZWRjMjI2MmMyMmU5YjY1YTVlMGUwODE3ZjFkMDUwZDU2MGQ4MDNiZDU1NGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA1YzcxZWIwN2U5Zjg5ZDJlNDVlYjUwNmY5NWZkYzFmMGJmNWU0NTBiOTczZGUzMTc1MWJkZjVhZTc1ODZlZGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_36da040a362d44d4895b79cc56334d97",
+      "statement": "Acalog _fetch raises ChallengeError when the response status is not 200 or the body is empty, because the catalog answers automated-looking clients with HTTP 202 and an empty body that urlopen does not reject.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L48-L69",
+          "version": "repo-lines-v1:sha256:ec33100a8cfdefde7d6503e0bdb323a3b631492f3e9925ab463a463ca1636cc4:eyJzZWxlY3RlZExpbmVDb3VudCI6MjIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyMTg3YWYxNzhlNmI1N2JmZDkxNjU4YTIzNzlkNzE1Mjk3NjQ5YzhiYjk0YTJiMzk0Njc2NzNjZTI0ZWJhZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyYTQyMTA5ZDkyMjcwMjljODAxMTliNTEzNGM0ZDE4YmFjMDliNGExYjE4MzgzMmY5ZGI0NDc0ZmEwNDY1NzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYxM2U1ODIzMDRmNTU0YmUxMjRhMmU3ZTQ0N2E4MzhkY2I0NGRiMjM2ZWE0NmFkNWYzNmNkNmZmYjk1ODNiNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU3ZTdiZmFmNDZmMWFkNzYyZWI3YmQ1YzVjZjI1M2UyNmU3OTE1M2VkY2U4MjQwOTZlZjliYTdmNGMyMjNiYzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2b2a640f48ef4653ac8642d49323fdf4",
+      "statement": "Acalog listing enumeration retries a challenged listing page up to three times with growing waits and raises ChallengeError if a page still cannot be fetched, so a challenge never ends pagination early and truncates the catalog.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L84-L134",
+          "version": "repo-lines-v1:sha256:f73852cae4bdd6d349d15aa0bae7ba4d66bf40be6a99a9af2b869e3f3e8e3181:eyJzZWxlY3RlZExpbmVDb3VudCI6NTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxZWMyZGQ3ZWVjNGVlOGRmMzQwNGQ5YTM0YWNjYjU5ZGM2ODk3ODNmM2JmYmUwOWM3OTgyODQxY2E2NzNiNjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczOTMwNDI0NjdlOTA5MzZjYWUzZGFhOGQ0MzUzZmM4M2I5MGVkMDg3MzY1OGJiMjljYmY2NGY4NzUyNzdkYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2MzY1NmYyNTVjOTNjZDgzMzNmOWYyZjIyYzc2MzE5N2FiMzc2NGY3MzEwZjlhYjNiODhjMWVlNGU3NDBmYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmZjc1ZTQxOTY4ZGU1YzVkNWJiNTJjOTEwZjYxM2I1MTNjYjFhOWQ3YmMwZjM3ZTlkZGEyOGVlOWQ4YjVmMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f47b112d316549d490b34b2df8c96dcf",
+      "statement": "During Acalog detail-page scraping, a page that stays challenged after three attempts is recorded as unparsed and the run continues; it does not abort, and the gap is reported through report_parse_coverage.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L240-L263",
+          "version": "repo-lines-v1:sha256:8176cb23a1d43ae7c62cd3c6af4b5a72a4dda5de7c87d94407a63267060e9c10:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxYTZiMjQwMWUyMzVkNGU5NzY3ZWRiN2E2ZDRkMWY3ZWUzNjFhNTc1ZjViMzg2ZWFlYTFlODkzYTgzNDhlZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2YWQwNTJjNDRiOTUzZjBkODMyODZhMmRkZGVjMjE4NWU3ZjE4OWRiMGU0ZjUwMmM2ZjA2ZjM0NzU4NDU0YTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVhZTg0ZGJjMTA5YTUwZWUyYzljODhiMTM5OGM2M2Q5MDQ5MjNiNzg2NzEzMmJkZjRlMDkzMmM4ZDZiMGRiMjQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFiOWUxZmU4NmQzYmNmNzZjNzM0NjYxY2VmMmQ1YmQ0MGY0ZTk4NjI4NDYyZTc1YjhhOGMzYzAwNDJmZjM0N2MifQ"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L287-L288",
+          "version": "repo-lines-v1:sha256:8eb8b5ca2002027e75d6f84ce326c3a326129cfd1d3e18fac0ae30bdfe5922ef:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhjMGFlZThmODcwOTdkNmM4ODRjZGEyZTQ2ZTE2MThjMjYwYWEzNzg1MDA0OTZiMzJjMTE5YTRhZGNjMWJiYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWIxZDk2Y2MwMzFhZWY2MTMzNzdjZjBmNjBjMzAyMjlkNTQxNmVkNmJhNDIzODhlMTNlZTVmMWIzMzM5Y2UwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_95764cc0e7914038b2cd10b63022eb8e",
+      "statement": "The Olympic, Green River and Pierce request_delay defaults to float(ACALOG_DELAY) with ACALOG_DELAY defaulting to 120 seconds, honoring the site's robots.txt crawl-delay; the parser's own default of 0.10 seconds applies only when a config omits request_delay.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L54-L98",
+          "version": "repo-lines-v1:sha256:8760d3374634ce46f2e90c7e34f56592137d5a5537545d15af53a1ce226fd067:eyJzZWxlY3RlZExpbmVDb3VudCI6NDUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ0OWZhYmE5YmQ0NGUxMDIyZTYzYzU2YjNlMTcyNjljMzBlODIxOWJmODUxM2VjYTdiNmU0OWYyZGExYzA2NzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY1MGI1ZmUxMjJhMGMwMWVmZDhkOGJjMmIyNmM2YjQ1Y2FhNDBmNmFkYzZjNWQ1ZmY5YjFlMzNmZmM3MjM2NzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkNWI4NTQzN2RjZmQwZDM1N2RmMWJkNjk0ZTNiNDlhNjhhMGYyYmJlOGJjNGY2MTI3OWQzNzI1NWEyZmI0ZjcifQ"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L233-L233",
+          "version": "repo-lines-v1:sha256:bf58c685140d51d223dcabbcbf43e30df73af0c75d5baeab6c21f94cb739791f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY1OGM2ODUxNDBkNTFkMjIzZGNhYmJjYmY0M2UzMGRmNzNhZjBjNzVkNWJhZWFiNmMyMWY5NGNiNzM5NzkxZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmY1OGM2ODUxNDBkNTFkMjIzZGNhYmJjYmY0M2UzMGRmNzNhZjBjNzVkNWJhZWFiNmMyMWY5NGNiNzM5NzkxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjY1ZmIxNmI2NGQ0ZDk2NWRkNzRjNzY3OTNiZTAwNjNlZjU0NWY3YTc1YzY2NjQ1YmE0NWRkZjVmNDk2MjEyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWZkMzdjY2EyZDZhODA2ZGQ3MWU1OGQ1NzUzZmM0NjZiYmQ0NDYxYzFiYmU0OTBkOGYzODkzYzhkMWQ0YmY4ZSJ9"
+        },
+        {
+          "resource": "repo://run_acalog_overnight.sh#L32-L33",
+          "version": "repo-lines-v1:sha256:5aafff021172bc730a551100c2d5660b314db4c3644fba1c7ad37ee53be81207:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ5NWU4MzM1ZThkOWI5MjY3ZjYwNjdhZjViOTcwZjljZDcxYzZmMDEyMjg1MzBmZjZhY2FlMjVlYTQzNDMwOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzcxNWIxNDVlNGE0MzVhZTRiYTY5ZDU1NjAzY2NhYTdkZmI2NTY1ZTk1NzJjODRkZGM4ZTQ1YjVhNTkzOTY1ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDkxNjk2MTQ4M2VkOTRmY2ZhODRiMWU5YTdmNmUyZDNjYTkyMTFlNzgwZDc4ZjhkZjFlMWUzNDM3YjZhNGFkYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDhlOWQxMmUyMmRjM2EyMGY0YjhhYTc2N2ExZGY5NDE2ZjUyNTRhNmE1OTNkZDE2ZmYxMmU1YTY1MmFmZDg4MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d833940b5aa04a599740d301c55bbc59",
+      "statement": "Acalog credits are read first from the strong-tagged Credits label pattern, then from a plain-text Credits fallback, and only if both fail from a contact-hour derivation; derived credits are marked credits_derived and receive the CREDITS_DERIVED_FLAG review flag.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L167-L185",
+          "version": "repo-lines-v1:sha256:ebe414ec6b4ab57dc4d0a4e91d7d7599a50d18341355e2e3ae5f183cc35c707f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZGRjNzM1ZDRlNWQ0NWIyMjAyOGQxNTBlOGJjYThjZGQ4YzVjMjgzM2Q1YzY5YTc1OGQwN2UyOGYyMTY3ZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEwYWQyMTEyZDljZmFiZjMyMDNmZGMxMDQ2Zjk4MWI4ODRkYzNhYzdmYjI3Yjg3NzEyMWM2MThkOGJlZjk4NTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1NDI4MzI0YTZlZTVmOTM5NDQ1M2E0MmVmNWE2N2IwZTg2Nzk2Yjk4ZmYwNjhlODMxYWQzMzBjZTljYmM4NmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0ZWU0NDU2ZmYyZTM1YjNlZGU0OTMxZjZmZTJlY2I5YTMwMDJlMjdlOGM4NGVkZDA1YzYwYzc4MjNiNjc1OWIifQ"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L280-L284",
+          "version": "repo-lines-v1:sha256:481eaf790a76cc218507d3b8456b114eece322a08ecc49f0b173827361535577:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjU1MzhkYzIwYjUwNGYzMGQ5MWMyMTkzZjMyNGI0Njk3ODExMDQyMjBkYzI5YjM0ZDI2ZmE0ZWU4NjVlMzQ3NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjM5ZWI5MTJmZmU0N2E0MjZiYjkzMTY3NzI0ODFhOGRjM2YzZDVjYTM0MmRmNTIyZWJhNmQ3OTQyNGRiMGMwMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzQxN2NhODJjYzlmYTAyNjgyMGY5MDJhZTI4OTdkYjg4MWI0MDdhYmZhYWJhYjc2NTMyYWRmN2EzNjllZTRkOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzMyNTdmOWFkNDgzMDJhYTEyZjVkODA5OWE4YjM5MGJlN2UxYWJhOTgwNmZjNGM4YmU0MmFhZjk5YTUyNGUzNCJ9"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L35-L40",
+          "version": "repo-lines-v1:sha256:ef1742c94376fde7a18dde37d11b7917a95c5463a1bb4b4d0b6fb43c072005a5:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmJjNTBlODJjOWExZWY5ODI0MmZhNGYzMDEzMThlYjUxYmJjZTA0ZmU2ZjA2YmI5N2RhMTFlNGRlNmM5Yjk3MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODYxZmE2OWEwNzMzOTQ3NzI5ZjdmZmI1Zjg4NTA3ZWQ3MWY2ZDVhZjIyOTU4Zjk5YzU1ZDVlMTllY2YyOTk1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJhMDQ3ZTJmY2IwOWZjNDM0MjgxZmJmOThkOTY0YzdjOTk4NTRiNGYxYmFhNjZlZDJiNDdhMjcyNzYyMzY1NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODVjYmVmMTAzYWZjM2E4MjhlN2EzNzU2NWIwNDM3YTczYzRmMzhmN2Y1OWQ4ODAwZmM0ODE4YjQwZWI4ZGEyOCJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L151-L188",
+          "version": "repo-lines-v1:sha256:8f5fda486b407ef98ecdf6c10a9f8534d831405c332fb8fc805e6edaf5ab42ac:eyJzZWxlY3RlZExpbmVDb3VudCI6MzgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIxMTA4ZDg1ZTBjNjM5ZmVlYzQ2Yzg1NmU0YWEzNzZhYjYyZDlhZmFjNjcxODM0MmVhNDQyOGZjN2QyZDU1YmMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3NGQxZjcwNjIyNDU1NjYyMjBjNTc0NDk1NWZjYjlkMTRlMjBkNmMwZTI5OWU3NWU3M2FkZDMyNmU2MDI3YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzM2ZlNDFhNzQ3NTFiYjM5NzQxMWMyMTgyMmFjZWY0NTAwY2MxOTUzYTY4MmVmYzY2MGE4YWY2MDcyNmJkNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczMjA3NzgyMGJmN2JkZDQxZDVjODY1OTcyM2NkN2Q3NDJlNzMyM2RkYWM4MDU0NzhkMzcxOTUzZTEwMWVjYmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f8b182db3f024a0187d804fe55e18e01",
+      "statement": "Explicit Contact Hours tables in catalog text are authoritative for components: a component declared with zero hours is excluded, and keyword scanning is used only when no table is present.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/base.py#L89-L144",
+          "version": "repo-lines-v1:sha256:00091d7c8ee4144e412cd78be0ca231a8692c0592a7dfcee955e21b5f9f15c01:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzOTBkNmQ2NDU1YjkxMDhkZjUxN2NlNzVjNjY1ZjU4YzA5YmM5NjU4NDY1OTEyMDE2ODA4NzI3NTAwZDVjZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZmYTk2NDAwOTVlODVhZjIzZDhjNTc5ODY3OTgzMTE4ODFlOTgwYzcyYmM1OTJmZDQxYzA5MzU5NDk2ZmYyYjQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3MDE0OWUwNjlhZDY3ZWNjZjQ3MzY0NmZmMWM3NTAwNTBkMzI5ZDExMDAxOGRjNTc2Njg3OGVhZmExZDYwN2QiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRkYWZmZWFkYTc5OTE5ZGZjZDQ5ZGRjZGEyNTQyMGI3Y2NhNDJiZTVkODNlZWU5ZWJjOGZlZDJhYzE2MzNlMmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b6598aef6915496683066071e8448170",
+      "statement": "The SmartCatalog parser walks listing pages breadth-first from catalog_path, treats links three or more segments below it as course pages, and silently skips listing pages whose fetch fails, so enumeration can be smaller than the catalog.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/smartcatalog.py#L59-L95",
+          "version": "repo-lines-v1:sha256:c77de92eaad620d189979542444b80c655174656876fb297b0845e3ec66e0028:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgxNWZiNmY1NmU4Njg0NWFkMTliZWFlMmJmZjNkNjQ3ZDM5ZTU3MzRiYjAyMWZmZWFkZDhjN2FkMTAzMTdhYTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNlMWFkNjc4ZGU3NzBiODczMGVkMzhlYzFjZTYzNDI2OTMzY2NjN2QxNDMyNzA1Yjk2NDhmNmZkNWRkYWRiMzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2MzY1NmYyNTVjOTNjZDgzMzNmOWYyZjIyYzc2MzE5N2FiMzc2NGY3MzEwZjlhYjNiODhjMWVlNGU3NDBmYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmZjc1ZTQxOTY4ZGU1YzVkNWJiNTJjOTEwZjYxM2I1MTNjYjFhOWQ3YmMwZjM3ZTlkZGEyOGVlOWQ4YjVmMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9c53cade358a4dbaa93ed02725ebcd08",
+      "statement": "SmartCatalog credits come from the div.credits element and components are keyword-inferred from the description plus the first 5000 characters of page HTML, since the site publishes no component data.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/smartcatalog.py#L98-L131",
+          "version": "repo-lines-v1:sha256:3c7c706d741b3f1e0eaff37f2bb140ebe9680a6f1ed25caa236203fbcaa50423:eyJzZWxlY3RlZExpbmVDb3VudCI6MzQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkZTIyYzkwYjI1Y2IzNTYyMWU5YmJmYjI2NDgzZGFkYzExNjFjYTQ1NzczODA1NmQ3NTAzMmI4NjM3OGJjNDciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQyMTQyYTk5YmVkZjUxMjcwNmNhNzNmM2M5NWJiMTE0YTIwZTMzMGE3Y2ViZTZmMzYyNjJiYTU5N2UwMGFkYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5MGE3M2EzZDRjOTY4MzhhNGFhOWQ2YzM0Y2Q0NGRiYTE1NmFhMWYyZjU5NTA2MTNiNjBiZDZlMzRkN2U0NDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c108ab67d8e24f5ea19e61da07053e48",
+      "statement": "The Drupal parser paginates /courses?page=N from zero until a page has no new course links, and its title pattern must accept an ampersand because Bates writes Common Course Numbers with one; a listing fetch error ends pagination without raising.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/drupal.py#L33-L43",
+          "version": "repo-lines-v1:sha256:aa3b71522709d3a0f5662f19032421a4e99a117aa441d0263b1d1dd8a47bb7e4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4NTllMjc0N2ZkMDBiZTg1MTgxNWFkZGVmYTNiZTYzMmY1NzVlZWE0MTExMTE2NDNmYTEwY2M2Y2Y4MjZkN2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ZDE3ZmFhYWQwODZhZGNkMzdkMjU3Y2ViYjMyNDEyY2IxNDVmMzE2MmJjNGM1MTVjOTQ5NTY5OGVkM2IwNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjZmZiOTY2NjcyZTM2MjI1ZjFlMjllYmVjNzI3NGRiNjcyYzZlMzRjYTZlZDM1OTc5NTBhOWY0YTY5ZjNiMWIifQ"
+        },
+        {
+          "resource": "repo://parsers/drupal.py#L87-L111",
+          "version": "repo-lines-v1:sha256:c1f717b3a3db50c6d69b2927eb54ab0c74a020f660f7758a0369922e3e7dfe50:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyMmU5MGRmYjI1MGQzYzE5ZWU0OGRkMTYzYTNlMmNiNWZmYmQ4YTFjM2Y1YTE3MTJhM2JmNmVlMjIwZGUzYjEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczOTMwNDI0NjdlOTA5MzZjYWUzZGFhOGQ0MzUzZmM4M2I5MGVkMDg3MzY1OGJiMjljYmY2NGY4NzUyNzdkYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg2MzY1NmYyNTVjOTNjZDgzMzNmOWYyZjIyYzc2MzE5N2FiMzc2NGY3MzEwZjlhYjNiODhjMWVlNGU3NDBmYjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlYTViNjcxYWY3YjZhODdjMzU2MTkyMWE5Zjk4OGQ4YzEzNWY2ZTMwMTAyYzEzNWZlNmMwMzcyY2MzNjZjNDgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4e97c6b1c9364c49a73f40c5ab133ca9",
+      "statement": "Drupal components come from the lecture, lab and clinical hour fields when present, omitting zero-hour components, and otherwise from description keyword inference; Bates catalog_year is stamped as scraped plus the run date because the catalog has no year marker.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L112-L129",
+          "version": "repo-lines-v1:sha256:6449508b0987a273bcf22732ca2758d563089394704719a5a86cab5cb6846d8d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhZjI5YjNiZTcxYzI4YzEyNzc3OGJkMmRkMjI0NWMwNTk5OGUwZGI3YWRlMjJmNDhiMDhjYjZhYzEyY2U3NzciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU4YTUyMTQxMDg2N2M1MTUwNjg2NzFmYWYyN2Q2NGE2ZWFkMTg4OGUzMzhmYThiNmViNzJlMWExZmYxN2M0YzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDcifQ"
+        },
+        {
+          "resource": "repo://parsers/drupal.py#L143-L156",
+          "version": "repo-lines-v1:sha256:ff56bf99a39b88abf4bd14be573b2702e674ca9cb5c7a61d6b4608aaa7b653a4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlNTIyZjU2ZTllYWNlNGQ2Yjk0MmYxNTIxNzE2MTdkNjk1YzBkZWRmZWRlNTI1OGE2NzNmOTI2N2ZlZDg3NzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhMGMyODI0NTFmYzRlOWNhYjY1MGU1YjkzZjkxODYxM2QwYTIzNjY3ODE5YzI1NjYwNjRiZjlhY2Y2OWNhNjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmMjgzNTgzZTgwZGExYzNhM2UzZWJiYTM1YTcxMzE1NzFlNjlhOWNmNjYzMDM2YjkyYTI2ZGVlOGZjNWJhZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1ZDI0M2RhOWFlN2UzODI2MzQwMjMwMmI3YTQ1OTc5YjNiYTc2YjQ1NDliMzY2ODE4Zjg2N2JiNTA0NzVkMjkifQ"
+        },
+        {
+          "resource": "repo://parsers/drupal.py#L58-L68",
+          "version": "repo-lines-v1:sha256:6edf05fb4be81f708bfebb794e66b2c72290eee07ea3c6df3c435a41f7a262c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ5N2RmY2E1OTE2NjQ4NTM2YWM1ZWFkZDJkMzkzYjA5YjI4M2RiODg2Y2ViNTk0Mjc2NDlkNzNjNmExMzQ0OGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwMDcyMmM4MWM3ZjIyZTI1ZTZlYmFkYjZjZTM1MjY0ZjgwOTBjY2QwY2JjNmFiYmNiNTdlNzI1Mzc1ZDc0MjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJiNzU0NmUyOWFlYmNjN2YzNDUwNTdhNzQxOWVjMjg5MGI5MzZjOWQ1NzY3M2ZjOWM4MzcyZDFkMmQ1OWU5NzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa60523752b94ffeabf646a6e26c1f0c",
+      "statement": "retain_unpublished.py is a Bates-only step that probes detail URLs of courses dropped from a re-scrape: HTTP 403 and HTTP 200 records are kept with a review flag (200 marked as unlisted), HTTP 404 records are dropped, and other results are reported unresolved and not kept.",
+      "evidence": [
+        {
+          "resource": "repo://retain_unpublished.py#L1-L24",
+          "version": "repo-lines-v1:sha256:b40245338ed584521ee4909c7a9bf5b02a8b7d55cc90d756c61a56bf7aca7a12:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2YTlkOGMyZTkwNzEwMTQwMjdmMjg5NjNjZWVhMmZhMWZmZTE4MDYzNjFmY2UyYTZiYjc5MjA2MzcxMDBhMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzMDNlY2RkNGE0ZDEwZjE5YzczZmQ0MmZkMTI0MzdmZDMzNTRhODI2ODE2MDVkYTUyNTVhOTdhMzkwNjhkYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllYzE3ZjQwMmRhNmRiNjA2NjFkZTE1Yjc5YTUwM2ExODFjNWUyNjY2MmJhMDc4MDgzNjQ2MWI4ODRmNGRjZTYifQ"
+        },
+        {
+          "resource": "repo://retain_unpublished.py#L130-L132",
+          "version": "repo-lines-v1:sha256:ff1328c984c34ca2290eb21fd81256ecfae2f779582d18609653bc69a36da96e:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Y5Nzk2NzE0MTU5Y2RlNWY3YTgyZDJhZTcyYzU4ZjU0MDc5ZTNjNDZmY2YwZWI2ODAwMzIxMzkyN2JjMTVmZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzYzOGNiNjg5MWJkYmNjOTBmYWEyMDRkN2QxNmFlNDEyOWU1ZWUwNWQyODE3YzcyZTc5NDg1NWIxYjE4YTRmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTBlNGU2ODIyZGIwMjNkMzY4MzczNTc3MTJkMDUwODdmYjA2MjBjMTJkNTA3NjIwMmVlY2I5OWY2NTZlZDRmZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODdkMzk1ZjViMTJjZmY2MWI0ZDkzODllOTJjNjBkMGI2MDg4NzY4OTcyNTY1YjhhODk2NmIyMGZiY2U4NDVkZiJ9"
+        },
+        {
+          "resource": "repo://retain_unpublished.py#L39-L48",
+          "version": "repo-lines-v1:sha256:69217020a315d551f62c43b3bd8baf5dcde0bf18158158baaccf77a11a311d01:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1N2U0MjIwMjMxMGFmN2Q3ZDQzZjUzOWQzY2ExNWJiNzVkODRjMDA0NTgxY2FhNzgxYjE3ZmU2YTZmZjZiM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ZDE3ZmFhYWQwODZhZGNkMzdkMjU3Y2ViYjMyNDEyY2IxNDVmMzE2MmJjNGM1MTVjOTQ5NTY5OGVkM2IwNWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE0ODE3YmNkZDk0NTljMTEyMTJhZDEyZDE1MTQ4YzdlZDYxYTU1ZDM1NTg3ZTdlODYwOTU5ZTFhMWMwMWVmZGYifQ"
+        },
+        {
+          "resource": "repo://retain_unpublished.py#L94-L118",
+          "version": "repo-lines-v1:sha256:6aed7d379d5b1debc0ac3e2591a71d279ef4d431e07b66043e40e35f779a4760:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkNTgxZTM5YWY3OGJkMTk3NTM1N2U1MGM4MGNkMzNlNjEzZDhmZGI1M2VmYzVkMDhmZWIxZTc3MjAxOTQ0YjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwY2QyMzY5ODI0NDQ1MGM2ZDdlNGMwM2RhNmM4N2I5MjBjZGRkNTM5OTJiNTY4NWVhM2Q1OWUyYzU0MmQ4ZDciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBmMzgxM2Q1NTJhNDk5ODQ1M2MzODI0OTVhNjc0MjdiYTM2M2M3ODVmNzJlYjMwNzg3YTBiMDMxMzFmMTdkZDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYTAzZmJmZjc4MzVkOGI0ZmU5ZjlhNmM3YjhlYWVhZGNmNGNjNGJlMzBiNmEwZjQ0YTQ3NGJhZjM4OWVjZWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_fd0fb32cb8b34da59fb13fdfda359d9e",
+      "statement": "report_parse_coverage treats a zero-enumeration run as a probable blocked crawl that must not be published and warns loudly about pages fetched but not parsed; the Coursedog, Acalog, SmartCatalog and Drupal parsers call it, while the legacy tcc.py does not.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L288-L288",
+          "version": "repo-lines-v1:sha256:f8c0aee8f87097d6c884cda2e46e1618c260aa378500496b32c119a4adcc1bba:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhjMGFlZThmODcwOTdkNmM4ODRjZGEyZTQ2ZTE2MThjMjYwYWEzNzg1MDA0OTZiMzJjMTE5YTRhZGNjMWJiYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhjMGFlZThmODcwOTdkNmM4ODRjZGEyZTQ2ZTE2MThjMjYwYWEzNzg1MDA0OTZiMzJjMTE5YTRhZGNjMWJiYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzMyNTdmOWFkNDgzMDJhYTEyZjVkODA5OWE4YjM5MGJlN2UxYWJhOTgwNmZjNGM4YmU0MmFhZjk5YTUyNGUzNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L191-L217",
+          "version": "repo-lines-v1:sha256:c27b152190f8f910325bb9f1a39cc959132f32dfe0a9f42460c62e0cc5b60d7f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVjNmZjNDY1N2UyN2NhNzJjMDc1MWUwMDc1OGQ4ZTVmNzM2Y2ZlMjA5MDY0NDJiMTcyNDAyN2Q1OGRhMzg0NTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMyNzAzZThkNzVjZDkzNjM3Y2U2NmFlMWMzNzJhNWEzYjgyZjY0YjVkZDkyOTNmOTg5MDg4YWYxZDBlZWZjNzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk1MGI0NTMwMDVlMGM0MzRmMDgwN2M3MzBmOWEyOGM3YWIzMmIwMDFhNjk2ZDliYjI5M2ZiZjE4YzIzMDkxYmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE4N2MwMzA5ZDllNmFhYjdkZThmODJlNTg5ZGE0ZWY5MzU1ZjM4ZTQxNDc2MTFjMmJmMWZlNWJhZDlkM2UwMjcifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L390-L390",
+          "version": "repo-lines-v1:sha256:b135b61ea6825e88751978ca9fb747cce8d755d4923df43978fa65f1ec5b8ffc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjEzNWI2MWVhNjgyNWU4ODc1MTk3OGNhOWZiNzQ3Y2NlOGQ3NTVkNDkyM2RmNDM5NzhmYTY1ZjFlYzViOGZmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjEzNWI2MWVhNjgyNWU4ODc1MTk3OGNhOWZiNzQ3Y2NlOGQ3NTVkNDkyM2RmNDM5NzhmYTY1ZjFlYzViOGZmYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWZjODk0ZmUyZjllNGUzYzY0MDQzOTUwNGYxNWEwNWFiYTViMGEwYTE4YjZlMDg5ZTgzOTY4NjI3ZDBjOGVkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://parsers/drupal.py#L216-L216",
+          "version": "repo-lines-v1:sha256:3f692855923eb80554a7e1bb6017e3c8fd93f37bb866887ca21566b7154aac2f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Y2OTI4NTU5MjNlYjgwNTU0YTdlMWJiNjAxN2UzYzhmZDkzZjM3YmI4NjY4ODdjYTIxNTY2YjcxNTRhYWMyZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2Y2OTI4NTU5MjNlYjgwNTU0YTdlMWJiNjAxN2UzYzhmZDkzZjM3YmI4NjY4ODdjYTIxNTY2YjcxNTRhYWMyZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzMyNTdmOWFkNDgzMDJhYTEyZjVkODA5OWE4YjM5MGJlN2UxYWJhOTgwNmZjNGM4YmU0MmFhZjk5YTUyNGUzNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://parsers/smartcatalog.py#L181-L181",
+          "version": "repo-lines-v1:sha256:adddbe809caa8e8be108979e4a5990e602af9f7cf7823d948e562112d0c3d87e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRkZGJlODA5Y2FhOGU4YmUxMDg5NzllNGE1OTkwZTYwMmFmOWY3Y2Y3ODIzZDk0OGU1NjIxMTJkMGMzZDg3ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRkZGJlODA5Y2FhOGU4YmUxMDg5NzllNGE1OTkwZTYwMmFmOWY3Y2Y3ODIzZDk0OGU1NjIxMTJkMGMzZDg3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzMyNTdmOWFkNDgzMDJhYTEyZjVkODA5OWE4YjM5MGJlN2UxYWJhOTgwNmZjNGM4YmU0MmFhZjk5YTUyNGUzNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f135f7be12ea46778f89062aef2f2b52",
+      "statement": "build_dataset.run_one refuses to overwrite a college's existing file when the new scrape falls below COLLAPSE_THRESHOLD (default 0.5) of the prior record count, unless FORCE_SCRAPE=1; failed institutions leave their files untouched and make the run exit nonzero.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L133-L163",
+          "version": "repo-lines-v1:sha256:3880d78b05e55079b219113974f63456eb7cd95afcf6c63c47701df399d470d5:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI5ODU1OGUxYzA4NzlhMDdmMDQ5NTdjMGVlYmM1MTQ5YjhjMzgyYzQ4OWRkN2Y5YmMxOWM5NTg5OWZkYmVmMzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZhNmY4NmE0MDY4MGYxY2Q3MWE3NDM1ZWU4N2ZjNjA3N2JmMmUwY2Y0ZmRiZTRhYmM4MjRlNjhlZmViMDczZTAifQ"
+        },
+        {
+          "resource": "repo://build_dataset.py#L186-L229",
+          "version": "repo-lines-v1:sha256:bd97638aae67fc610b98932788586bb12debcd6a4c9a04146be432685f382f98:eyJzZWxlY3RlZExpbmVDb3VudCI6NDQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyODU1MWE0NjY0MWVmMjVkYTJiOGRjYWRlMmFjMGFkOTUzNDczNzc0NWI0OWQ5MGI0OTcyNTUzNzA1NGNmY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYTIwODU4YWY2NDI0N2FhNDdmMzFkMWUwMDQ0ZjcxMDc1NmJkMjc0Y2Y1MmYwODk3ZjgxNTU3YzU1MjViZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFhZDI4MmM3YWJiZmE2Y2VkMzlkMDdkYTE0MGU3Y2MyZDY1Zjc0ZTZjYTdhOTA4MjhlMTM0OTIzNWMwNjM3YjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNDEzNDBjYzIzOWExNTljZTliNjAyMmU5ZjYzMjI4MzJlMmVhZDc2Y2FlOWU0NzU0ZDIxMGViOGZiNmQ1ZTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_39dbe7c46fa34c4fa3d73ad68b518473",
+      "statement": "Adding a college requires coordinated edits to the build_dataset INSTITUTIONS entry, the build_html INSTITUTIONS list, the PARSERS registry for a new platform, and EXPECTED_INSTITUTIONS in validate_dataset.py.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L31-L53",
+          "version": "repo-lines-v1:sha256:29be304bec919ff8df15761a993d0089ddccca453fe50d94ee7f154f0cf00210:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4ZDQ0MDkwYTJjZjI0YmJiODUzMGFlZTA1Yzc5OGNlN2NmOWY0NzViOTY2OWJmMjViYzljOGQwNDBkNTBhZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjYTI4MTg0MGRjOGZhZGZjODhiOTNjMDRjNDQ3OWZhZDNlMGFjMzVlZjQ1ZDJiNzY3N2M0ZjlkYTU2OTNjODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcxYjU1Mjg2MzI0YjI4OTdiZDQ5NmZjOTczZWI0ZmM4MjFjOThjNmM5MTcwOTI2Nzc3ODAzZGQyNjVlYmIwMDEifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L36-L44",
+          "version": "repo-lines-v1:sha256:5bfd860b4be52f48f0108ea0bc7c72ecaa1a328b83cb8ad740e65556ee842746:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRlMTYyNWZkNDZkZDY4MDgzODE4YmNkYjNhMGNkNDg4NjllMDczZmQzM2ZkOWZlN2NkZmJhYjg3NDk1YjdhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk0MTZlMDlmNzhiYTMxNmMwMzI1NjgyMTNiODU1ZWU3NTZlNDE1NjVkOTE4ZjA5NTE5YzgxZmQ2MjBmNDA2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzFkNjk0ZjIyOGQyNjE2YjkzNjAwYmRkMjcxYTBmYzA5NjVmNzRmOWY5MDM1ODA4NzFlN2U1NTk4ZGVmZGIyYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGRiMWI3NmVlMzdjZjVmODA2ZTBkNmVlMmRjOWYyM2E5YWZlYWY2YTNhYjczNmYyMDZkNTMwNDY5ODZlM2U5NCJ9"
+        },
+        {
+          "resource": "repo://parsers/__init__.py#L9-L22",
+          "version": "repo-lines-v1:sha256:a2b5f4e1a7c41c3ef87ba1055bbe34d4cc012eacbd28439208d6699dc2fa8cbc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2ZWI5NDJkOTJhZjMwMmUwMjEyMTZkYjRiMWFkNmQzYzgzYzNiYmZkNTczOThjNDBlY2U5NTc2MmNjMzIzMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjZTNiYzFlMTM5ZDc5MGNiZDU4MTBkMDc4ODgzMmEwMzRhN2QzN2I3MTE3N2I2NjNjNjc5ODQ5YzRlMWFkN2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L37-L46",
+          "version": "repo-lines-v1:sha256:1099a54035c2223c81f94346d3e932b65f3ebc49f3dcef068316892871eb82ec:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJmOTMwMDlhZGFhNDFkNmY3N2QwZGMxYjc5ZDY4NTJkMDQxNmFjYmU3ZDYzMDUyNmM3NzAzOTllNDJlNzFkZTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBkMDAwYjRkODViYzM3YzY3MTVhNWYxYjEzYjA0OGZhNGIzY2E5YTAxZWNhNDZiMzYxNWQ5NjYyNGQ4ZTE3NWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjI4MjU1MmU3ZTVjOTUyMTE1YjdlYmRiNTFlZjQ2OWY1MDYyYjcyM2RmZWM2NjJjYjdjMmZiZjk3MTM5NTczMWEifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}

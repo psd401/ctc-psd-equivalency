@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:dbb20f8745a1c1f96159c18f3bb057717d525591b841c0032301dd74a4409351",
+  "claims": [
+    {
+      "id": "claim_7b0b92485ced4a33903f1746d86548f9",
+      "statement": "The statewide expansion plan is TABLED as of 2026-06-02, is planning-only, and must not be built from until stakeholder validation of the tool's published outputs (advisory framing, public output fields, the 5-quarter-credit default, and low-confidence display) clears the gate; the plan intentionally carries no time estimates.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L1-L5",
+          "version": "repo-lines-v1:sha256:0f6efa35cf34c6a2f25976cd9bc92f7fdc5af37d46dc4ebe60a97e2a6b29b573:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTAzOTE3ZWFiYjgxYzViYzA3NTU0MmQ2NmE2NDRkZDBhZTNkMmEzYzliZDJhYTVlMGU4MWZlYWU3ZDU0N2NlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjE0MDc5ODllN2RjNDI4MjIyZjNkNDcyNjU4NjEwZjU0M2ZmMTk5YTVmOTQzNzQyODUxYzhiMzVjOGUxYzBlNSJ9"
+        },
+        {
+          "resource": "repo://statewide/README.md#L1-L17",
+          "version": "repo-lines-v1:sha256:91da04a0cb3f1cf62be79137a1d8522017b4f0b2ab6af869c47013c2cf1120f7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNmMGU0NjI2NjlkMjY5NGY5ZjkyZGU5NGFhMzJkZjQwNjMwYzBlMmVmYzBhNDc2NThmZmU4MTM3Yzg3NDZjNjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY5NzNjNTE1ZmVjNTQwZDVhYTRiNjAwZjFhYThhNWVmNDQ4MTM1YWY2ZjUwM2RhMWEwZGEzYzBmNWMxNWU0MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAyMWQxOTBkZWUwYzkwNDE1MmMwMmNlNWViMDUxOTk0ZjJkMTc0M2ExNmE3ZTZlMTMzYTE3NzM2MGI5YjUzZDAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b3d514887d2047dcb2c052840809d2e7",
+      "statement": "The Olympic College DTA proposal is a SKETCH dated 2026-06-02 that is plan-only and not executed; its deliverable is an advisory discussion document for one meeting with Olympic College, not a binding articulation.",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L1-L13",
+          "version": "repo-lines-v1:sha256:df615528e275c68ece890ccc7b1cc4dfb56c0ec1bd266efe4d33ace5b3d66da6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYyNzIyNzc1Yzk1NjkyNDg4M2E2ZTZiZjY3MjM2YTRlOWJiMThiMTlmOTYyMjdiYmVkOWNiNGEzY2M0MTFiMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI0Yzg3NGNiMGRiZGU5Njg5OWQ0NjNiZjBlYzcxMDcwMGRlMTk0ZTYxMDQzZjE5YzNhZmNjYWZkYmQzMmE4MWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI3ZGRlZDg3OTA0MTdkNmYxODU1ZjY3MjNhOTU2OGNlNmEwYTY0NTJhYjc3NmJmOTMyNzc2ODY1ZDlkYTQ3YzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8d31bfe6707d4a32b5a4870ecd26b590",
+      "statement": "The statewide plan records locked decisions D1-D7: statewide at launch; recommendations in scope; a single owner (PSD short term, a not-yet-existing consortium medium term); no named maintenance successor, so bus-factor-of-one is accepted; static files plus a real search index now, with managed Postgres only once a maintainer exists and no bespoke cloud app; recommendations as advisory defaults with a disclaimer; and harvesting the human-reviewed six-college set to improve the statewide LLM pass.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L18-L28",
+          "version": "repo-lines-v1:sha256:f8173abea91c98131e0e2641e9e74951175466264e6906ac5255b1c39948e7eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRkNGQ2MGMyNjI3MWU0YjIwOGE0YWFiNTEwZDljMjk2N2IyMGEzYjcxZTM0MTJhYTFlYjkyOGJhNzlkZWJlY2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiZTFkY2Y4ZDk0ZGFlOTVmNGMwMDhiOTI4ZTJjMTkwY2YyZmVhOWE1ODgxMjYwOThjOTZjYmZhOWYwMTRiZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNiOTY5ZDZlMjIyOGYwZmY4ODYyNzJlMjUzMDkwMDJmYmE2M2Y1OWZiYWJhZmViYmZhY2M5OWVmY2JkZjY0YTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNkZjc1NzNkZTExOWRkMjhhOTE3OTMxZjFiMWFkOWE5YmY1ODczMDUyMWU5NjUxMmM4ZWIwYmUwNmNiMDVhMjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b5430161d3cf44a2abdc9de5e21683df",
+      "statement": "The statewide sizing figures were recorded on 2026-06-02 against the current six-college dataset and are extrapolations for statewide scale: 6 of 34 colleges covered, about 38,000 projected courses, 715 CCN records (10.5%) spanning 268 distinct codes, 63.7% of records on the low-confidence Elective fallback, about 24,000 low-confidence courses to adjudicate, and about $0.05 per course (about $2,000) for one full LLM audit pass.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L101-L109",
+          "version": "repo-lines-v1:sha256:0e6133b4ef85f9ecff6dff5d52652654d10b64d3ebda19b58bd0c8bd4711eff1:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmM0YTc5ZjA5NGRiNDEwZjdmY2YzOTk3M2JhZjc3M2U2MTQ1NjJlNDRhYjQzY2NlYjU1NTA0ZmEyYTMxMmNmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIxYjNlYmZkNThkNjQzMTMzM2I5ZjE4OGZiYWYxOGU2YTVhNDNkNDM2ZDI5YTU3YTVhOGFiM2Y1YzdjOTI3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzUwNmE1MGViM2FlZDZiMGJjNjliNzk5NDk2OTBlNGZkMzY1ZjI1ZTdlMDNlNzZmNzU5Zjk0N2IzZWM3NmIzZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://statewide/PLAN.md#L30-L49",
+          "version": "repo-lines-v1:sha256:d58855d041ce95551cde135c0550a37b71d4bef06d6111abbbae1969c1be3171:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyNmRlNDgyMjRjNDA2YjQwNzcxNTM0Y2ZlNmYwNzM1MmMyNjZlZjQzMWE4NDI3YTdhZWQ5YjY2ZmQ4NGJkZTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjYzM5OWZmN2ZhNGQzN2Q3MjBlNTI4ZmM4ZmMyZTFiZmM3YWQ1ZDNhMmQ2OWRiMmQxZmY2NGVkZjE0NTQyODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjYzNWIzNDJhM2JmZTZhMDNhYjljYmMyMjZjMmY1OWNkNjgzMTk2NjU5MTUwYzY4YTg3ZDhhZTMwOGZiODU2ZTMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY1NmJiZTA0ODk2Mzg0Mzg1YjYxYzQ2NGE0NDIzNTdlYjBjYTYyZDc2YmU1NzgyZjk2MzEzNTI3MzhiMzZkOWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9c1c80dc754e4f92aa6000354e6fee90",
+      "statement": "Classification of unresolved courses lands on the Elective fallback: the fifth tier of the classifier's primary-type resolution returns Elective at confidence 0.30 with an unmapped-prefix review flag when no override, common-course rule, or prefix rule matches.",
+      "evidence": [
+        {
+          "resource": "repo://classify_courses.py#L445-L472",
+          "version": "repo-lines-v1:sha256:ef3248b57db224272ed1fe65a7a49abce8af82ecdc4e6ffa2043811b5672d787:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQyZWRhZDAyNjM5YjJmYzQwMGE2MGQ5ZGNiZGRlYjFjYzI5YmE2ZWQ4Nzc0OTlhMTYzM2NlMmFlMGQ3OWQzZWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlZmY3OTk1MDY5MzYwZmYwMDdhMGRiZjM4MjhjNmQ1MGMxZmY3ZmFjMGMyOWQ3ZGJmNzI1MGM2MzNlZmJmNjgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0ZjlkMmU3NDI3NTM4M2Y3ZTk1OWUxNmM2NGZiNDY4NmQyYWViMzVhNmNjMDk4ZDNmZDk5OTRkN2M0ODNiOTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5d80ad32bbd54f8b904c2d3c1ddc5696",
+      "statement": "The statewide scaling limit is in the decider HTML, not the public viewer: decisions-mode output inlines the full course dataset into the page, while public mode injects a null DATA constant and fetches equivalency-data.json at boot, so the planned sharded or lazy index mainly affects the decider page and the public search design.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1271-L1279",
+          "version": "repo-lines-v1:sha256:a0a32043c5af990baed0dc8f139299d7103828a5c042b8ecb5482a44ecf6e6ae:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTg1MTliZGFhNTk3OWNmOGZmZmJlZTJkZDVkMWE4MWM1YzUwNzJhNWQwMjdiMDhmMDdjOTdiZDgxNmM0ZWIyMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGU4NTA1NDgzY2QzZDk0MDhlYjZkMThmZDc1YzNlMTc2MjA0NGEyZGEzNmVkYWMzNDBjYmNjMzdiNTZjMmRhMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjJhOWM2NTcxNjVmOGUzNWQ5ODhkZjI4YzVlNDVmMTE3YzMwZTc5MDQwZmEyMGM4OTBlOTIzYWRiYWU4ZjM3MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGMyZGZhNzkzZjIyN2Q5ZmUyMTUyMjRlNzEzMzY0Y2VkYjRkYjViZjFlZmU5OTc5ZjIwYjU2NDdmN2NmMzJmMSJ9"
+        },
+        {
+          "resource": "repo://statewide/PLAN.md#L44-L49",
+          "version": "repo-lines-v1:sha256:a769cba39be3a159c3f88272d255d722c3dd79321fe2efc5fc154c7dcb4262ea:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc2NjgwMzE3MDNmMTIxYmE0N2E0OTM1NTc2MGJlYTEwYjdkYWYxNTc4ZTRhNmNkNDAwY2FhODJjOGZmMjQ1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmNjMzk5ZmY3ZmE0ZDM3ZDcyMGU1MjhmYzhmYzJlMWJmYzdhZDVkM2EyZDY5ZGIyZDFmZjY0ZWRmMTQ1NDI4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2FjY2ViNzAyNmNkNGZmZGFiNDU2ZDE4YzExZjAxOWM1OGU5Nzc0MGNmZjhkOThmZWY2NWUxMmExNzIwMzgxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjU2YmJlMDQ4OTYzODQzODViNjFjNDY0YTQ0MjM1N2ViMGNhNjJkNzZiZTU3ODJmOTYzMTM1MjczOGIzNmQ5ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_db334430ca6f4262af2a22bae1e89c88",
+      "statement": "The statewide plan proposes six vertical slices, with Slice 0 (curate seed set and build a gold eval set and exemplar bank) as a prerequisite; Slice 2 (statewide LLM classification) is seeded with Slice 0 exemplars and publishes a credit type only above a measured accuracy bar.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L51-L75",
+          "version": "repo-lines-v1:sha256:f1664e2dd99ae436a1c2b1d4b5f808303cfc46a8ca3f40f8b709b5d2751eb6d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc1YTNjNmVkZTUyM2ZjZTdiNzVlZWUyY2NjNDU0ZDlmYTk2ZmU0MDQ1NzY0NWYxMjY5Y2I1NzI4ODZmOGI3OTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgyMmEyZGRlM2I0YmFkYzBiZGE1MDhjYTk4ODU5YmI4OWVkMDlmNzc1NDA3Y2RmZTBjZjdmZmU1NTYzODY3ZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE3MDUwMTRmNmE0OWY1ZjcwOTU4Mjk3NGZmZGYzZDUyM2ZlY2QxOWQxNjE1NmVkYmE4OTdhYzRjMjQ1MWY2ZTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE0MjYzNzIyZGZhZGViMjk3ZDU5OGRlNjEyYjFiN2JkMTI0NGE1N2NkNmJiYjkwMjJhN2Y2NDc0MjI3NmE0MDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ce4dc28acda44a6ba5407e7fc675487",
+      "statement": "Adding a college in the current codebase touches several registries: an entry in INSTITUTIONS in build_dataset.py with an enabled flag, a parser registry key and config; an id and label in INSTITUTIONS in build_html.py that feeds viewer filters; a course-count floor in EXPECTED_INSTITUTIONS in validate_dataset.py; and a PARSERS registry entry only when the platform is new. Statewide Slice 1 would extend these seams to all 34 colleges, and Acalog's three colleges are configuration-only.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L31-L70",
+          "version": "repo-lines-v1:sha256:1a138ca5e10222f9b712cc5cbacdcbbfe3e9ccae0e2a34079afbc87584691862:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4ZDQ0MDkwYTJjZjI0YmJiODUzMGFlZTA1Yzc5OGNlN2NmOWY0NzViOTY2OWJmMjViYzljOGQwNDBkNTBhZmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFmMGNkYjk3MmE3YmZiN2VkMjQ2ZjlmZjY3MjM4NWU1NWY0OTY4ZmMxMTA0M2RjNWI2ODRkNTFkZmEzMWRiY2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjYTI4MTg0MGRjOGZhZGZjODhiOTNjMDRjNDQ3OWZhZDNlMGFjMzVlZjQ1ZDJiNzY3N2M0ZjlkYTU2OTNjODMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImExZjVkYWU1ODBlMjFlOGI5ZTM2ZGE5NTI3YmY4MjkzMzhmZmU1M2JkODExMzdmY2ZkNjUyNDc5MTExYTM1YzYifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L37-L44",
+          "version": "repo-lines-v1:sha256:8b3db0f82bde0fcb24b9c5111174b3b2d43f71095a2f51ca17fa6dcd310f729e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQzNGVmY2YyOWVhMWZhYTMyY2UzZmRhOTBmZjcxMWNkZTlkYWUyNGI1ODViMjAyNDg3YTM5MmJlZDVmM2ExNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjk0MTZlMDlmNzhiYTMxNmMwMzI1NjgyMTNiODU1ZWU3NTZlNDE1NjVkOTE4ZjA5NTE5YzgxZmQ2MjBmNDA2MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjJhOWRhNTc3YmFhOWFhMTQyMjAyYTNkNDlkZTZmZTM3NjA5NDc0MzkxMGQ1ZTc5ZWEzNGFlZDhjNWRlNWNjZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGRiMWI3NmVlMzdjZjVmODA2ZTBkNmVlMmRjOWYyM2E5YWZlYWY2YTNhYjczNmYyMDZkNTMwNDY5ODZlM2U5NCJ9"
+        },
+        {
+          "resource": "repo://parsers/__init__.py#L9-L22",
+          "version": "repo-lines-v1:sha256:a2b5f4e1a7c41c3ef87ba1055bbe34d4cc012eacbd28439208d6699dc2fa8cbc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI2ZWI5NDJkOTJhZjMwMmUwMjEyMTZkYjRiMWFkNmQzYzgzYzNiYmZkNTczOThjNDBlY2U5NTc2MmNjMzIzMjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFjZTNiYzFlMTM5ZDc5MGNiZDU4MTBkMDc4ODgzMmEwMzRhN2QzN2I3MTE3N2I2NjNjNjc5ODQ5YzRlMWFkN2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://statewide/PLAN.md#L59-L63",
+          "version": "repo-lines-v1:sha256:214411b948a1473b3a6cb26a7c0ff68e1958a85f7101889dec6f667cf74849b5:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDcwOTc4NzBjNjhlMTQ1MmNmYzRmYzlkMzJmNmRmMGQzMGY0NzA5NmZiMTJkM2ZhZmM1Njk0NGZlMGQwNWVmNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODMyNDMxNGRjMGE2ZDFiMWFiYzk3MTRkOTY5ODE1Nzg4OGM5Y2FkNmRkYzk2N2RkOTJiY2ViODhlYzM3YTA4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2JhZGQxYTE2MzQ0YWViOTkyMzg2YWE2MjhjN2ZkZDE0YzRhMzA0MmRlMmE0NTFiNDA1Njg2NzcyYmQxMTMyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzFkNzVmM2ExMTk0MzM1NGFjOWM0YzQxZTI2NzBmMGJjNTFjNjc0ZTU5OWVhMmZhNzUyMjU2MWUxMTAzZGEwMyJ9"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L39-L46",
+          "version": "repo-lines-v1:sha256:c7175cb796509114337d74d0a59edeb39939477c8a3ff127d4b8d135fe3d703b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2IyMGY1ODRhOTQ2MmI1NjhiZGE5ZGY0ZjczZjQ1MGUzNjkzOTI3MGJlYmYwMjg4MDZkYjFmZTc3MzY4MjBjNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzAzN2Y5ZDMzNTU3MzAwNWQ0YzJjZjY4N2RiZTNhNjZhNzhhNmU5ZWI1MWQ5MjUwYjhjNDJmZDJhODZkYTllMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjgyNTUyZTdlNWM5NTIxMTViN2ViZGI1MWVmNDY5ZjUwNjJiNzIzZGZlYzY2MmNiN2MyZmJmOTcxMzk1NzMxYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7ba1fd0e89144c7cb99368ce2ce6b44a",
+      "statement": "The current Acalog configuration sets a 120-second request delay by default, per the published robots.txt crawl-delay, so scraping additional Acalog colleges at statewide scale is bounded by crawl time rather than by configuration effort.",
+      "evidence": [
+        {
+          "resource": "repo://build_dataset.py#L65-L68",
+          "version": "repo-lines-v1:sha256:d7cc3fec6a95d43ac2bad8cb148e951fc1759a9062492a8d894b3dc69f7a32cb:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWNiNGI4NTQxMTJkZDM1N2FmYTM4MjNlNDc1YWQwMzIzZDliMDdhMjIyMDliYTFlZDhhZmU3MjBhNWFiMTQzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDA2YTI1YzMyMzlkYmFlODQ5MTNlNzE2ZmIwMTYyNjhlYjk2ZDQwOTM2ZTllZDZjMDM1NTdmMGFhZTk1NGRhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzU0YWM1Mzk2MDdiYjUxMDk0ZThjNGI4YTZlZGE5ZDc5MWFkNzg0MGI1Y2U5ZDg2NGNlODQxY2Q0YTI5MmEwNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOGQ0NTdlZGM4YjhkYWVhMmU5ZTY4NDI2MGEyYWNlMDQ5ODc0Y2E1MGYxOThmNjYwNWE2M2Q3ZTQ1MGNiY2U3NCJ9"
+        },
+        {
+          "resource": "repo://build_dataset.py#L82-L82",
+          "version": "repo-lines-v1:sha256:406a25c3239dbae84913e716fb016268eb96d40936e9ed6c03557f0aae954da6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDA2YTI1YzMyMzlkYmFlODQ5MTNlNzE2ZmIwMTYyNjhlYjk2ZDQwOTM2ZTllZDZjMDM1NTdmMGFhZTk1NGRhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDA2YTI1YzMyMzlkYmFlODQ5MTNlNzE2ZmIwMTYyNjhlYjk2ZDQwOTM2ZTllZDZjMDM1NTdmMGFhZTk1NGRhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmJlNzI3OWI5MThmN2NmZDJiMzBjMTRkOTdmNjg0NmM0ODgyMTUwODI2OTJmMmVmNjFkZWFiOWExMzBkMDEzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTU1MDU5Y2E0Y2IwNzYyZDM1YTFlNzJlODBiNWQwYmI0YmZkMmJjNDIyODA1OGY4N2UzZjc1ZDE5MDM2MjA4NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_88ab6a1fc6f64814ad0a500143610a60",
+      "statement": "The HS credit conversion is hard-coded in the classifier as credits_total divided by 5 (5 quarter credits = 1.0 HS credit), and the public viewer subtitle also hard-codes that ratio; statewide Slice 5 and open question O3 would require making this policy configuration rather than code.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L334-L335",
+          "version": "repo-lines-v1:sha256:009b965dd26b67b7866ff6edf9de6674ce0634aec2cf2231b4ac5cef5be5695e:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjQxMmQ2NTBiN2I2MTJhMWU4NjRmYTQwNTE0ZTk2NWUwYWNmMGI3NjAyMzljZjUwYzM4ZDcxZDA5ZWU5MDJlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTEwNmRjZjc1ZTQ3MDRjNzkzNTMxOGYyNWIxYzY5NDUwY2U3N2IxNjBhMzliNjExOTRhYmYxMjI5N2Q5MjRjZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODc1OTNkN2Q4Yzc2YmI0N2Y2Njc5NTdkZjJhYjQzNjEzNGZiMWI5ZjIzODUzMDMzYWYyZGI5MGRmNTQ0YWIyMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmI3NjA4Mzc4MGQ0MGMyMjM1NTFhZDY5NTA3YWNjOWFiMmQwYjc4ZGU3NDAyNzVlZmU3ZjE5ZTkxZGU4MmQ5OCJ9"
+        },
+        {
+          "resource": "repo://classify_courses.py#L515-L526",
+          "version": "repo-lines-v1:sha256:7a9d7223025ff6751a3332b322f90877298492e3d75199dfa12556a99a35c891:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlMzZhNWQ0ZmQ5YWVhYmMwYjJjNTg4YzNjNDBkYmVmZTllM2U2NDM4ZDFhYTZhYmM2NDEzZDQ5M2M3NzMzZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNjAwNWI0Y2VjYjVjMjJmNmViNzM1YjUwNGM3MjllZDhkMjRkMThkOTgxNTI4YmJmYzNkMDk4OTIzMmIxMGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUyZjlkYzczOWUyMTdhMWZjMzgxMmFjNjRjZDM5OTMyMzQ2ZGVjOWVkMjdmNDBkOTNlYzNjODBlYTZhN2JhMTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyMGFkZjQ5MTQ2ZTlkZDM0ZjNiNDBmZmRjY2RlNmMwNjQ2MDc0MmI3NTUzMzA0Mjc3NmY1YzVlZWFhMDdlMmMifQ"
+        },
+        {
+          "resource": "repo://statewide/PLAN.md#L70-L75",
+          "version": "repo-lines-v1:sha256:1a992b68a025c383f39cdefdb90b54ac42dede75f0910ee915ad048eb6f654cd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBiNzAwNTQxNDM2YTBhZTRlYWMzN2JhMzllYmIyYmUxNzJmZjgwYzkxMTczZDdjYjY2NzdkOTU4ODBmNzdiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODIyYTJkZGUzYjRiYWRjMGJkYTUwOGNhOTg4NTliYjg5ZWQwOWY3NzU0MDdjZGZlMGNmN2ZmZTU1NjM4NjdlNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjNjZWM2N2JkZGRkNWJmYjJhNDBlOTZmNWZmNjhiMmQwYWUxYzRiODcxZjZlYjJiNDkyY2RjYTg3OTJmM2Y3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTQyNjM3MjJkZmFkZWIyOTdkNTk4ZGU2MTJiMWI3YmQxMjQ0YTU3Y2Q2YmJiOTAyMmE3ZjY0NzQyMjc2YTQwNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b44dc8ffe8b04ba3bf5ade1992aabc00",
+      "statement": "The statewide plan's output gate requires stakeholder answers to four questions before building: O1 whether an advisory PSD-authored statewide recommendation is usable by other districts; O2 what the public output fields should be; O3 whether the 5-quarter-credit conversion stays the default or becomes configurable per district; O4 how low-confidence or unreviewed courses are displayed.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L77-L88",
+          "version": "repo-lines-v1:sha256:0bb4121160325f96ddbb8a7a07a4876a14e89650f6c5cdde0f8c387df9dd6b69:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2NDFjN2Q3MTczMjAzNGI1NmUzNTIyZGVmMmRmMWE0NTVmNTcxY2E3OGY4NDUyMDZmNjRhY2UwY2U2YTVjYjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxYjk2OGM2NWFkNjM4YTY1NzJiODE2MmUxZmZmNDEyNDQwMzU5ZjFlMjRiYzY4Yzg3YTgyNzY1OGZhOWE0NDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkOGExODU3MGJjNmM4Y2VhYmJmMDQ4ODZmMTMwYjE3N2U2NTg5NTdhMTJhOGQ5MzMxM2UyOGE1MDYxMDg3NDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjliMDA2YjE1YWY2OTFjOTA1NDJiNDIzMGM3YmY2MWNkNzg4OTBjMDcwOWFhNmUxNzhkOTk2ZDk0NzEwNGQwMGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8337a1565419407cb927089e0b7c3d41",
+      "statement": "The statewide plan leaves four open questions unresolved: the search index choice (Pagefind versus MiniSearch or FlexSearch), the write store (keep the Google Sheet versus versioned JSON in the repo), public read-only versus gated launch, and who becomes the eventual consortium and what handoff artifact they need.",
+      "evidence": [
+        {
+          "resource": "repo://statewide/PLAN.md#L90-L99",
+          "version": "repo-lines-v1:sha256:bb6b76385ed3b9a0e9d670c867ffcc20a69195c683cc26133c4ca5944d392924:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwZGVkZmI1N2EyMTA2MDg3Y2ExM2E1YzAyM2QwYzY3NzlkYTBlZTJjZGRmNTQ0MTJmZWIzY2MxZTZiMzFmNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNzk0OWMzMjA5ZDdmNDRkNjc0MDdlNzQ3YzJlNTkwNDcxZTEyNmEwOTIwYTBhNzdhZmYwNDBlODU5MjdkZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNTM1NjQwZTU1NjkxYzg0MmEwNTg1YzdkNzFlMWY3MTk4Y2ZiNTVmZTIwZGExZThkYWMwZDhmNTc1YTkwNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmYjgyZWVkNzliZDBjZmRhNzY0M2Q5YjkzZDIwMzliOTlmYjQzZDZjYjRhYmNlNjRkMzA3Y2RhOGQxZjdhZTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_102736efcaf54417926e9da5140f5b6c",
+      "statement": "The DTA proposal's inputs are three sources: the Olympic classified catalog (recorded as 1,246 courses and 174 WA Common Course Numbers on 2026-06-02, refreshable with python build_dataset.py olympic), the OC DTA requirement structure (not yet confirmed), and PSD's dual-credit offerings (not in the repository and must be gathered before the crosswalk step).",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L110-L117",
+          "version": "repo-lines-v1:sha256:f3794159556d04fbb88d4dd8a4d7b0f885cf1279a2551be433b44825820e620d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmNiZWEyZmQ2MTFiNjllNDNkZDY4NGM5MTYzNDdkYTgwY2ZlMzUxOThiOWZlNjViNTA0MWJkOGViNzBmN2M5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjFlNTA5YjU5OTYyNzUwYzdmNjVmMWU5YTJlM2NhMmRhZTJlNzdmOWEzZWVhMzVmNGUzN2JmMThjYTQ2MDU3ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmI5MTA0YTdhMjQ4ZWIzNjE4ZGE0NmZjN2EwYWIyMmI3NzljZmNkNjg0NjRlYWQ5ODllZThmZDdhNzlhNTU3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L15-L22",
+          "version": "repo-lines-v1:sha256:74a0ae6954570a2c3f50523b497ef0eeeddbc167c7b71b9431489dd1b73af3ad:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTRjNzUzMzc4YTk0Yjc1MzAwN2E5OGU2OGViYjE1OWQ3YjExMGI1ODBmMTYxOGM5ZDcxODljOTBmM2M1ZmQ2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhODVjNmEyOWMwNTlkNTZmNTA2NmJiNmRkZTIxNzIwN2EwOTdmZDM1MGM1NWY5NzdmODM1ZjgyNDBlOGExMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTdkMjNiMWM0NGZmMDAzZDFlM2UxNzMxNDM5YTQ2YjZmYmYxOTJiMWQ1MjJlMzg0MjU4MzdkYzMyZjcyNmNiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjNjZDRhNDBjOTk2NzUxYjBkNDM4OGIxYjkyMzg5NmU5Y2ExZDhjNDljNzk2Y2RiY2E2YWRiNWMyYjY0YWM3ZSJ9"
+        },
+        {
+          "resource": "repo://dta-olympic/README.md#L12-L19",
+          "version": "repo-lines-v1:sha256:cd80e17860d598492b49b012981f6aa8ad5af7add1ea64ee4df47cf9819d89ba:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZmNzU2MjM0Y2Q1NTgwYmY1YTc0YWVjOGMxOWZjZTVmMzgyZWJkMDk0NTZiMjA5YjdiODFkMjk0MjBhNDRmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWZiZTY5NTVjMjQyNDZhMDJiN2Y1Njk5ZTFjNmRhMWE0NGM3OTJlMWMzZTFmZTVkYjQ0OGUzMTI2NzdmMGVmYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWVmZDhlODk0N2MwOGZmNjY2YjAwNTI5NzZiMzdjZWNmNzNkOWM4ZGY1MzE4YWIyMjkyOTFiYmZlNjdmZDM0NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmFmMGI5MmZmYWYyNGE1ZGNkZTg3NDA5ZDcwYmVmNTFiN2U1MTIwNjAzNzUxZWM2NGZiMTBhZjU0NzA2MjI5MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4e079802fd564b4e95eb0bb1b175da57",
+      "statement": "The DTA plan's reference frame is the standard WA ICRC Associate in Arts DTA (about 90 quarter credits with area buckets for communication, quantitative reasoning, humanities, social sciences, natural sciences with a lab, and electives), and it is explicitly not yet verified against Olympic College's own worksheet.",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L110-L113",
+          "version": "repo-lines-v1:sha256:b63f87e0d9b4a00d4654d773cb771df795b55c5847d41a981866d8931e9b41f3:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmNiZWEyZmQ2MTFiNjllNDNkZDY4NGM5MTYzNDdkYTgwY2ZlMzUxOThiOWZlNjViNTA0MWJkOGViNzBmN2M5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDkzOTEwZTc0NDQyMjIwYTUzMmIxNTA2NmEzZjlhODY2ZTY3ZDIxOGVjYjkwZmYwZmM3OGRmOWRjOTM5ODg2MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmI5MTA0YTdhMjQ4ZWIzNjE4ZGE0NmZjN2EwYWIyMmI3NzljZmNkNjg0NjRlYWQ5ODllZThmZDdhNzlhNTU3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzAwMWJmM2Y4ZjA2NzgzZTU5YjRiZjlmNDljNDg5MDAyN2VhOTQ1MTMyZDgyOGY3MmUwZmU0Y2JhODMzNmIwOSJ9"
+        },
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L33-L51",
+          "version": "repo-lines-v1:sha256:7fafc9f2e094aac5a305375c7cb69257e0793f587f09a1b0d49f71f4b43ba600:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjZjM3MzY3NDljMjAxYmQyYjg1Y2FjNjMxNDgyZDFjNmY3MDk2MTYwZDMzYmQwMjBjNGVjNjgxZWRiY2ZhZDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI5NzJhNzg5M2YyMDVjNmNmNzI1NTRkNjczY2Y2OWQ5MWI2ODc5ZWNhZTFhZGUxNjVmN2IyZGY3MTRjN2RjZWIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiY2U5MGUwOTYwN2IwMTBhZjdlMDA3MmQ3MWZlYmJjNmMyNDU0YWYxODNiNWYxZTlmNzI4OTE0NTIyZDdiOWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlmZjE3ZTAwMjRiZDI4MmI2ZDNmNzU4ODMwZTljNDc1MWE1ODQ0MjFmZWE3NGJlY2E1NTljNGQxZDMxZWQ0OGYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cb84f950579942bf8564475f94b90825",
+      "statement": "The DTA proposal requires a new DTA-area mapping layer because the existing classifier outputs PSD HS credit types, which are not DTA distribution areas; the mapping can reuse credits_total, level, is_common_course, common_code and components, with ICRC distribution lists largely keyed to WA Common Course Numbers so the core mapping can be a CCN lookup table.",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L53-L65",
+          "version": "repo-lines-v1:sha256:dc382f2ab14f072d957ce11aee5e182f8cd5f1bb4668ca7baedd4d4c6d78b6bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYxMzc3NzQwZGUwZmQ0Njk0MjNmODAzZTUzYmU5MjBkYTQ2YTFlZGE4NjcwMDhhMmNmYjU4OWEyNTljMjA3MzUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkOWNkNTNiNmZhMjgwNTY0N2FiMTUwZDY3ZTUyZGEzYTFkMWY0ODVmNWNkZTU5OTk3MDdlNjM1Y2JjZjgxNjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVjMjZiOTQ3MjVmMTAwODQ1MThlZjRhZTZlMmI2ODA4NzA2MGRjYWE1NzFkYmFjODYyMTliNzU1OGUyMzkzNTQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYwMWM2OTc5NjQyNjc1ZGJmZDU0ZThlMTdlNGQyN2QzZTZkMWQ0MDM0ODMyMDlhMzg1YWRlZjNkZjcwOTQ0NDAifQ"
+        },
+        {
+          "resource": "repo://parsers/base.py#L237-L251",
+          "version": "repo-lines-v1:sha256:1e08bbf007f7be72fe77000bcf21e24b1f965cb0657ccebb9f542df3a2424e6a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2NzdmZTFmMWNkMWJhMmNmY2M3MGE2NjFlZWIxYWI4YTljMmY0ZTJkMTJhOWVmMjRkNTE5ODY2NDJjMDE3OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZkMTQ4Y2FkMGJhOTkwYTg2N2MyMzkxMGEyMTk2ZjBlNTI4OWY2ODA5NTQ1MjE3NTE2MGE2NDg3ZWI4NzIyZTgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJkYzNiYzQ5YzQ3NzZkNDdjNDE0MmQxMDdmMmM5MjgyMDdkNjYxY2E3ZDlmNThmOWM5NDhiZjBmMGY4OGZiZjAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ffc6efb105dc4aecb3442581c5483a7a",
+      "statement": "The science lab distinction used by the existing classifier, which a DTA natural-science-with-lab mapping would rely on, prefers declared contact hours, then stored components, then a 'w/ Lab' title, and it lets explicit overrides stand when no contact hours are declared.",
+      "evidence": [
+        {
+          "resource": "repo://classify_courses.py#L539-L570",
+          "version": "repo-lines-v1:sha256:9cce00e33aaef37043c55db3af8c2aba83a8d73360e93647b2b1fb6f3fe04021:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiNjZiNDM0OWQ5YWY4OGFiOGNlM2FjY2MxYmEzOTQ3MTI3ODY2MTk4MDMzMWFkYWU4NDg3MzQ4Mzk0YzkxOWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NTRlYWZjMDQ4ZmU1ZTEzMDBkMjMyYWMwMjI5YmFlYzIwMWM5MGMyMmJiY2Q2MTZjYjViMjc5YTY2NmNjMDAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMxNmUwMDk0NWZjYTNlOGRlM2U3NzAyNTliZWNkOWVkYjRjMWQzNThmNDIzZjBmYmNmYmM1MDAyMjA3ODcyZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlMDQ2ZTE3NThiMWMwNjRlYWZkMjk5NzAyYmQyN2Q1YWZkOTRjZGY1NmFhMDEwM2EwMTY5MGY4ZWQ0OTBkNzYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_492b8741ce1d416784b64cee628ddc31",
+      "statement": "The DTA proposal's work steps are sequential: inventory PSD dual credit, lock the DTA target and worksheet, map OC courses to DTA areas, crosswalk PSD offerings to areas to produce a coverage and gap matrix, and draft the proposal with asks for OC; its six-part outline runs from purpose through caveats.",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L67-L94",
+          "version": "repo-lines-v1:sha256:c7525401027cef15801cbc23fad520f807d21441291386939e68e67d31289619:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYzVmNTNmNzkyNDA1N2JkNGU1NTEzZmIwZGFmNGE3ZWFhZGI2Yjg5NWE5NTk4NTMyZTRhODMzZTJmOTUwOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2ZTA3MTA2NDE2N2IxY2M3ZGEzYzAxYjhkN2I3Y2FlMGRjZWRiZGFjNjc0M2QwZDQ3YjY5MmM0NDMxZDY5ZjciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNjZTBmMzg1MDY3OTdjMGFlM2IzZmZiYmFiNWNiODhlMWFmOWUyNDBhNjYwOGE2Mjk3NjRmYTQxMzBkNGJmNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNhNzcxMGU4YzY4OTk5YjYzYzk1OWY5MTg3NGZmYmY4M2NjYmFmN2QzYTQ0Y2Q4NjMyZDdlNDUxNDY5MmUzZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_60f23f20851e4552a42d2f3386152c42",
+      "statement": "Both plans list unresolved open questions that gate progress: statewide 2.1-2.4 (search index, write store, public versus gated read, consortium), and the DTA plan 3.1-3.6 (presenter authority, which DTA variant, pathway vehicle, target student profile, whether Olympic College is the right partner, meeting date and format).",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L96-L108",
+          "version": "repo-lines-v1:sha256:a35d1898d4bf952be335ff2c28f8feea81647a3a4059b1f4ffbdf66ade1e862a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVlY2Y4OWZhYzA1MjA5NjM0NGFmYjZhNzM4Mzc3NDk5MGI3NWI3ODU2MDkzNTQ3ZGE4OTllZGI4ZjgyNjU2NTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVjY2YxMzA4ODQzM2RmNzcyYzcwYTA3ZDIxZDUzODY5YzhiNjI4OTZkNzA1NGVlNWFjMDc4YzJjZjkwNGNmMzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRhNjdhOTI4MWFiYzQ5ZjI1MTkzZjJkNDVjNDA0NjRkYWY3N2E0YzEzMDE0MTIyZDIxNmU5ZTk1OTEzYWU1MzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ1YjJiY2M4ODE2YjAzZjI2ZTM3MzgwMTA3ZTZjZjlmMmMzMzRkNTM2MTM0MDU2YjJlZjAyODRiOWVmNTQ4NTEifQ"
+        },
+        {
+          "resource": "repo://statewide/PLAN.md#L90-L99",
+          "version": "repo-lines-v1:sha256:bb6b76385ed3b9a0e9d670c867ffcc20a69195c683cc26133c4ca5944d392924:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwZGVkZmI1N2EyMTA2MDg3Y2ExM2E1YzAyM2QwYzY3NzlkYTBlZTJjZGRmNTQ0MTJmZWIzY2MxZTZiMzFmNzQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjNzk0OWMzMjA5ZDdmNDRkNjc0MDdlNzQ3YzJlNTkwNDcxZTEyNmEwOTIwYTBhNzdhZmYwNDBlODU5MjdkZTIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIxNTM1NjQwZTU1NjkxYzg0MmEwNTg1YzdkNzFlMWY3MTk4Y2ZiNTVmZTIwZGExZThkYWMwZDhmNTc1YTkwNzYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZmYjgyZWVkNzliZDBjZmRhNzY0M2Q5YjkzZDIwMzliOTlmYjQzZDZjYjRhYmNlNjRkMzA3Y2RhOGQxZjdhZTcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c8b96cbd8988400387d06298ffaed88f",
+      "statement": "Neither tabled initiative has implementation code in the repository: statewide/ and dta-olympic/ contain only README and PLAN markdown files that describe context, decisions, and slices, and they reference existing pipeline seams rather than new modules.",
+      "evidence": [
+        {
+          "resource": "repo://dta-olympic/PLAN.md#L3-L4",
+          "version": "repo-lines-v1:sha256:37354b196ee3228373fa3f2a3a89ec79708d289664b4bb59e7eb955a1f82ee17:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDI0NDI2NzVlNDhjZTg1MjdiN2ZiNDc5ZjM5OTQwM2JlZmRjZjlhZGE3OTc4YTJjYzcxMWZlOGZlZTYyOTQ1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDE1N2Q1ZTdiYWQ5ZDM0MzJmMmU2MjhmY2U2OTFmN2M4Y2VlMzA0YzFlZmY3NDcxNTc0ZTRjZmVlYmFiYjc2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2FhMWVkZTZjZjliZjVhMGRmZGU5ZWM5YTZkN2MyM2U3ODlmNGU2YTQ2YmJlZWQ1NGJjMGQ4MTgwZWI2MGMyMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmExOWE2NzI5NWY5YWVkNmQ5ZDllOWZiZmRjZTM3YzRkZjQ3Nzk4N2RmMzQ3NzRjYjkyOGFmYjdhZGQxZjI1YiJ9"
+        },
+        {
+          "resource": "repo://statewide/README.md#L16-L17",
+          "version": "repo-lines-v1:sha256:b85770c9633e300bb3c14a8868ba2fbae6d88ba58fcde1975f6931c30b9927bf:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWE3ODNmMDkxMGMyOGYwNGFkNjk3OTVjMTRjODU0MGNiM2JhZjk3MjljZWMxYjI3MTg1NWU3ZDM5MDk1ZmNmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjk3M2M1MTVmZWM1NDBkNWFhNGI2MDBmMWFhOGE1ZWY0NDgxMzVhZjZmNTAzZGExYTBkYTNjMGY1YzE1ZTQwMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM0N2YxNmRhYWZlMDVhMGU5ZmU1ODc1MzA5YjFmMGU2ODdiZGY3ZjRmOGJkNTVkZmU5NmFiNjQwMDlhMGE0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDIxZDE5MGRlZTBjOTA0MTUyYzAyY2U1ZWIwNTE5OTRmMmQxNzQzYTE2YTdlNmUxMzNhMTc3MzYwYjliNTNkMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}

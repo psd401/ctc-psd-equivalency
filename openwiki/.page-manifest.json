@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/data-model.md": {
+      "pageVersion": "sha256:ae85e10d79aad4f66f8391d103900404a867e2487f831d10b961db8c6964badb",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/architecture/pipeline-overview.md": {
+      "pageVersion": "sha256:95bacc0bdfb3c72d09c91807711995572e79daf1e86a1eb36ddb3c3290470a95",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/architecture/viewer-and-decisions.md": {
+      "pageVersion": "sha256:ffa7d3d45862161ac1b82f07a02cb73a8949e84a4e6b147a724bab23bf60a089",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/domain/classification.md": {
+      "pageVersion": "sha256:1a5bb9af3741b43da07252928f8cbf1a98d0a173f0427ec3aad991588fabcb80",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/domain/credit-values.md": {
+      "pageVersion": "sha256:1594f78909bdaccf78a5af5a503a3b46adc2fd78d021d79199c5ec0186411f37",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/integrations/catalog-parsers.md": {
+      "pageVersion": "sha256:86a870030bf8db9a4e5378fd61e7a26e83e850b23414224e4dff82954aee2a74",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/operations/catalog-refresh.md": {
+      "pageVersion": "sha256:e0714f47d6ce71e81b11d58360826ff2986903f51ef5f0b728f95115e571cf89",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/operations/validation-and-deploy.md": {
+      "pageVersion": "sha256:165cf0954c860d1dfae291bb60d8d0c23dce5bc572c7b10c112db2477a59f8ce",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/planning/future-initiatives.md": {
+      "pageVersion": "sha256:dbb20f8745a1c1f96159c18f3bb057717d525591b841c0032301dd74a4409351",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:12a31a788a00525d8f14dc393079ee5bfdb0eb1e4aba707bd8096c8748ecba06",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    },
+    "/openwiki/workflows/ospi-audit.md": {
+      "pageVersion": "sha256:617f3ad9449ba0a7ee03fbe134cc1499487be66ee1afcab9cb5486c5f40016aa",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "556a926c-d905-43bb-8b3e-510aa6f1e0fb",
+      "gitHead": "25033b10b1856ba4c5b2ebd968da7345da152c8e",
+      "sourceFingerprint": "sha256:017d12273f817ecd18a4b69f1d02ba816fcd81807f71a1bbd76cfc9d36d9669c"
+    }
+  }
+}
