@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1594f78909bdaccf78a5af5a503a3b46adc2fd78d021d79199c5ec0186411f37",
+  "claims": [
+    {
+      "id": "claim_31e90d525a9743f4a51b770ae571c6af",
+      "statement": "classify() sets hs_credits to credits_total divided by 5 and rounded to two places; a {min,max} credit dict is converted at both ends and stays a dict, and a missing credits_total leaves hs_credits as None.",
+      "evidence": [
+        {
+          "resource": "repo://classify_courses.py#L515-L526",
+          "version": "repo-lines-v1:sha256:7a9d7223025ff6751a3332b322f90877298492e3d75199dfa12556a99a35c891:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlMzZhNWQ0ZmQ5YWVhYmMwYjJjNTg4YzNjNDBkYmVmZTllM2U2NDM4ZDFhYTZhYmM2NDEzZDQ5M2M3NzMzZTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJhNjAwNWI0Y2VjYjVjMjJmNmViNzM1YjUwNGM3MjllZDhkMjRkMThkOTgxNTI4YmJmYzNkMDk4OTIzMmIxMGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUyZjlkYzczOWUyMTdhMWZjMzgxMmFjNjRjZDM5OTMyMzQ2ZGVjOWVkMjdmNDBkOTNlYzNjODBlYTZhN2JhMTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcyMGFkZjQ5MTQ2ZTlkZDM0ZjNiNDBmZmRjY2RlNmMwNjQ2MDc0MmI3NTUzMzA0Mjc3NmY1YzVlZWFhMDdlMmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f1e9cb277db64418b299bd4dee119190",
+      "statement": "Bates credits are read from the field-credits block on the Drupal detail page by drupal.CREDITS_RE, and Clover Park credits from the div.credits element by smartcatalog.CREDITS_RE.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/drupal.py#L123-L126",
+          "version": "repo-lines-v1:sha256:b3b9053cfe722c9d313b3676d812c86e9d8511da754a306105f30951b8c8067c:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGNkZGM3MzVkNGU1ZDQ1YjIyMDI4ZDE1MGU4YmNhOGNkZDhjNWMyODMzZDVjNjlhNzU4ZDA3ZTI4ZjIxNjdmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQyYjgwMzUxODg4YTg4MmZkNzI1MTU2ZDg0YmM4ZTI2ZWQ5NTdkODBiNzdmYzY4YTYyN2Q2YWY1MGViOWJkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDk0MTJmMjA0M2QyNTk0MmI5ZGMxZGZkYmU3YjZhYTBjZDQ5YzUxNWNiNzc0NGZkMmMxYzdhYTI4MjA0YjM1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzgzOWViOGQ2M2U5YTFmMDgyMjZkMTI3NGIzN2QwMjViNzU1NDI0OTNkY2QxMGZmNWFlZDFhYmJlODI5NjBjMyJ9"
+        },
+        {
+          "resource": "repo://parsers/drupal.py#L44-L47",
+          "version": "repo-lines-v1:sha256:a7066280ac891f4e1117b5e85fd214e43c3fe9baeeb52ffeb930584e99c586df:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDhjNWY4ODFkMzI1YmVkYWFkZDg2MzdlYmUwOTJhZWM0YTBlMDMyN2EyZmNiMDliYzA0OTg2OGRhNjlhNjQ1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmFmNmVjMGZhM2RiODA3YTQ0YmEyNDc0MjRhMmMwZTEwOTU5MDg3YzgyMmRlMTQ2YzlhY2JjNWI0MDdkYzQ0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWY1OTE4Yjk1ZWNlNjM1MTNjZDU5YmNiZWFhNDM5OGNmMWQ5YjQ3N2Y0ZjY5ZDFlM2Y2ODIyMGRlZjQyZDA3NiJ9"
+        },
+        {
+          "resource": "repo://parsers/smartcatalog.py#L112-L115",
+          "version": "repo-lines-v1:sha256:b3b9053cfe722c9d313b3676d812c86e9d8511da754a306105f30951b8c8067c:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGNkZGM3MzVkNGU1ZDQ1YjIyMDI4ZDE1MGU4YmNhOGNkZDhjNWMyODMzZDVjNjlhNzU4ZDA3ZTI4ZjIxNjdmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQyYjgwMzUxODg4YTg4MmZkNzI1MTU2ZDg0YmM4ZTI2ZWQ5NTdkODBiNzdmYzY4YTYyN2Q2YWY1MGViOWJkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGJjYWEwMmQyMDlhNDU1MTkyZjcwYjU5ZmRjMTBlN2FhODUyMWQ0M2IyZDU4ODZiNGQ0NzUyNTEzMTM1ODI2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2M0NjBkMTUyMWI2MDMwMjFjNzFiNzcxYmY4YTU3MzhjYTM2MjZmM2ZkNTdkOTU4YWRhZDUxMDk1YjU0M2Q2YSJ9"
+        },
+        {
+          "resource": "repo://parsers/smartcatalog.py#L39-L39",
+          "version": "repo-lines-v1:sha256:347fc7bbef0af6e21e7692132e216c39cef43d39cccea6d08358605453b55daf:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ3ZmM3YmJlZjBhZjZlMjFlNzY5MjEzMmUyMTZjMzljZWY0M2QzOWNjY2VhNmQwODM1ODYwNTQ1M2I1NWRhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ3ZmM3YmJlZjBhZjZlMjFlNzY5MjEzMmUyMTZjMzljZWY0M2QzOWNjY2VhNmQwODM1ODYwNTQ1M2I1NWRhZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZThlNTM5ZTZjMjZhODNjYWI0ZmUxNzlhMmI5NjdlMjc2ZGZkYjU4NTNmNTg2MWQyMTViYWNmZTA2MTMyNjY1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWZhNDFkOGYyMDYwZDJjNzRlOTM5NDgxNDY5NzY0MGQ3MTkzMDQxMzdhMjg2NGExNGNiNzBlNTk5YzZkOGE3ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d943f6284a0b44b8bb0371577e06a280",
+      "statement": "Olympic credits are read by acalog.CREDITS_RE from the strong-tag pair; Green River credits, which are plain text, are read by the CREDITS_TEXT_RE fallback, because the strict pattern alone had left all Green River courses with no credit value.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L167-L173",
+          "version": "repo-lines-v1:sha256:30b773c799e9b7f9e94c6cb51d3a168f84bab1b7930eacde3d88f01f4513ae35:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGNkZGM3MzVkNGU1ZDQ1YjIyMDI4ZDE1MGU4YmNhOGNkZDhjNWMyODMzZDVjNjlhNzU4ZDA3ZTI4ZjIxNjdmNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmQyYjgwMzUxODg4YTg4MmZkNzI1MTU2ZDg0YmM4ZTI2ZWQ5NTdkODBiNzdmYzY4YTYyN2Q2YWY1MGViOWJkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjU0MjgzMjRhNmVlNWY5Mzk0NDUzYTQyZWY1YTY3YjBlODY3OTZiOThmZjA2OGU4MzFhZDMzMGNlOWNiYzg2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWNlNjc1NDZlZWZkNmNjNWY4N2ViYzk5NTI0YTc1N2FhMTM2MDU0YWY5M2MzYTIyMmVmMjZiMjk1ZmU0YjQ3NCJ9"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L33-L40",
+          "version": "repo-lines-v1:sha256:a3985ea11a0be6101809bbe7c113a44214a09e62318812f50c1489617e51da5b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2M0YjRmOGUyMDAzMGZiZDY1NWE0OWYxODlmMzcwMWEzNjVhNTZlMzA2MTNkN2Y5M2E1Y2MyNzBlMWQ3NWY1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODYxZmE2OWEwNzMzOTQ3NzI5ZjdmZmI1Zjg4NTA3ZWQ3MWY2ZDVhZjIyOTU4Zjk5YzU1ZDVlMTllY2YyOTk1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzZkMTdmYWFhZDA4NmFkY2QzN2QyNTdjZWJiMzI0MTJjYjE0NWYzMTYyYmM0YzUxNWM5NDk1Njk4ZWQzYjA1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODVjYmVmMTAzYWZjM2E4MjhlN2EzNzU2NWIwNDM3YTczYzRmMzhmN2Y1OWQ4ODAwZmM0ODE4YjQwZWI4ZGEyOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9a5c125194ad4d6f88c35fedc83c3828",
+      "statement": "TCC credits come from the Coursedog CSV export's credit column, joined positionally to the Active JSON records; the parser raises CoursedogError and attaches no credits if the row counts or the first 120 characters of descriptions disagree.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/__init__.py#L10-L15",
+          "version": "repo-lines-v1:sha256:5dc9ae5b9ffd3827c3137c557463ad0d7439b8b6ad1a36c647a44e849f82e880:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTM4MjAxYTJiZGFjZTJmZDEwN2M3MGIxZTkyOGNhZTEwYmIyMzkxNGI5M2VjZTI2ZjBhNTgzNTNlYWJjZjE0NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUwZDQzZWZiY2FjZTExZDY0N2U3MWUzNGZjYzE5ZWFmNDcxODczY2QwZGU2Y2M5ZDkzMWUyMzY5ZTg0MWRkOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzZkYjE0NGM2MGI1YWUxODQ2M2Y0YWQ5YTMxMmJkOTVjZDNlNjRmNTNiZTk5OWNjNjgyNjcwNmJmMGY2MmEwZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmVlNDBjOThhODcxOTc1ZGZjMzgzYWJjM2Y2ODllNjUyNjM3ZTc1NjZlZjY2YzcyY2RiZWExNjQ3YTUyYmZhMyJ9"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L118-L130",
+          "version": "repo-lines-v1:sha256:72ae04e5fecdfdc9ff4f59cc0bc0df3d7fa23d5ad7d4478460ea927d578cffbf:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5NTE0ZDA3ODIxNGVkNDM5YmNlMzZiZjRjNjdmZjkwNDg5MGY0NzQwYmIwOTQ2ZTU2Y2VlOGY0MzI0MTcyNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2YTcxNTI1NzJlZTg0ZjEwOTA2Yzc0YjlmMmE5MjQzNGRkYWIwZTNjNDI4MTNiMDRlNTk3ZWZjZWM5NTFiMjYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA5ZjkzMDgzYzE5NzEyMWI5ODI3MDBiYThhZmFiZDE3MjJjZjFkM2U3NDA0NTA5ZTgwZWZhMjcyNDdmNjJmMDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI1MmY4MjAwZmM5YzA1NmUwZmE2YmU1ZGYxZjlhMWQzZGQ4YTVhYWFlNTI0MmUxMDE5MjBmNjliM2FiNjcxYTgifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L315-L341",
+          "version": "repo-lines-v1:sha256:e5581465f4905aeb90cef8d55ac2400e45d4bf8f7affee23b0b6e7a6389e9fe5:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmOWE2ODUyNjdlMWE5Y2Q3MjQzZTNlZmVmNzk5ZmNmMjcyYzM1OGQ5MGY0ZTQzMzkxZGIwNjM0OWI2N2VlNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliOGJiNjA3MjhiNDIxYTdmNGI4MjlmZjZlYjM3ZjZmZWRjODNmZWYzOTdjNGRjNjJkMTFjMzFlZDEzMGI1OTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhlZjljNzZhMjBmZWZhYWRiZmRhYTlhZTdhMGEyMDNkNWZiZmEyNWUzMGVhZjZiZGE4OTlhMDU4ZjIwOGYyYWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4MmVmMTE5ZTQxN2M2NjZlMWY0NWVmZmVhZmM1MWVjZGI0MDI4MjViZDY5ZmVjMDlkNjUzZDllOTA5MWIwYmIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4b7d2ac060924e76a91dfa5acb2c069c",
+      "statement": "For each TCC course, _resolve_credits prefers a JSON min/max range, then a prior scrape's range only when its minimum equals the CSV figure, and otherwise uses the CSV's single figure, so variable-credit courses appear at their minimum unless a range is recovered.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/coursedog.py#L173-L189",
+          "version": "repo-lines-v1:sha256:3a866bc77a572a2d6b58cd7b18a8d73532a627ac0224923e551d7196a0d6126f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYxNjJhYThlMWYzNmNlYjQ3OTI1ZDAwMWE5ODc3N2NiZTA4NzM4MGU3MGZlOGNjNWQ5OGYwNzU0YTM1MTI1OWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzMTY4NTQwYzE1Y2YzNDQ3OGFkZDYyMTA3NWE4NWI1NzVkYTgzZDRmMzQ2M2E1NTdiMGMyNzc0MzRiNjU2OTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlNDY4MTBjYjY3ZTQ3MjQ5ODFlOTI2MjIyMTZhMjg1ZGUzMWNlMDViNjUwODQ2OGEyMTNmOTY1NWEwMjhiZjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjEyN2Q5OTc1MjlhNGUzYjZhYTFmMWI5ODFkNDBjMzNlMjcxMTUxNTU1MmJhNGQwMTlhNTlkZTJkMGQ2OWMzNmYifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L342-L364",
+          "version": "repo-lines-v1:sha256:b7777f31e2211ec6bbe70acaca3aafd90437a37fe402ee5b62690b29b5714b8e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZWE4YzkzNzM2ZTJhOGQ2MTgyMjhhNzc3YzNjNjM3Y2M5YTYwZDgzMmQ0MzVkZTgzOWU5YzU2N2UzY2E3M2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ5ZWEzZTBhY2Q5OWNjY2IyMjQ1YmFmNjZmNzYyYjRmY2VkY2FhNTMxOWE5ZWY5Zjg0NmRjMDgxNWIzNGQ1MmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE0YmUyNDMzNjlkOTNmNmQ5NjM3ZWQ2M2RiNmZjZjc5YWVkMjJmOGYwNTMyNmVjOGQ2YWY2ZDFkYmZiY2I2OGYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRmMjExYjk3NWVkYTkxNTEyMjVjMjVmYzY4MTQ0OWY4ZTI5ODEzMjc5YzdkMWUzM2E0MzA4MWZjMDMzZGZiYzcifQ"
+        },
+        {
+          "resource": "repo://parsers/coursedog.py#L383-L383",
+          "version": "repo-lines-v1:sha256:439b7b4322e835d0a92b31f7b69ceabda7ec1861613178b3d398eb43270d3322:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM5YjdiNDMyMmU4MzVkMGE5MmIzMWY3YjY5Y2VhYmRhN2VjMTg2MTYxMzE3OGIzZDM5OGViNDMyNzBkMzMyMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM5YjdiNDMyMmU4MzVkMGE5MmIzMWY3YjY5Y2VhYmRhN2VjMTg2MTYxMzE3OGIzZDM5OGViNDMyNzBkMzMyMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzdjOThlMDIxZjNjODkyYjRjODBhMWI2MjBhMDE2YzgwOTU0ODU4N2EwZjI3OGViOTYyNDAxZTYyOTQ0NGI2NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2Q2YTc1MmMzODViYzU5ODI0MDY3ZWVmMjg1ODgwYmVmMTBkM2ZhMjE1ZjlkNWZkM2ZiOTljYmI4NmFjZGVjZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_458e222e475d4478b7e85efa9025cf9a",
+      "statement": "Pierce publishes no credit figure, so its credits are derived only in the Acalog parser when neither the published-credit patterns match; the derived value is stored with credits_derived and the CREDITS_DERIVED_FLAG review flag is attached at record creation.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/acalog.py#L167-L180",
+          "version": "repo-lines-v1:sha256:92fbe4d3fcd2bc0ded4a329dd74f90f369295fd2d190f10e962f38c84de0150e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjZGRjNzM1ZDRlNWQ0NWIyMjAyOGQxNTBlOGJjYThjZGQ4YzVjMjgzM2Q1YzY5YTc1OGQwN2UyOGYyMTY3ZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4MTg3ZWY4N2U2ZjI2OTI2MTVmMGZlNzM4MjA5NmUxNGMyNzIzODJiNzA4NmIzZWEyMWU0Y2ZlZTJjODg2MjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImY1NDI4MzI0YTZlZTVmOTM5NDQ1M2E0MmVmNWE2N2IwZTg2Nzk2Yjk4ZmYwNjhlODMxYWQzMzBjZTljYmM4NmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJmOTIxODg1N2E4OGQ5Y2MyNGM2NjExNGJjYjBkYWVmZTViMDJkYzcwZDk4OWY4MjNiMzIxZmMyMTNiNmI1OGUifQ"
+        },
+        {
+          "resource": "repo://parsers/acalog.py#L282-L283",
+          "version": "repo-lines-v1:sha256:a413b8e1e2c04d827e7170c2acee2d6d05962251ba6bf1388c234e19cea567f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2U5ZDJhOWM2NDAxYWQ4MDg0ODBiNGIwZWJmZjJmZmQ1Y2MzOWRiZjViZWM1NmQ3ZTU0NDNmODNkY2YzNzJiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDAwODhiNmYwNzBlNTA0ODJhMGQ4MzZlOWZhZjMzY2VjMzhiODI5ZTQ0ZGViMDBkNzkyZDJjMzA4MTc5ZmQ0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWJmNDQ1MTc2Mzg5N2FiOTA4YTA2MDhlODBjZTM4YWY5MzA2ODUwMzEwOTI2ZjBiMWFmM2M3NzA4ZDFiMzIyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWIxZDk2Y2MwMzFhZWY2MTMzNzdjZjBmNjBjMzAyMjlkNTQxNmVkNmJhNDIzODhlMTNlZTVmMWIzMzM5Y2UwYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_88d6b4b9f58247759d5c8b886ccd1e47",
+      "statement": "derive_credits_from_contact_hours converts a Lecture/Lab/Clinical Contact Hours table at 10, 20 and 30 hours per credit respectively, sums the components, rounds to two places, and returns None when there is no table or the declared hours total zero.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/base.py#L147-L149",
+          "version": "repo-lines-v1:sha256:9a43cd0fbabd73cdc7aa58819229fafc3a9e69b69d807633829c9763fc98ce37:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI1ZGFlZDRjMWY0NDA0ODdlZWMyMjY4YWRiYzMyYWFhOGM0OWQ2NDBlMjY3ODk4NjAzNzdmMGM5ODBhMzFmMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTMwNzgyNTlmYjJiZWUxYTUzMWMwMTA2ODcyZWJkMWU5N2ZmYjY2NjA1NmMzMzJkNzVlMTBjYzg3ODk3Y2FjYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWZlNjAzODMzZDU5NWFmN2EyNGUyYzRmZmE4MDIwNWUzZGVkZGZmZjVkNTBkNWY3NjY0YWEwMDEzZGJiMTIzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjQ0OGJiN2FjZDhmM2FiYjFmOTgyNDQ4ZjdjYTIzZWU5OTZjMjVjMWIwOWRlYTc5MGExNTZiYzlkZGU2NDY2ZCJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L158-L188",
+          "version": "repo-lines-v1:sha256:29e341ee7f02fa5c36bda16f8cefaeb16a6636b3556d22b2fc9f8aecfe5941aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxOTkyN2QzZjQ0NmIyNWE0NGNjZTZkN2ZiYjE4ZjQ1OTE0ZjM0Y2U2M2Q3ZjU2ZDVlNzZkNzk1N2M1Mzg3Y2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3NGQxZjcwNjIyNDU1NjYyMjBjNTc0NDk1NWZjYjlkMTRlMjBkNmMwZTI5OWU3NWU3M2FkZDMyNmU2MDI3YTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE5OGIwNjNkOWI0N2U2NTM3OTYyNTU3MmNjZTE5NzY2OWQ1NzY3ZTEyYzE4YmUwNzU2NTJiOGNkOTgxY2U4ZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczMjA3NzgyMGJmN2JkZDQxZDVjODY1OTcyM2NkN2Q3NDJlNzMyM2RkYWM4MDU0NzhkMzcxOTUzZTEwMWVjYmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_49113e236c8945a38d59873cfd7f161d",
+      "statement": "parse_contact_hours keeps an explicit zero-hour entry distinct from an absent one, which lets the derivation and component inference treat a declared zero as not part of the course.",
+      "evidence": [
+        {
+          "resource": "repo://parsers/base.py#L96-L121",
+          "version": "repo-lines-v1:sha256:2dbc961a6b2ff49eab4d27c61faf2b698ffe0e59fee8db88f1fcea0464d8ca2c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0Y2Y4MGQ1Y2RmZmY1ZjVhMTllNmY2MjE1NjMxMzViNWQwMjllMmY1YTMwNjUwNjA1NmE3MTM4MDQ5ZTYwZmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxZDQ1Y2I1MDhiMzJhZjllNDMxMTI3MGM2Y2VkNWM2ZjExOWZiOGJmZmRiZGJmMWNmZjE5NDVhNTllNDUwYjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkNzNiYmZlYjg1MDczNTFjNGE3YjRkYjdlZDY0Mzg0YWY2OGRjMDg1Y2M3OTgxMzdiMDM2ZDkxYzM4MGVjZTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijk4OTQ2YjIwMDZhODQyMzVkZWM0M2JjNWY5MmU3YmIyMDk3ODg5MWUwYjNjMGFlYjEzYTg0NWNjYjUxMjdhMDMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1e5ee18889ea4161a5acbbbe0b770ec0",
+      "statement": "The derived-credit flag text begins with the fixed prefix 'Credit value DERIVED from published contact hours'; the validator's DERIVED_CREDITS_PREFIX and the viewer's DERIVED_CREDITS_RE match that prefix, so the wording must change in all three places together.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L721-L721",
+          "version": "repo-lines-v1:sha256:6aed32ddec495d8f87b00bab3fbf9681a9974ec8a821b78bfe7b3853f9b183b2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFlZDMyZGRlYzQ5NWQ4Zjg3YjAwYmFiM2ZiZjk2ODFhOTk3NGVjOGE4MjFiNzhiZmU3YjM4NTNmOWIxODNiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmFlZDMyZGRlYzQ5NWQ4Zjg3YjAwYmFiM2ZiZjk2ODFhOTk3NGVjOGE4MjFiNzhiZmU3YjM4NTNmOWIxODNiMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2U0ZGMzOTVhYWNjNDE0YmU5ODk2NzEwNTNkMjlhZDY5MjBjYjdlNWU2NDJmM2Q0ZGRhNDdmZmJiZGU5NDQyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDVlZDExNGI1NjFjYzljZTA4MmQ3NDZjZDc5OGYyOTYyNDVkZDZhYTIwYjY5YzU2MGNkMjAwYTU1NjllOWUyNCJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L151-L155",
+          "version": "repo-lines-v1:sha256:39a4285b9a1d16b70099cdf01a7402c0d0bdb07cea47e7ef832b2146ffd28e20:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjExMDhkODVlMGM2MzlmZWVjNDZjODU2ZTRhYTM3NmFiNjJkOWFmYWM2NzE4MzQyZWE0NDI4ZmM3ZDJkNTViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTMzZmU0MWE3NDc1MWJiMzk3NDExYzIxODIyYWNlZjQ1MDBjYzE5NTNhNjgyZWZjNjYwYThhZjYwNzI2YmQ3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFjNzc0ODhiMWI3ODU0NmMzZWRmNTUyZDk4MmM1MzkxOTczNjA0YTliMjk0NjM3ZDRhZmUxZTc2NTE5MGViZiJ9"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L58-L58",
+          "version": "repo-lines-v1:sha256:5b2451c1a764ac66a7e3366882d9d39fdfc9c3b830e8a9b2be9ef9447650d58b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWIyNDUxYzFhNzY0YWM2NmE3ZTMzNjY4ODJkOWQzOWZkZmM5YzNiODMwZThhOWIyYmU5ZWY5NDQ3NjUwZDU4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWIyNDUxYzFhNzY0YWM2NmE3ZTMzNjY4ODJkOWQzOWZkZmM5YzNiODMwZThhOWIyYmU5ZWY5NDQ3NjUwZDU4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWU3Y2Q1YzQyZGFkNTAzNzU3YWRkZmE4MjM1MGE2N2Y4MmZlODIyMDJjMjFiMzk3ZTc0OGQ0YmE5YjBlZjJiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWM4NTU1ZGU5ZmY1Y2E2Mjc3NTZmOTJjMWM3ZTAzZTVlODk0MDRiZDI2MGVjN2Q3N2Q0YmNlMTBhMjZmNDVmNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7edfe1a8dad04559906bd5a1c406cb86",
+      "statement": "The public viewer shows a 'derived' badge beside any credit value whose review flags match the derived-credit prefix, with the full flag text as its tooltip, and the badge is rendered in the public view as well as the decider view.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L717-L729",
+          "version": "repo-lines-v1:sha256:abc8637759c5bf6260cceec7a1aed83de108d6200b56b4e7b60c46bb237220ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0NDE1MjU5ZDYwYjY5YTcxNTJkNzFkYWNiZWY0Y2Y4ODFjOWY2MDVlMjJhOTUxZGRkMDAzNWM1MDk2Y2ZhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyMDQwZTA5NWE5NGUyYWRhNzRlNDIxZjM3MTg3NTFhOTFhODEwYmZkNjZmNDhmNGU5MzljN2I3NDgwZWI2NzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljODMyOGYxMGFlODQzZDE3ZmNmMjZiNTkzODMyMTkyODVmMzhjODAxNGRiYzc1ZWIxMzg0MzZjZGIyNTAyMjEifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L864-L864",
+          "version": "repo-lines-v1:sha256:8f2ab8a48f3962ed45e1f9f3a75e6d293218617628c2b298e29558f0b5a81300:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYyYWI4YTQ4ZjM5NjJlZDQ1ZTFmOWYzYTc1ZTZkMjkzMjE4NjE3NjI4YzJiMjk4ZTI5NTU4ZjBiNWE4MTMwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYyYWI4YTQ4ZjM5NjJlZDQ1ZTFmOWYzYTc1ZTZkMjkzMjE4NjE3NjI4YzJiMjk4ZTI5NTU4ZjBiNWE4MTMwMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2JkZGEyOTJlYThkYTU0ZWM3OGM3NGZkZDg0ZDQ0NDQ4NjhiNDdhZGI1YWQ2YzRiNzcxNmM0NjRkZTk2MTU0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODJkZTU2MzI0NWRiMmJiMWE5ZDQxMDdjM2M5OTgxZDEyOWM0ODViY2VmNDZjZDUwMjJhZTY2ZmFlNGZhOTVmMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c6eed1f91de84c35a859e812d5f23f3d",
+      "statement": "The 164-course validation of the Pierce derivation compares each derived value to the set of values peer colleges assign to the same Common Course Number, and passes when at least one peer matches; peers disagree among themselves on lab sciences, so the check is inside the peer range rather than equal to the modal value.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L153-L170",
+          "version": "repo-lines-v1:sha256:0cb6756122fe71b2756c2342be335ec520f0394afe510c685f8a7423055e8878:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwMGY4ZmZhZThmNGViYWQ1OTRiZGY4OWIxY2JiNDNjZTIzYzdhMDkwNmMxODMzNDRmZDRhZDQ3YTQyOGEzMjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlY2M1Y2JjNzI2Y2U3NmJiODY1NmQwZWY1MTg2ODNiZDZiZDE5YTdmNmJhZGNjMjFlMzAwZWM4OWUxMTQzOWQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyNzYyZTI3Y2M0NmM3YjAzMjA4ZjE2N2JhZWU0ZjhjOThhNTk3YTJmZmMyNTk0Yjg5NTViYjM4MDYzNjNkNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFhYzNiYTVmZjg4NDZhY2JlMmEwNjE2MTZlOWViN2M4MDgyZTkwNjJiZTBmODJmNGVkNjE5YzAwNDkwOGVjYzYifQ"
+        },
+        {
+          "resource": "repo://parsers/base.py#L166-L171",
+          "version": "repo-lines-v1:sha256:5b035d417c449bf69a5772a5814e4e2a96591d7a33bcd08c960f03b923b023be:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM3NGFiZGYzZmI5YTk0OTQ3NWQ2MWY5MTczYWQwYjMxMTFkYmRkM2I0N2RiNTZiMWZiNDQwNjgxNWFhYjY4ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQyZjc3OTI5MzEwYzc3ZTg4MWRmNjRkYjQ2NDQzYzYwN2E0MzRkNTFlY2ZkMDk1ZDc0Y2Y0NDJjYjlhNjdlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzlkNDgyODM2YWEzM2U1ZGVmNTY3MjczM2Y5NWMyMDhmM2YzZDc2NWQ4NzYxYTQ3NzVmN2EzOTk3MzYyYWE1ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTlmOTM0ZDM5Zjk0YTMxZGZjMmQyYzg5ZTI3NWUzOGVmYWYyNzg1NGFmODZlZTUyMmZjYmU1Y2Y1YWU4MzlhMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_792c59812025480f8a3d7908d4f681bd",
+      "statement": "Pierce derived credit values are not published by the college and must be confirmed with Pierce's registrar before they count toward a graduation requirement; the flag text and viewer badge carry this instruction.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L165-L170",
+          "version": "repo-lines-v1:sha256:8500609ad6707c9480f9fb24d1c7a278e5510c67567774d7c8e023dec44171a3:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQwYzA3NTQ5YTA3ZmMxODUzN2Y0MzJjNTdlNzA5YTVkZGU2MWQ3YTFiY2FlZWMyZGQ3MmY1OGIxMWUwNjdiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWVjYzVjYmM3MjZjZTc2YmI4NjU2ZDBlZjUxODY4M2JkNmJkMTlhN2Y2YmFkY2MyMWUzMDBlYzg5ZTExNDM5ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGU3YTJjZmYxMWU2OTBiYzcyZGQ4OWIxMTVkMzg1MGU5MmJhMGZkMGYyMDBjYWY4NDE3MmE5ZmE2OGUxYmFjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWFjM2JhNWZmODg0NmFjYmUyYTA2MTYxNmU5ZWI3YzgwODJlOTA2MmJlMGY4MmY0ZWQ2MTljMDA0OTA4ZWNjNiJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L151-L155",
+          "version": "repo-lines-v1:sha256:39a4285b9a1d16b70099cdf01a7402c0d0bdb07cea47e7ef832b2146ffd28e20:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjExMDhkODVlMGM2MzlmZWVjNDZjODU2ZTRhYTM3NmFiNjJkOWFmYWM2NzE4MzQyZWE0NDI4ZmM3ZDJkNTViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTMzZmU0MWE3NDc1MWJiMzk3NDExYzIxODIyYWNlZjQ1MDBjYzE5NTNhNjgyZWZjNjYwYThhZjYwNzI2YmQ3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFjNzc0ODhiMWI3ODU0NmMzZWRmNTUyZDk4MmM1MzkxOTczNjA0YTliMjk0NjM3ZDRhZmUxZTc2NTE5MGViZiJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L173-L174",
+          "version": "repo-lines-v1:sha256:71af18f9457b597ecdfcf6f8bc4682f989696ad9462b4a6beb6fd0d2734d15c2:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzY5NjU3OWRjZDk1YTkzYWI1YTdmYmY3M2UzODcyOTUwMzU1ZTRmZTUyNGJjMTgyY2JjYzIwMjY2ZmUwODYyOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQyMjE5YWY1YjQ5Zjk2MGU4YTBiMTNlZGMyMjY3MWVlM2Q1NzIwOGRlY2RmMTJhOWJmM2NiYzRlODc0MTY2OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOThhZGMxMjIxZjI1MWU2MTQ4NzVhMGFlYzliZjZkMWVhYjE0OTIwMWJmZmQ3ZmNkNjk1ODBiNTlhOTRkNDE1MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDRmMmE5MTQ5ZjI0MzAyNTllMzUwZjk0YjFhZjI1MjBiM2RmYjk1ZDAyYmI2YzZlNGZiN2JkZDIzMGFiMDIxMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5834e42b326d4c96bf196ed64e12cc04",
+      "statement": "validate_credits errors when more than MAX_MISSING_CREDITS (25%) of a college's courses lack an hs_credits value and warns for any smaller number of missing values; CREDITS_EXEMPT is empty, so Pierce is subject to the same threshold.",
+      "evidence": [
+        {
+          "resource": "repo://validate_dataset.py#L113-L135",
+          "version": "repo-lines-v1:sha256:fc484e820483662eb427bd2a4f47dc7ad8ce0da5b1a9baa2383fea0d20589796:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk0ZjQ0NmI5NGUzOGI4MDRiNWY5MzEzNTRkNTI1MzY4NTY2MWI1YmQ3ODg1ZDdkMTI3ZGIyN2NkMGNmMzA3MTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVhNjg1MDZmYzNhZjhhMDJlNWMyYWU2N2MzNDBkMTU4MGNjYzNjYjk4YzNiOTgyMTlkZThhYzAzMWE0Y2NjY2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImRmOTNiNGExMWE1MzNkMjFiZWNkOGFhMzE3NGNmZWU4Mjg1NWQzODUyOTZjYmM1MzEwOTM5ZGNkODJlNzY3ZmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiYTYyY2M3ZDViOTM0OWFiYWJlM2E5MDUxYTJlMDE3YjcwZWIwMzM1NGJlNzQyMzIzMmY5NzA5Zjc2ODk2OGQifQ"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L48-L56",
+          "version": "repo-lines-v1:sha256:d57a94a80c49bf01a9cbc3131e9bfaaa59c9e82b3efac9e0d14ce744095a3890:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjc3ZWM3YTFhOGFhNTFlOWViZGY0ZGE1M2NmMmMzMThjMjg0MzhjMzEwOGM1YmJkYzBiNTg4ZDgzNDQ0NThhMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTY0NDI2MDllMzlkNjM3Y2I2YWI1NjExZjMxYjk2MDY1MjI4MDJiOWJmNDhlOGNjNzYwNDczZGJlZDJiOGQ4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjhkYmJlNWQyZDg2MDY5MTRhMDc4MjQ3YTI2YWI4MTRkNzM0ODk0MjkzMjM2ZGYyMGUwMjVjNTVmYjVlN2M3MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDUyODQ3OGYwMDUzM2ZkNWJiOThiNjEyOWNlMzczOGE1ZDNmZmQyNDczMTA0ZjNkNTExZWM4OTMyNjNiOTA5MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_25ec7b0136864729814831c6df43e9df",
+      "statement": "validate_derived_credits fails the build when any record carrying the derived-credit prefix has no hs_credits value, and otherwise warns with per-college counts of derived records.",
+      "evidence": [
+        {
+          "resource": "repo://validate_dataset.py#L194-L212",
+          "version": "repo-lines-v1:sha256:115c63188aab8e54b100006b93b0a05830d4cd9cb507617525b1ba32c60d27d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMzNTdkZWQ2ZmM2ZDE1OWYzN2VjYjkzNTA3NjBlZjVmZDkzNmMzOGY2NzY4NzRiNTdhMjQzZmQ3YWJhN2JlMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwZjk3MzZjNmVjMTRlZmNmNThmYzNjNjYxOTEwZDBhYTZhMDE4ZmFjMzFjMjIxNjc0OTg4NGM2MDk5OWFmMWUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNkNmNmYjZhMjdhOWE2NjJmNzFkMDJiZjlkZWE1Zjc5YTZlOWNlNTZiYzVmOGI3ZGM0YTQ0ZjUwYmZhZGY4NjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJjNzkxNWVjODBkMTY4OWU0Zjk1Y2Y2ZjIzYzg4YjYyMDMzMzY0ZDViM2ExNDVmNDA3Y2ViMjMzOWMzMGFlMTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_563a79355af341c395a78d78405c360c",
+      "statement": "The validate_credits docstring describes the Pierce check as lecture/10 + lab/20 matching peers for 139 of 150 CCN courses; it omits clinical hours and uses a different count and criterion from the 164-course result recorded in PIPELINE.md, so the two figures must not be compared.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L153-L163",
+          "version": "repo-lines-v1:sha256:4ea6998645e8b2b74854e6107e6f165fe7dc11c345ec9b2bc993c9d847af4c8b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUwMGY4ZmZhZThmNGViYWQ1OTRiZGY4OWIxY2JiNDNjZTIzYzdhMDkwNmMxODMzNDRmZDRhZDQ3YTQyOGEzMjkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE0OGQ4ODg5ZmQyOThkNTRlMWM2ZTZkY2EwMDY3OTc0OTMxMWIyMzljNDg0ZWNkMWM3Yjk1YmNjODVkZTI3MzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyNzYyZTI3Y2M0NmM3YjAzMjA4ZjE2N2JhZWU0ZjhjOThhNTk3YTJmZmMyNTk0Yjg5NTViYjM4MDYzNjNkNTkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ2YzA2Nzc2ZTE3YzAwZTllYzRiZDFiMjJiNGQ5OTQ2NWEzN2E1MWNmNTU5YWI2OWFlNWZhODg3NWEyY2I0NGMifQ"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L113-L119",
+          "version": "repo-lines-v1:sha256:8ae1d3c4617575824c3bc4ed18724fd5eb0d51418feb913ae942a78c95f55f8d:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTRmNDQ2Yjk0ZTM4YjgwNGI1ZjkzMTM1NGQ1MjUzNjg1NjYxYjViZDc4ODVkN2QxMjdkYjI3Y2QwY2YzMDcxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZhNzE1MjU3MmVlODRmMTA5MDZjNzRiOWYyYTkyNDM0ZGRhYjBlM2M0MjgxM2IwNGU1OTdlZmNlYzk1MWIyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGY5M2I0YTExYTUzM2QyMWJlY2Q4YWEzMTc0Y2ZlZTgyODU1ZDM4NTI5NmNiYzUzMTA5MzlkY2Q4MmU3NjdmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDlmNDljMWIwMDM5YWNiYzc0YTA3ZTcxYjUxMzRjMjA3MWMxMTY2YTQyYjYwNmVlMGIxMTk2MzUyN2Y4YzUxNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_588073242deb4488a30199cdd448ae51",
+      "statement": "classify() carries ingest-stage review_flags forward from the incoming record and removes duplicates while keeping order, so the derived-credit flag persists through re-classification.",
+      "evidence": [
+        {
+          "resource": "repo://classify_courses.py#L504-L506",
+          "version": "repo-lines-v1:sha256:47ada4c11992b2c080adbe59e7e03cdbd4bed049b354bfc26cf4f9d1f323d4ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTc4YjM3MTVlMjdkYjM5OTAzNGQzYTRlOTkyNjhmNjlmNDRjODNjZDk3YjE1NDFhMjNmMDJmNGViODgxYjBkMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFjMWI0YTI5OGY3ZmMyYTE1MGE1ODJkMjFmOTUyNjYxZGQwYWNhYmYyMTY0NmVlNmEwZmFkMWNmOWQ3ODAwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzIxMDNmZWI5YWEwZGJjYjVhZjU3NmNiYTEzODk2NThhMWM5ZTdjNWViYTFiY2YwODVjZTdlYjMxNWM2MjU5ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODZmYzJkYmI0YmM3YmI4NjY4NTUwYjY5Yzg4YmQ4Zjk2ZTg0MGIwMzAxOWM3ZTQxYjBhODYyNDhhYWZjYmRhNiJ9"
+        },
+        {
+          "resource": "repo://classify_courses.py#L585-L585",
+          "version": "repo-lines-v1:sha256:a89b229eb3b6ef35f64cc60f0155863f59c301ff8d34fc179120fc0912117f94:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg5YjIyOWViM2I2ZWYzNWY2NGNjNjBmMDE1NTg2M2Y1OWMzMDFmZjhkMzRmYzE3OTEyMGZjMDkxMjExN2Y5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg5YjIyOWViM2I2ZWYzNWY2NGNjNjBmMDE1NTg2M2Y1OWMzMDFmZjhkMzRmYzE3OTEyMGZjMDkxMjExN2Y5NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTU0YzZjZGEzNThlZTk2OTBiZDNkYzYwYTZhMzc1YzljZGNiMGI5ZmQ3NDI1OGM3ZWJlZTlhYjZjNmEwOWYwNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGUwNzUwOTQ0OWQzOWNiNjc2YzNhZmEyZGEzNzIxODRjMjU1MGQyNjY0MmJhOWU5YjZlYmNjNTVmZWYzMGRlMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f706866689c748fc8042f128d1f585f9",
+      "statement": "Sub-100 courses still receive an hs_credits value but are flagged for Fresh Start (Open Doors) review.",
+      "evidence": [
+        {
+          "resource": "repo://classify_courses.py#L511-L513",
+          "version": "repo-lines-v1:sha256:64db1dc40459103d5c2c8aa8b6262d1c9cec39888365f93becbb96b22888a2b0:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjNmNjI0OTVhOGM5N2U3MWExMDJmZDkzYWQwMjQ5NjU1ODFiNjRiM2YyYTEzOGViZmRiZmIyZTcyZjhhNWQzOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODYwNmY2NzE0YTBjYWRhNzdkZjlmNmFlODJmMDg4NTdhYjBkZmFkN2I3OTc1NmJmN2JkYWJjYTdiMmRhMzlhNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFlNTcxNjBiOTg3ODg1OTNlZTZhODg4NDFiOTgzOGZlYjA2ZWIxMDNmODA3MzE2OTMwZWJjNDZjMzViYzg2OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTVjZTYxZTliNzIxOTY3NWMyYzA2Y2JlZjY0MzA2Y2YxNWY2ZjRlODg5ZmQyZTc1NzEyY2M0OTczNmRkOGQ1ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_412fc40a1964477097ce5f42e12e7677",
+      "statement": "Pierce's Acalog configuration pins catoid 17 while labelling catalog_year as 2025-2026, although catoid 17 is the 2023-2024 catalog, so Pierce's contact-hour data is older than its label.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L172-L174",
+          "version": "repo-lines-v1:sha256:d8c9310187f28d22d9e580a0c60df20e9cd323a0bfca79dc701849a7a509f15d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjNlYzI2OGU1M2U3MWY2YjIwOGUyYThhZGEzMjg4NWRlMTY2NGQ2NzBlZDc4YzE1MGYxNGM4NDYzN2Q4MTU4YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQwYTI2NDFiMjAwNzM2ZWI1OWNmNzQ2ZDhlMzFlM2Q5YTJkZDZiYjQ2OTQ0MjBhMTBlNDgzZjE2YTViNDBkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDQ5MmNhODg5MTk0YTdkYjYxOWU2NzFiZGI5NjQ2ZDM3MDBhZDc5OTUwOTNkZWU5NWI1N2JkNGNkN2Q0ZjA3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmNmNGU3MGJkODU4MmI0MWVhNDZiMTFkZTFmYjAxYTM3Mjg3MTA1MGI0MTNlMDUyMTUyZDA0MzRjZTc0YjUxZiJ9"
+        },
+        {
+          "resource": "repo://build_dataset.py#L85-L93",
+          "version": "repo-lines-v1:sha256:4116199665668e760c7e692eeac17f98948bec6f45f83667ab4b8ab3898b0c56:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWEzZTk3ZTdjMWZhMDA5OGI1YjYwZGNkMWVlNzI5ZmIxNGEzMDM1NDQ5YWE3OTg3NmM0NzNlMjY4MDZkNTQ0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjIzMGZiNjIxNmRiYjdhNjk5MWU3ZTc4M2ViODljNGJhMWQ5YTk1OTdjY2UyYjBjNzgzN2Q4Y2Y1OTljZGY3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjY0NmM5YzhmYjg3Zjc1OWNmNzVkZmQ1ZmJjNGEwMzE1Y2UxY2UxZTc4M2RjMjcwNmJkMzQ1ODkzMDAwNzg0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDI0MmEwNzllYjg2YTU5M2I0ZmZlZDg5MGQzY2MyNTk4NGUzNTcwY2RlM2ZkOTY0NDQ2ZDgxODI2MDliYzRhZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8892f31b0614f7b81049dc24d713d81",
+      "statement": "Of Pierce's 947 courses, 945 carry a contact-hour table from which a credit value can be derived; EMS150 and SSBH125 have no table and keep no credit value.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L143-L151",
+          "version": "repo-lines-v1:sha256:864ef252a9aadcbe3b121efcbc1f2e825ba7b00af1c702bc2fb7688b38289a00:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmFhYThlNjBhYmFjODQyN2NlYjk3NGYxYmEwZTQ4YmFmZTZmY2ZiZDIwYmNhNTI4MjQ1OTAwYzE0Njc1ZTEzNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTk5NGNiNjI4MGVlNjUzMDEwZDQxOTUwZjhkMTg5OTUzYzZjNGE3OTFiZDVmYzgxMDJmNWMxYWUzMWZjYmE5ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjkzM2UyYjc0ZTU2MjEwNThjOGE1YWEyMjljMmY1NDA5MWFjODlkMWRhNWRiN2U1ZGMwM2RiOWNjY2FmZDg1NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjdkNmNmOGI0MDYxZTI4MWNjNmIxZjdiZGRiYWE2NTBiMzJlNmZiODQxODUzZTRhM2ZlMWZkNjdjMGMzMDY2ZiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}

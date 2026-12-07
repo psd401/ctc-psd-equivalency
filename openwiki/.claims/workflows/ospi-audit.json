@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:617f3ad9449ba0a7ee03fbe134cc1499487be66ee1afcab9cb5486c5f40016aa",
+  "claims": [
+    {
+      "id": "claim_fd5d30e9464744d48d82f0b9b503a991",
+      "statement": "audit_credit_type.py selects candidates from ctc-courses-classified.json, read relative to the script directory, keeping courses whose credit_types contain the target, whose confidence lies within the inclusive --min-confidence and --max-confidence range, and (when --include-institutions is given) whose institution is listed.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L182-L189",
+          "version": "repo-lines-v1:sha256:06eee96a3fd530d74db2bcc0b15b129c322b0ba15e636c1e96644822158e77e9:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzdjNmVlNzlkZjExNGNmYjJjN2QyNmI3ZTYzNWNiMTUxZmFhNzBkMzUyZWM3YTE2NDJhM2MzMjE4YTAwY2E0MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWE4ZmRkMDc0N2ZiNmI0MDVhMGJiOTNlNTk5ODA5YTE0YWViNzA2YjVmYjUyYjVjMjljMGM1NmYzN2QxZDdkNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODkzYmQ2NmUyYmI3MWYzYjhhOTI0MDY0YmJmN2IwN2M1OTAzYTc3M2ZhNGY4YzM1NDYwNjAzODY2NzFkM2E3MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDhmZmMzYTUwMjYwYmE0ZTRhNWJlMjQwNzUwY2MzOTdjMDk2NjU1NmIwYjBmNzEwNzVmOWQ5OWIyYTdjNDRkZiJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L19-L21",
+          "version": "repo-lines-v1:sha256:04df37c354fb5411ca5fa496296f564f758e32a71b42178e2604af88a46d996d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2QzNGY4MDMwNDk2Mzg5MjA2NmVlYjc1MTk5ZTUxY2NiMzk4ZjEzNmJkNzAzM2UxMDlkNjExODQ3YTliNzJjYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDY4YjcxMmQ2M2I5NjNhOWJlMjIzMGUyMGU0NWNlZmQzMTc5MzA3ZTlhOWQwYTcxYzRhMjk0OWEzYjA1ZmYwZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjE2N2NmYjcxZmNiZGFiNzEwN2Q5YTVlNTZkMDhkOGU0ODE1ZmRhMjI4NmMwYTAwNzJjODZmOGRkYWRjMjc1MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjFlMWNjZmNiOTUwZWIxMzY0ZmExNjg5M2M2YjU2ZjgzYWRjYWExNDFkNTFmYWJjNjI4NTY3MWJkNjhhMzBjNCJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L192-L198",
+          "version": "repo-lines-v1:sha256:6ec812162d615d2ddbf4e24a8273c540e3b1ffb9a69e3b8968202aea30b8481a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RiYmJlYTU3OGFhZmI5Y2Y1M2E4MjM5MDE2MzFmZTg0NDdjYTQ5YmMxOTljY2RhZjU5MDc2NzNiZTA0NWViOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWRkMjQ0NTgyYjZmYjAzZDIzYjg0MTVhYmVjZDM0NmIwYzlmNDY2YjZmNzUyYjA2ODE4OWNlN2U5YTJkYzM1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTYwNDU4ZTIyYzg4MTNiNjcwNDk3OWQwMzNmZTJjOTk2MWEyOGJlMjBlYmQ2MTlhYmEzOGRkNzMyMmJhMjZkOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjJhMTc1ZGE0Yjc0NDZmZTZmYzE5NTUyNmI1ZGE0NDk5NjVmZWRhZmVlMGVmMjMyNzc4OGZmZmZkMGRhYmZiMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a3a3009922f04f9c9d7f5c8b34866ad1",
+      "statement": "The --max flag truncates the filtered candidate list to its first N entries in file order, not by confidence, and 0 (the default) means no cap.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L184-L184",
+          "version": "repo-lines-v1:sha256:77635901b6bfb8f80ee54c0bf4fa428d306235b29f5644e8ced3b1199bf62f01:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2MzU5MDFiNmJmYjhmODBlZTU0YzBiZjRmYTQyOGQzMDYyMzViMjlmNTY0NGU4Y2VkM2IxMTk5YmY2MmYwMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzc2MzU5MDFiNmJmYjhmODBlZTU0YzBiZjRmYTQyOGQzMDYyMzViMjlmNTY0NGU4Y2VkM2IxMTk5YmY2MmYwMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDYwNzA4MjBlZDAyYWEyNTNlYmVkM2FlOTU3Y2I4YTFjZTUzNjNlYjFlN2JmMWFlMGIzNTMyNmEyZjMwODdjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ1M2I4ZjdjZmU2Njc2MDE3ZTVmYzRmODMwMzQwODQxMmRkMzdkZDdkMDYyZTYyNDA1OGNkMDg0YzY5NmU3YSJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L199-L200",
+          "version": "repo-lines-v1:sha256:eaac424455d7bb0e39f3e801813eb19fdaae212944d78728899ceb3de86415c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODRhNzkwOWQwNzAyMjY4MDE0YTg3YjExODY4NTExM2QxODI4YThmMDI3NjA4ZGFlZGU4YjI4NjE0Yzc3ZjZjNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGJhMDFjMzJkNGYxNTlmMGU0MTJjN2IyYTUyZDA1YmQzMTEwMzM1Nzg1ZTZkOWRjOGVhYjVmMjQ3ODcyZDI5OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWE4NTAzMDU3MDEzMzkyMGY4Mjg3NDYxNTM0NjZiZTFlZjNjZDg1ZGIzMmFiNTZlNjgzZDA5ZmEzZjExMzU3MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWY4N2ExMWNmOTllMWI2OThjMGE1YjgzMDY5NDNkNWFlZDA1NmI5NTU1MzI0MjU4NWRmMjk1Y2ZhMmJlMTliYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_654eda81f6c540259ae145fcfc3d96cb",
+      "statement": "--dry-run prints the target, the candidate count and per-institution counts, then returns before any workflow file is written, so it is the only validation the audit tooling offers.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L201-L209",
+          "version": "repo-lines-v1:sha256:ce194e0d4ee4ddbeb9cc4710fa43c6d0585445548775fe4e6854840dcd70d13d:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY5OTRmNTEyOTVjN2M4M2FjZmU2OGEwMTlkZGQxNmJmZDQwM2YzNGM0MzBmMjNkNGZkYmE0NGVmM2M2MTgwZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWI1YzgyNjMyZmM4MmQ0YjJjMzQwZjQyNTU4YmEzZGZhMzFjNzY1NWRmNmZjYzE2OGI0ZmRjZTU3ZmFjNjA0MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmE2YWYzY2NlZDk1YjFkYTdlZWI1OTY1MzM4ZDg3NzliZWE5MTVlZDMwYjM0MmJkMWE2YmRmMWUxZTkwYjFhNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjlkNDRjNTFkYTYzYjM3OWU2M2ZiYjQzZDlmM2ZhODZkMTMwZjZlYTczNmYzYjNmZDJkNjRmMGUwYzk3MzIzYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e554db3ce7814a439105280b923a87d8",
+      "statement": "Without --dry-run, the script compacts candidates by trimming descriptions to 600 characters and keeping only secondary credit types, to stay under the 512 KB workflow script cap, then writes a self-contained workflow to /tmp/audit-<slug>.js and prints the Workflow invocation and the follow-up apply command.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L211-L257",
+          "version": "repo-lines-v1:sha256:40545c4b4b8d351522961aa1df4ae1fe2282d8bdf6029a0afcab120de309b624:eyJzZWxlY3RlZExpbmVDb3VudCI6NDcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNDMwNmY3N2RiZThlMTMxNWU5NGFjY2FmZDViM2QyOTY1ZWZkYzgwNzUyODU1MDc3OTVlMWQ2ZDlkNTZhYzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFiZjk5MTU5MjQ0MjllNTg1NGU5NzUwZWY1MjZmNjk3MWJmZTM5YThmOWUwMWUwMzMyMDQ1NTE4NzY3YjM4MzUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0NTQzNTY4YWEwNmU0NzMyYzA0Yzk1ZmQxNzdjOWY4OGFjMTY3MTkwYjFlNzI5YjFiZjg3NjA0NTIxMDEwMzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjNkNDEzNDBjYzIzOWExNTljZTliNjAyMmU5ZjYzMjI4MzJlMmVhZDc2Y2FlOWU0NzU0ZDIxMGViOGZiNmQ1ZTgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5d7b853b974543c891ba94fcac651f57",
+      "statement": "OSPI_STANDARDS_HINTS seeds the standards-research agent with a per-credit-type k12.wa.us reference URL; the Elective entry is None and any credit type missing from the map receives an empty hint, so the agent falls back to a generic learning-standards URL.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L23-L41",
+          "version": "repo-lines-v1:sha256:d72e4446f67b6f7365b9dbe842a486b505250e0dd553e8e643ca0c4961ae92c0:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjE2YzZjMGNiMjQ0MzdlMzUxNzU1ZWIwMGE3YTYzYmUwNDFmMmM4ZjQ2M2Y0ZmUxMWY3MmJjOTIzMzRkYWFkM2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk4ODAzZTNjMDJiYmFkM2I0YjhlOTM3ZmYzNGQ1NDAxYmI5Mjk0YTc2ODM5YjU0NThjNTYwMjMyN2I1NDY0NjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZlNDkxYzAwMzJjNDY5NzExYTE0NTBhNTRkNDA5N2EwMzk5NjA1NDM4YzQyNmRmYTcyNzQyYWQ4MmEzYTgzYmUifQ"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L231-L232",
+          "version": "repo-lines-v1:sha256:d83573e53b3f349d1c64cbce5c291efb91a52949ed8c142c66628cd8be3e35d6:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2I4YTQyYzIwMTY4NjE1YzdkMWYyNDJiZTNmOGIwOWQxZTJkYjdiZDZlZjhlNGNlMmQ3NDdkY2Y4ZjBmZmE2YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTVmNDkyODJjNDM3NmMyZDY2YjVjZTQ1ODgyYTQ0MzAxYjJmZjUxYjQ3OWZlMjFiOWNiNGVjYTdkMDhjYjYzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWY5Y2VjZjFhOGNlZDlmOGUzOTQ0NzZjY2NmYmI2ZWUyYWVjOTMzZGMwNWI0OWFiZTg0OTI1ZmZiN2E2ZDhhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDllZTAwMWEyM2JjYzE2MDM0ZmJjMDA4M2NmOWEwOTJkOGVkZDIzOTlhMGFlMjc2ZTFjZDI0ZjY5MjMyNGNjMiJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L91-L91",
+          "version": "repo-lines-v1:sha256:5d3f19988eda6c7288ccfd6b38ed4d608a43fc987abc04a592565e719581b981:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQzZjE5OTg4ZWRhNmM3Mjg4Y2NmZDZiMzhlZDRkNjA4YTQzZmM5ODdhYmMwNGE1OTI1NjVlNzE5NTgxYjk4MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQzZjE5OTg4ZWRhNmM3Mjg4Y2NmZDZiMzhlZDRkNjA4YTQzZmM5ODdhYmMwNGE1OTI1NjVlNzE5NTgxYjk4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGYyZjlhMjI1MDUwYjBlYWRkNjRmZTg0ZTg4ZTQwYTA4ZDY4ODg0YTM4MjUyN2FiNDFmMWQ4ZDVmMDFhZDlmMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2JkMDFhMTdmMDJmYTkwNmUyMThjMWUwNDZlYmJjZWI1YTZmZjY3NjE1NTM4MjQwNDRjZmRjMDUzNzQ1MDkwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_38ed5b1f20954c3ca17c0c759c8b642a",
+      "statement": "TYPE_FRAMING supplies the per-credit-type description of misaligned course topics; credit types without an entry, including Elective, receive a generic framing sentence instead.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L233-L235",
+          "version": "repo-lines-v1:sha256:d9ee001a23bcc16034fbc0083cf9a092d8edd2399a0ae276e1cd24f692324cc2:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjllM2QwYjcwNmJiZWIzZGI1NmU3MDA5NjYyNDQ3NzZkOTdmN2MyYjMyOTEyNDdkNjU1NTQ1YmFmYmMwODE1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjZhYjdiYTIxNGI0YTYyZTU4NjJiY2QzOGIxYTNjMzk3MzZjMjliMDFlNzc5MzJjZmU5ZDA2OWMyN2U5MzEwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzZkOTIzOTEwYTI2ZmU1NDdkZDhlYzhmM2EzNzhkYmU4OWQwYzczYmQxMWFlMjkwZDE0OGQyMzdlZGE0OWNjMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjNiZDQ5ZjQwYTEyZGEyZDA3OTY2NjM5ZDUzNWIzZTYyMzQ0ZDc3MDYxZDE4YWU5NzkyYzdkMmIwZWRkYTc0MSJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L43-L59",
+          "version": "repo-lines-v1:sha256:89df2355f4e3fd5599a8617d0bba55e59438ffc25c8ce77c0ee32879866ee4d1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYwY2RhYzYyMzY1MWM3M2VhYjRkMTMxZDc0ZmQ3ZjkyZGQwNzkxZTUyYmM5NTAzNzhmNjVhNmJlNGJmYzY5NDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBlNGZmN2ZkOWUxNzY5Y2E2MzhiYTZmYmExY2YyNTU5MDdlOGUxMmQ3Y2MxYzUxNjRlNTcyNTMwNDE4ZTM2NjkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjkyNDZjYmJiYWYyMGZiNWE2ZjM1YTY2NDM4NDJjZTRjNzRlODNlNGRjZDU3YWY0M2MxYTVkOGE2OWQyYmY4MGEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ca2a1d08ba84014a7dae0fb9446ea96",
+      "statement": "The generated workflow runs three phases in order: Standards research (one agent returning summary, key_strands, misfit_topics and source_urls), Per-course verdicts (one agent per candidate run in parallel), and Synthesize (a Markdown report returned with the standards and the verdicts array).",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L103-L104",
+          "version": "repo-lines-v1:sha256:c39781d356c80ad8e50f609e8398ef8a7b89db0be77ba9b0c4558b1a70cbc44c:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDdmZjk1NzRkNzM5NzJmNDliMmIyOTNkYTA2NDc2ZTMzNmIxZjAwOGZmNGVlOWM3MzNmOTFkNzIzODJjM2U3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjgwMDIzYWU1YWI3MThlMWUwYTdhZjhiOTMyMTNlNDkyMWRjNjk5YTAwMWYyODhmMjEwNTIwMGExYmJkODQ0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzVjYmIyZTU4NzYzMDJhNmYwMzE3NzRiNDJkZGYyZTZlNGM4NGYxNTE0NTA5MjU4N2M2NDJlYjQ3MDgzMTQyOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmZmNWJmMTBiMWE5MTk5Yzc0ZTYxNTM5NDc3YzVkNGQxY2Y4Y2JkMDE4YmQyZTg5YWI4NGMzZjgxNmYxN2ZlZSJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L121-L149",
+          "version": "repo-lines-v1:sha256:cff6459c6ecf911de853c41ad7483ce5f13c074fac4da952a8b289dbe33bcd72:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcyODZiZWE5YWE2OTNkZjViOTI0NDQ0OWE3MDRmYWZmNmYwNzBiNDIzNmNkY2YxZDU1YzBkNWE2NGJjY2JlNDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzZTE3OTFjNjViNWE4MjJhY2RjNGVkMjAzZGQ2Y2E2NjhiNjAyZDNhNDMyMmRmZWJmZTUxN2VlODRjYmUxZmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFkZWQ0YmIwYjhjOTQwNDEwOGU5MTc3MmMwNWYyNTRiOWEzNTlkZTAzYTNhNGY1YzFiMzIwYzYyNmMwMTY3ZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjY2ZmIxNWFiNmRlMWM5MDFhZmViNThkYWNjMmRjYThkMTc5ZDJkNjQ2MzkwM2ZjNzZkZjE4YzlhMDU2MTNlOTkifQ"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L151-L177",
+          "version": "repo-lines-v1:sha256:c91d96a42832c7afbdb00567a9c250e599a81b8e687e77b3a434742870acf0f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3NzM4MGJlODUwYTBjZTdjZDkwZjc0ZDZkMTNkMmU1ZDVjMDU3YTJkOWY4MmMyODAyMTQyMzFhZmIwNjc2MTkiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNhZjFhZDRiN2ViNGU3ZTIwMzg3NTA4N2Y3NTg5M2ZkOTBlYWZlNjlmY2ExZWI3MjhhNGRjMDZlZTRlZDUwZGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU0NTJiMWUyNTAzZTcxYzg0YTExMTZlYWZjNWMwODgyZTMzMTg5ZjQyNTFmZGRlNTEyYmVhOGQ4MTVjZmZmOGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM4YWU2MGEwOWE3ODRiNDdlYTA4NTMxNmJmZjkyYzY4MDExZGQ2NzBkODlmMjhkYWY1ZGE5YmI2YWU0MWJjNDIifQ"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L63-L99",
+          "version": "repo-lines-v1:sha256:1f89b2f8942e788bd52f3c078c1a399ecf2a2b5715f6e092234e15084e90f460:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2MmE2ZWE0MGVkYTBhMDQ1MDhhNzg0NmUxNzJhZjc0MzQwOTlkNWVlNTU4N2NiN2VlYTA3NzkwODNhNjc1MWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhZmJhMDUyN2MzOTUzYzRiNmUwZTViNTczOWJhODM2MTJmODA1M2JjZGM5NDY2NzMwMTkzY2QxZDU5MGI0MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyNDZjYmJiYWYyMGZiNWE2ZjM1YTY2NDM4NDJjZTRjNzRlODNlNGRjZDU3YWY0M2MxYTVkOGE2OWQyYmY4MGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM1Y2JiMmU1ODc2MzAyYTZmMDMxNzc0YjQyZGRmMmU2ZTRjODRmMTUxNDUwOTI1ODdjNjQyZWI0NzA4MzE0MjkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c54dfd51ed5446378bb897f5478299b3",
+      "statement": "Each per-course verdict must contain institution, code, verdict, recommended_types, reasoning and confidence, where verdict is restricted to keep_target, remove_target or add_other and recommended_types is the full replacement list drawn from the workflow's ALL_TYPES constant.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L104-L116",
+          "version": "repo-lines-v1:sha256:0dd24e5d725ceab335901043c334a3b2160954c52516f63d7ad8a570e3d36a14:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4MDAyM2FlNWFiNzE4ZTFlMGE3YWY4YjkzMjEzZTQ5MjFkYzY5OWEwMDFmMjg4ZjIxMDUyMDBhMWJiZDg0NGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjllNzMxM2M4OTExYWVmOTkzMjVkNDAxOWZmYWUzZDgzYzBhNDgwOTFhOWM1MTU0YTcyNzNmNWU0Mjc1NGMwYTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjM4MmI1ZjA2MTM5MDFkNTc0Yzc0ZWFmMjRkZGJhZDRiNDBhMjE4NTljYTBkYjgzYTBlYzUzMWQ4ZmJlMWViYTEifQ"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L146-L146",
+          "version": "repo-lines-v1:sha256:3d2941fff418613f4462c7a2bf79c6ca890ae8fae99931435a6fcc061f87fb79:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2QyOTQxZmZmNDE4NjEzZjQ0NjJjN2EyYmY3OWM2Y2E4OTBhZThmYWU5OTkzMTQzNWE2ZmNjMDYxZjg3ZmI3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2QyOTQxZmZmNDE4NjEzZjQ0NjJjN2EyYmY3OWM2Y2E4OTBhZThmYWU5OTkzMTQzNWE2ZmNjMDYxZjg3ZmI3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2U4ZDBhYjUxMjBhNTIyNzU0NmIxZDg3OTk4MmNhNDQyMDJiY2ZhNzJhOWQzZTc0NjhjZGQyMmFhMWRhMzc2MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzIwZjlhMmI5MDhhOTY1NWUxZTBlN2NiNGRhNGU2MzU1OWY1ODliNzBmY2JjYjI5MjRmNmY4NjMwM2I5MjI4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_94052eb8bc184ad6b43967fe0d974f2c",
+      "statement": "The Synthesize phase silently drops empty verdict results with filter(Boolean); the report header states how many of the candidates were audited, which is the only signal of the shortfall.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L152-L152",
+          "version": "repo-lines-v1:sha256:10c316f581463a4bcc32f0a2a3b601c2bb11a50c6409c0c3878787d9f9e2c9c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBjMzE2ZjU4MTQ2M2E0YmNjMzJmMGEyYTNiNjAxYzJiYjExYTUwYzY0MDljMGMzODc4Nzg3ZDlmOWUyYzljMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBjMzE2ZjU4MTQ2M2E0YmNjMzJmMGEyYTNiNjAxYzJiYjExYTUwYzY0MDljMGMzODc4Nzg3ZDlmOWUyYzljMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmYzZmZkOWUyZjJhZWNjZDFjMDUwZGNkNGQyODRiMGMyZDAxNGNlOTk4NzQ0NWVkYTRkM2RhYjk4NDZkOTc0ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2UyOWY2OWQ5NDEzNWViYzU3ZjQ4ZTE0MGQ2MTEwZTY2MjRmMmU3N2UzNzk5NDllNWE5NTEwMjBhYTkxYzQ5YyJ9"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L157-L158",
+          "version": "repo-lines-v1:sha256:00bb187838b939b4a6672c09d204be23badf7ce16bdcc3c55f25dc5e912e8dca:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzg2ZjRmYjcxMDIyYTEzOWNkNTljYTAwMjg5OWFmNWJmYzJmNTRkYjAyN2RmNWIwZjY0NmY0NDBmMTNlYjM0NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGNkNjJlYmM4YWY4NDNiNWNmODcyYzBhMzRjYjYwNWQ5NjM1ZjliM2U2MTRhYTQ5NDZiYWNmZTZlYWY2Mjg3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzE2NDY1NWVlMmNiNTlkNjVhOTAyODI4ZjU0OWU1ZDQ4MzFiYTc1N2ZjYjdkYjQ3ZjIxZGY3MDA2NDljMTM4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTY2M2JmYmY0ZWNiMjdkODFmYTU4OTM3OWVkNWMxMmE1MmJkNWZhYTJmN2Q0YjA0OWJiZjVhODcxMjNhZWFkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_088fc5702b0a443ab37fe391c65bab0f",
+      "statement": "Adding a credit type to the audit requires updating the ALL_TYPES list embedded in the JavaScript workflow template in audit_credit_type.py; the list is not derived from the classification code.",
+      "evidence": [
+        {
+          "resource": "repo://audit_credit_type.py#L104-L104",
+          "version": "repo-lines-v1:sha256:280023ae5ab718e1e0a7af8b93213e4921dc699a001f288f2105200a1bbd844f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjgwMDIzYWU1YWI3MThlMWUwYTdhZjhiOTMyMTNlNDkyMWRjNjk5YTAwMWYyODhmMjEwNTIwMGExYmJkODQ0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjgwMDIzYWU1YWI3MThlMWUwYTdhZjhiOTMyMTNlNDkyMWRjNjk5YTAwMWYyODhmMjEwNTIwMGExYmJkODQ0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWU3MzEzYzg5MTFhZWY5OTMyNWQ0MDE5ZmZhZTNkODNjMGE0ODA5MWE5YzUxNTRhNzI3M2Y1ZTQyNzU0YzBhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmZmNWJmMTBiMWE5MTk5Yzc0ZTYxNTM5NDc3YzVkNGQxY2Y4Y2JkMDE4YmQyZTg5YWI4NGMzZjgxNmYxN2ZlZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_73ee793ec9704f58acd6be3c77f621ef",
+      "statement": "The workflow is executed outside this repository: audit_credit_type.py only writes the script and prints the invocation, and the verdict JSON must be saved manually before the apply step.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L93-L107",
+          "version": "repo-lines-v1:sha256:bb47d47865b1f8172aa9987c2913ec14cac2e8951fbdfc1db88123fe83db6699:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUxMzIwNzZjNzYyNjljMzBkZDQxNGEzMmYyODVhMjQ2YjM1Y2RlMTNhMTNiZTc5ZWEyNTA3ZGUxN2RmZmFjMjIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZiYWUxZTMyYmI3NTI0ZWQzYzEwZTQyNjI4ZmNiM2UyNTAwMzIyZTZlMDNlODJlYWE0ZWM3MjIwNDJmNjU3ZjEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImJhY2RkZTAxZWNlODQ4MjI0NzVkZjgxYjY5MDdmYWVlZTNlYzVkNzAyZThmZmQxMzIxMzA1NmNiOGI1ZDY5YTkifQ"
+        },
+        {
+          "resource": "repo://audit_credit_type.py#L250-L257",
+          "version": "repo-lines-v1:sha256:898e5f30542200eb51428cf90f424a2153b172697e62765760ab8ecee5f5116c:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2E3NjhjZmQ4NDIxZDc4NWY2ODExNDU5MmU2YjAyNjgwOGY3YzZhNTI2ZTRmYzEzZDU1YmI3ODM1YzBkYmQ2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWJmOTkxNTkyNDQyOWU1ODU0ZTk3NTBlZjUyNmY2OTcxYmZlMzlhOGY5ZTAxZTAzMzIwNDU1MTg3NjdiMzgzNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjBlZDM1MWFmM2QzYzIwMDU3N2NiMDJhNTNjMWQ1NzkxOWE4NjM4NTI1ZDJlODgyNTA4M2ViMzA0YzU1ZDgyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Q0MTM0MGNjMjM5YTE1OWNlOWI2MDIyZTlmNjMyMjgzMmUyZWFkNzZjYWU5ZTQ3NTRkMjEwZWI4ZmI2ZDVlOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7fb7d98d7577492483c00011353c7ff7",
+      "statement": "According to README and PIPELINE, apply_audit_decisions.py is run with --dry-run first and then without it; it collapses verdicts for &-prefixed Common Course Numbers to applies_to=all when every institution offering the code received the same recommendation, otherwise writing per-institution decisions, and skips keep_* verdicts unless --include-keep is passed. This source is documented only in README and PIPELINE because the script is excluded from the wiki.",
+      "evidence": [
+        {
+          "resource": "repo://.openwikiignore#L11-L15",
+          "version": "repo-lines-v1:sha256:65c42e7f18b7b05e6af42292b2ee41a360c2e2ded38ba74e884ac0cb854fb026:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQ0OGM5ZDAyZmUyM2Q0MTQzN2Y5MDNhNzFkMzUxODFlNmJhMmIzYTdmOTZiODk3NTI1MWNlM2FmMjkzOWM5MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzlkZGNkYjI5ZWJjNGRjODQ5NTRkZTVkY2MwNzUwN2UwZGUxY2JiNzZlZmJmMjg5ZjRlOWFkN2I1ZDdhMWI4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTQ2NGY3ZTljZDRmYThmN2Y5NTFhODRkZmQzMTI4MGMzMTg2ZjEwNjYzN2Y1OTgzZGFjNjk0MThkZDE0YmZjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzk1NWJjNmE1OWFhZDFjNDU1MTNiZWJmNWQyZDVjZGMyNjI3NTVkOWIyZWEyMTc2NDE3MjAwOWQ3OWE3MGQ5OCJ9"
+        },
+        {
+          "resource": "repo://PIPELINE.md#L91-L116",
+          "version": "repo-lines-v1:sha256:040ab59650f88087bb1c8e7f2f74cd3e69411690972340f8c8c7543167c6663d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjMGIxYjllYmU0YjgyZDFhOGRhYTEyNzllNGRkYjJjMzdmMWE4YzgxNmVmM2EyODYwMjY3MTczYzY4ODU5ZDMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2N2Y3NzJkMjRmOGMwZThhZmRjNzY1ZjNkOTFhMTA5ZWFkOGU2ODlhZGM3ZTE4NGE5ODVjNjNlNjMzNGU1NTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkYTZkOWJhMTg1MTJmNDllYmFlODYzZGY0NmVlZjJmNTEwMmY5NTcwMjY1YmQyNDBkYmE0OGQ3M2MxZDgxOGMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjYmU4MjA1YjNhODhmNjUzMTQxYjMwZTNlZGMyNzAzZWVhYjQ2MmFmMjBkOGJkY2ZhMGZlMjBjMGM5NDMyODAifQ"
+        },
+        {
+          "resource": "repo://README.md#L104-L111",
+          "version": "repo-lines-v1:sha256:b703bc8ccd084fa9c0a0366b7d6e890d120ec6edc11bc4b09a0fc1ff4f3cd52f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTE5OTc2ZTNjNWRkMjRiYzQ3MGVjNDNiYjNjMDJhYjM4ZjdkZjNhMDc1ZDI3ZmRiNmQxNTExNDdiMjRiNTE0NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGI2ODZlY2Y2NzM4NDQxMzAwNjVhYjAxYTI2YjI5MDdhMDE4ZTBkNTliZjEwMTJjMzA5MTNkODUwY2RmNTJlNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTUyMjFhZjMxZjE3YmQ1MTVmYmNlMTkwMTc4ZTk3ZmIxNWVmYzM3ZmU4Y2U1MDRkNzA4NjBjMWMwZTJiY2QwNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_062f85ac6cdb4b35bec077d418e88eba",
+      "statement": "README states that audit-posted decisions are flagged decided_by = 'Director of Research & Assessment (AI-assisted audit)' so they are distinguishable from human decisions, while the viewer's DECIDER_ROLES list in build_html.py also offers an 'AI Classifier' role for automated or AI-assisted decisions.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L99-L99",
+          "version": "repo-lines-v1:sha256:160350568ff3fa3d167944bb99f73c1f64cb85055f0411c5b3c238e7726cedf7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwMzUwNTY4ZmYzZmEzZDE2Nzk0NGJiOTlmNzNjMWY2NGNiODUwNTVmMDQxMWM1YjNjMjM4ZTc3MjZjZWRmNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwMzUwNTY4ZmYzZmEzZDE2Nzk0NGJiOTlmNzNjMWY2NGNiODUwNTVmMDQxMWM1YjNjMjM4ZTc3MjZjZWRmNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzhjYjQzMDc5ZWE4ZTkzYjgyZDc1MTgyZThkZDc0MjdkYTI0ZmFiZDVlODExYmJjODI1OGJiMmQ3MTNhODVjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGNlODU2NWFlYzI5Y2Y0ZDg3NmU5NGZlOWVmZWYzZGFiMDRiNDZmZDY5ZjdkMzNlMzA4MDgwMTVkYzM0M2Q4OCJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L25-L34",
+          "version": "repo-lines-v1:sha256:f4de72de826af08c1aedfad4c4744adcdeb7a3aac662f6a8c543bbf9ca3fad89:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3YTkwMGM3M2M3NGFmNGE2NmFmZGE5ODkzMzM3MDE1YWJmOTEzOTQ1Yzk3ZGQxOWM5MjFhMGE4MmE1MzA3ZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NDE2ZTA5Zjc4YmEzMTZjMDMyNTY4MjEzYjg1NWVlNzU2ZTQxNTY1ZDkxOGYwOTUxOWM4MWZkNjIwZjQwNjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNGJlYWQyOTkyZGUxNmI5MTk4YWEyNDUyOTRlOTVlMjMxYWM3ZTA5MTE1NzE0YzFjODEyZjBjYTJmODA2NWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZlZjNlZjRjMzk0Y2FkNWQyZmY4NDRmNThmOTY0OTZkZTRmNzUzZTI1NzU0MTUyMjZmMjlkMThmMWM4NTFhNDkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3957ef9c7cef4d6fa283a50a9ea11648",
+      "statement": "The decisions Sheet is append-only: each save adds a row, the prior current row is marked is_current=FALSE with superseded_by set to the new id, so a human override of an audit decision is preserved as a new row alongside the audit row.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L203-L219",
+          "version": "repo-lines-v1:sha256:4cb07319009287c8e0ac45a35f146d5f342b31b9709e01b52d9c648d0fa96797:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVkNjQ1OGRkZTA0OWFlY2QwOTRhMzhlOWJiZGEyODExMjAwYzYxMTM2ODQ3YjQxMTQxZjkxMTA1ZTAzMTE0ZGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNmE1OTU2YTdlY2YyM2M4NDMwMjUxMDI3MWNhNzdlNmFlZTc2MzM4MTg3NGU4MjE0MTY4MGFiZGMyNGYzNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjllN2U2MTFlODNiNDZjMTFlMDE0Mzc2ZGE2OWY2NzFiOGU0NzFlODA3ZTJjZWI3Yzk2MTE4Y2UxM2YxZDIxMWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://README.md#L99-L99",
+          "version": "repo-lines-v1:sha256:160350568ff3fa3d167944bb99f73c1f64cb85055f0411c5b3c238e7726cedf7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwMzUwNTY4ZmYzZmEzZDE2Nzk0NGJiOTlmNzNjMWY2NGNiODUwNTVmMDQxMWM1YjNjMjM4ZTc3MjZjZWRmNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwMzUwNTY4ZmYzZmEzZDE2Nzk0NGJiOTlmNzNjMWY2NGNiODUwNTVmMDQxMWM1YjNjMjM4ZTc3MjZjZWRmNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzhjYjQzMDc5ZWE4ZTkzYjgyZDc1MTgyZThkZDc0MjdkYTI0ZmFiZDVlODExYmJjODI1OGJiMmQ3MTNhODVjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGNlODU2NWFlYzI5Y2Y0ZDg3NmU5NGZlOWVmZWYzZGFiMDRiNDZmZDY5ZjdkMzNlMzA4MDgwMTVkYzM0M2Q4OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2bf423412de842e383e66047e3ca43a4",
+      "statement": "When two audits disagree about a course, the documented rule is to apply the more specific, better-reasoned verdict and skip the conflicting one, with the Sheet's append-only history retaining both verdicts for review.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L114-L116",
+          "version": "repo-lines-v1:sha256:9cb4e792c18a2d329e8d442233ae9b41b08ac17ff38e5390bc00886c53f81f10:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzExZDg5NDU5MjBlOWExOGIzMjI4YTRmZjhmYjdmODIwNGU0Y2E5MWZiMTljMTE5MjI0OWFmNjA4ZjNkOWQ0YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY3Zjc3MmQyNGY4YzBlOGFmZGM3NjVmM2Q5MWExMDllYWQ4ZTY4OWFkYzdlMTg0YTk4NWM2M2U2MzM0ZTU1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2UxZTMzYzc5NmY1ZjA1NzIzNGFhN2I4NTk5MzY1NzRhZTg4MGIxOTVhMmQ4NzQ2OGZiNmMyNDZkNjhkNTk3ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWNiZTgyMDViM2E4OGY2NTMxNDFiMzBlM2VkYzI3MDNlZWFiNDYyYWYyMGQ4YmRjZmEwZmUyMGMwYzk0MzI4MCJ9"
+        },
+        {
+          "resource": "repo://README.md#L116-L116",
+          "version": "repo-lines-v1:sha256:e05cadbbe838373eb0ecd402becf74654f32a0573f36789eacad039e3614a6f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTA1Y2FkYmJlODM4MzczZWIwZWNkNDAyYmVjZjc0NjU0ZjMyYTA1NzNmMzY3ODllYWNhZDAzOWUzNjE0YTZmMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTA1Y2FkYmJlODM4MzczZWIwZWNkNDAyYmVjZjc0NjU0ZjMyYTA1NzNmMzY3ODllYWNhZDAzOWUzNjE0YTZmMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmUyZjlmYzQ5YmNkZDIxODc3Zjk1NjYxMzYzYzZjYmVlNzA4NGRlYjhkMmU5NGYzZThkY2JmYzJhNjcyMmZlOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWY4MTUwYzM5ZWEyMDMxZjgzZjc0OTY3YTIyMzMxMWY4NGQzMTAwYWJhODQ3NWI4NzJjMjI5ODRhZTc2ODY5OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_433191c30e834e4c8e5f2a9c4e8b42af",
+      "statement": "Audit artifacts are kept local: .openwikiignore excludes audit-*.json and audit-*-vs-ospi.md, and PIPELINE keeps the elective audit artifacts uncommitted because they contain per-course decision reasoning that the district does not publish; decisions reference an artifact only by its filename in source_citation.",
+      "evidence": [
+        {
+          "resource": "repo://.openwikiignore#L4-L6",
+          "version": "repo-lines-v1:sha256:1cba446dd38225d20857bb60fd8baa8a08aac3d84b80dce9eb27c2e9d67bd96d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWNjODczYmMxNGQwNjYwNDBlMDQ0ZjI2NjVhZDFmYjI0Yzc2N2YwMjA4YWJmNjBjNmE5Zjc1MzQyNDc1NWUyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWI1M2ZhZmU5ZWFiY2I1MTAzMDI5ZGRjMTE2MTdjMTAwMjgzNzE1MzY2MzhjNjUwOWZlMTM3MmUzNmViNzM5NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjdjMWM3NzViYTRiM2NkNzIyN2IzYzdiMDY0ODZiNjFhNjJhMTlkYmQzYzZmYmFiNGFhZTczZDQ3NmU2ZTQxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2U3OWExZmJhOGU2NTMxMDMyMmVkZTgwZGUyNmMwMGY0MjJiNjczMGRlY2ZmMGQ0NjNjYzUzM2YxN2RiODQ1ZCJ9"
+        },
+        {
+          "resource": "repo://PIPELINE.md#L112-L116",
+          "version": "repo-lines-v1:sha256:7363f6fcd881b3fd5cc081ecbffd2b1603bc373c97b554e26d213bf64018d7e8:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQ1M2U4NDE5NWYwYjZhZmZhOTJhZDRmYjIxZWY2YjI3MjFiMzViYmI1ODFjYzQ5Y2QwNzQxMThhNTAyZDMyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY3Zjc3MmQyNGY4YzBlOGFmZGM3NjVmM2Q5MWExMDllYWQ4ZTY4OWFkYzdlMTg0YTk4NWM2M2U2MzM0ZTU1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWVkNDY4MGJhN2IyODAyZWVjYzM1MmZhMDc5ZjMwYjFhODQ0NzYzOGNmYTEwNDcyMjdmOWFmZmI5MmU2Njg1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWNiZTgyMDViM2E4OGY2NTMxNDFiMzBlM2VkYzI3MDNlZWFiNDYyYWYyMGQ4YmRjZmEwZmUyMGMwYzk0MzI4MCJ9"
+        },
+        {
+          "resource": "repo://README.md#L114-L114",
+          "version": "repo-lines-v1:sha256:d9d62e6319dfaaddbe81312ab0267330da4a73ede2c26907d05a60dc21136c5f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDlkNjJlNjMxOWRmYWFkZGJlODEzMTJhYjAyNjczMzBkYTRhNzNlZGUyYzI2OTA3ZDA1YTYwZGMyMTEzNmM1ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDlkNjJlNjMxOWRmYWFkZGJlODEzMTJhYjAyNjczMzBkYTRhNzNlZGUyYzI2OTA3ZDA1YTYwZGMyMTEzNmM1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjczZjI3ZGY0ZTkxZGVkNjc0MmFiYjhhOGI4YWIwZWI0YWZhZjFiOGIzODQ3Y2I3NjM4NTExMGUwNzFjYzBmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTk2ZjU4OWRkNTQ5NDRlZjVmNDIzOTNjYTBlZDQzM2QzZWMzNzBhYTgwYmI5N2NlMGQ5MjNlMjMyMTg1MWVlNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a092ba48a1746778a780c9c0593c968",
+      "statement": "Documented initial audits are complete: Health, CTE, and a full Elective reclassification on 2026-06-11 that reviewed 1,418 Elective-only courses and applied 862 decisions, so re-running is optional.",
+      "evidence": [
+        {
+          "resource": "repo://PIPELINE.md#L112-L116",
+          "version": "repo-lines-v1:sha256:7363f6fcd881b3fd5cc081ecbffd2b1603bc373c97b554e26d213bf64018d7e8:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQ1M2U4NDE5NWYwYjZhZmZhOTJhZDRmYjIxZWY2YjI3MjFiMzViYmI1ODFjYzQ5Y2QwNzQxMThhNTAyZDMyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTY3Zjc3MmQyNGY4YzBlOGFmZGM3NjVmM2Q5MWExMDllYWQ4ZTY4OWFkYzdlMTg0YTk4NWM2M2U2MzM0ZTU1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWVkNDY4MGJhN2IyODAyZWVjYzM1MmZhMDc5ZjMwYjFhODQ0NzYzOGNmYTEwNDcyMjdmOWFmZmI5MmU2Njg1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWNiZTgyMDViM2E4OGY2NTMxNDFiMzBlM2VkYzI3MDNlZWFiNDYyYWYyMGQ4YmRjZmEwZmUyMGMwYzk0MzI4MCJ9"
+        },
+        {
+          "resource": "repo://README.md#L114-L114",
+          "version": "repo-lines-v1:sha256:d9d62e6319dfaaddbe81312ab0267330da4a73ede2c26907d05a60dc21136c5f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDlkNjJlNjMxOWRmYWFkZGJlODEzMTJhYjAyNjczMzBkYTRhNzNlZGUyYzI2OTA3ZDA1YTYwZGMyMTEzNmM1ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDlkNjJlNjMxOWRmYWFkZGJlODEzMTJhYjAyNjczMzBkYTRhNzNlZGUyYzI2OTA3ZDA1YTYwZGMyMTEzNmM1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjczZjI3ZGY0ZTkxZGVkNjc0MmFiYjhhOGI4YWIwZWI0YWZhZjFiOGIzODQ3Y2I3NjM4NTExMGUwNzFjYzBmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTk2ZjU4OWRkNTQ5NDRlZjVmNDIzOTNjYTBlZDQzM2QzZWMzNzBhYTgwYmI5N2NlMGQ5MjNlMjMyMTg1MWVlNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9bca701cd4504b2a91128c9a13e74626",
+      "statement": "Documented cost observations (dated to the Health and CTE audit runs recorded in README) are roughly $0.05 per course, about $4 for 37 Health courses and about $50 for 877 CTE courses; these are observations, not guarantees.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L112-L112",
+          "version": "repo-lines-v1:sha256:47c06c561d5c327343685268a46b3391f3998eee890d2be51f0d21cc4a53ae6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTMwZTVjNTVjY2ViNWRhN2E2MDM0Y2ZkNjA4MjBhNDQ4NmJiZDg2ZDI0NGM1YzAxMzZiMWQ1NDY0MzJhNmYyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmUyZjlmYzQ5YmNkZDIxODc3Zjk1NjYxMzYzYzZjYmVlNzA4NGRlYjhkMmU5NGYzZThkY2JmYzJhNjcyMmZlOCJ9"
+        },
+        {
+          "resource": "repo://README.md#L85-L85",
+          "version": "repo-lines-v1:sha256:aadedd511ee54d79ac490fab6badc807cef9c77f7741d077147ea327aba6a2d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWFkZWRkNTExZWU1NGQ3OWFjNDkwZmFiNmJhZGM4MDdjZWY5Yzc3Zjc3NDFkMDc3MTQ3ZWEzMjdhYmE2YTJkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWFkZWRkNTExZWU1NGQ3OWFjNDkwZmFiNmJhZGM4MDdjZWY5Yzc3Zjc3NDFkMDc3MTQ3ZWEzMjdhYmE2YTJkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTRmNWEwZGM1MTZkNWMzODQyNDQ1YWUzNTg4YjhhYWY3ZGJhNTM5ZjA4OTM2ODAzOTk5NWFlMmUzODMyNDQ1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWQyMDQ3ODk4Yzg0OTY3ZWY1YzA4YTYyOTkwNDZlNDFlYzZmMTY1ZTg0NzU0YjhhZDAxZDY1MDMyM2NkNjFhMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}

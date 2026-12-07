@@ -5,15 +5,52 @@ description: Entry point for the wiki covering the Python pipeline that scrapes 
 tags: [quickstart, overview, navigation]
 openwiki:
   roles: [repository]
-  source_paths: [README.md, PIPELINE.md, build_dataset.py, classify_courses.py, build_html.py, validate_dataset.py]
+  source_paths: [README.md, PIPELINE.md, build_dataset.py, classify_courses.py, build_html.py, validate_dataset.py, parsers/__init__.py]
   validation_commands: ["python validate_dataset.py"]
+verified:
+  - by: openwiki/0.7.2
+    at: 2026-12-07T08:19:51.609Z
+sources:
+  - id: openwiki-source-e119253b3c3737247dc63f2a
+    resource: repo://.openwikiignore
+  - id: openwiki-source-8855eb9573477e7873e7897f
+    resource: repo://build_dataset.py
+  - id: openwiki-source-f4028df2e6cbc977a8a316e1
+    resource: repo://build_html.py
+  - id: openwiki-source-828d24ee9ccc8738afe410fb
+    resource: repo://deploy.sh
+  - id: openwiki-source-7eaaa235bf0652bc0caf3431
+    resource: repo://parsers/__init__.py
+  - id: openwiki-source-fa077e949cf33d672aa2aec6
+    resource: repo://parsers/acalog.py
+  - id: openwiki-source-23775c3de52f3ab95a13cb8b
+    resource: repo://README.md
+  - id: openwiki-source-374b3cc49daeedc423bd4b75
+    resource: repo://validate_dataset.py
+generated: { by: "openwiki/0.7.2", at: "2026-12-07T08:19:51.609Z" }
 ---
 
 # CTC to PSD Course Equivalency - quickstart
 
 Internal Peninsula School District (PSD) tool. It maps about 6,900 courses from six Washington community and technical colleges (Tacoma, Olympic, Green River, Pierce, Clover Park, Bates) to PSD high-school credit types under the WA State Board of Education 24-credit framework. `hs_credits` is `credits_total / 5`. Outputs: a public read-only viewer (GitHub Pages, https://psd401.github.io/ctc-psd-equivalency/) and a local-only decider tool whose decisions persist to a Google Sheet via Apps Script.
 
-The repo is a flat set of Python scripts with **no package manifest and no test suite**. Quality is enforced by `validate_dataset.py` and idempotent classification. Run Python from the local `.venv` (`deploy.sh` and `run_acalog_overnight.sh` default to `.venv/bin/python`). Existing human docs: `README.md` and `PIPELINE.md`; this wiki links to and verifies them rather than copying.
+The repo is a flat set of Python scripts with **no package manifest and no test suite** (no test files exist in the checkout). Quality is enforced by `validate_dataset.py`, the quality gate, and by idempotent classification. Run Python from the local `.venv` (`deploy.sh` and `run_acalog_overnight.sh` default to `.venv/bin/python`). Existing human docs: `README.md` and `PIPELINE.md`; this wiki links to and verifies them rather than copying.
+
+## Institutions and catalog platforms
+
+The parser registry in `parsers/__init__.py` maps each platform to its parser, and `build_dataset.py` `INSTITUTIONS` binds each college to one registry entry. All six colleges are `enabled: True`.
+
+| College | Registry key | Parser | Platform / source |
+|---|---|---|---|
+| Tacoma Community College | `tcc` | `coursedog.parse` | Coursedog, read live as of 2026-09-02 (credits from the CSV export) |
+| Tacoma Community College (legacy) | `tcc-pdf` | `tcc.parse` | Archived PDF text; kept for reproducing older scrapes |
+| Olympic College | `olympic` | `acalog.parse` | Acalog |
+| Green River College | `greenriver` | `acalog.parse` | Acalog |
+| Pierce College | `pierce` | `acalog.parse` | Acalog |
+| Clover Park Technical College | `cloverpark` | `smartcatalog.parse` | SmartCatalog |
+| Bates Technical College | `bates` | `drupal.parse` | Drupal (unversioned catalog) |
+
+Tacoma is not scraped from a PDF in the normal run; the live Coursedog path is the default, and `tcc-pdf` is only for reproducing older scrapes.
 
 ## Wiki map
 
@@ -49,14 +86,13 @@ Expensive and conditional: live scrapes (minutes for most colleges, days for the
 
 ## Cross-cutting rules (read before editing)
 
-- The repo is **public**: no keys, no per-course decision reasoning, no audit artifacts; the decider tool is never deployed.
+- The repo is **public**: no keys, no per-course decision reasoning, no audit artifacts; the decider tool is never deployed (`deploy.sh` copies only the public viewer to `docs/`).
 - Silent absence is the dominant failure mode; preserve loud failures (collapse guard, `ChallengeError`, `report_parse_coverage`, validator).
 - Never strip `CREDITS_DERIVED_FLAG` from derived (Pierce) credits.
 - Some paths are excluded from this wiki by `.openwikiignore` (generated datasets, catalogs and archives, the decisions backend runbook and posting scripts, audit artifacts); the wiki describes them only as far as README/PIPELINE and visible code reference them.
 
 ## Backlog
 
-- `decisions_setup/` (Apps Script `Code.gs`, Sheet migration recipe): excluded by `.openwikiignore`; the server-side contract is documented only from the client side in [Viewer and decisions](architecture/viewer-and-decisions.md).
-- `apply_audit_decisions.py`, `cleanup_elective.py`, `normalize_ccn_decisions.py`: excluded; behavior is taken from `README.md`/`PIPELINE.md` in [OSPI audit](workflows/ospi-audit.md).
+- `decisions_setup/` (Apps Script `Code.gs`, Sheet migration recipe): excluded by `.openwikiignore` and not present in this checkout; the server-side contract is documented only from the client side in [Viewer and decisions](architecture/viewer-and-decisions.md).
+- `apply_audit_decisions.py`, `cleanup_elective.py`, `normalize_ccn_decisions.py`: excluded by `.openwikiignore` and not present in this checkout (only referenced by `README.md`/`PIPELINE.md`); behavior is taken from those docs in [OSPI audit](workflows/ospi-audit.md).
 - Legacy TCC PDF path (`parse_courses.py`, `extract_columns.py`, `inspect_page.py`, `parsers/tcc.py`): only summarized in [Catalog parsers](integrations/catalog-parsers.md); low priority as TCC now reads Coursedog live.
-

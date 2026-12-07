@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ffa7d3d45862161ac1b82f07a02cb73a8949e84a4e6b147a724bab23bf60a089",
+  "claims": [
+    {
+      "id": "claim_1f0fc29a9e0840b2ac10877c98d4b0aa",
+      "statement": "build_html.py defines a single function, emit(mode), and otherwise runs as module-level code that reads ctc-courses-classified.json, fills one shared HTML/CSS/JS TEMPLATE, and writes ctc-psd-decisions.html, ctc-psd-equivalency.html, and equivalency-data.json on each run.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1268-L1310",
+          "version": "repo-lines-v1:sha256:a6c11d9b0320d7404ad91ee81ce8c0607f09a754f2cad29a2440c9dec088ebec:eyJzZWxlY3RlZExpbmVDb3VudCI6NDMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQyZjhmZWE3ZjMxMTI1MDUxYzFkMDk4YWIyZGFhNTBmMmIxYjYwNGMzMjMzYTFiMGVmZDQ4ODg4ZmMyZjVmMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2N2Y2YjY3NzVlMzE4YjNkYWIyOTgwZGIzZGY1MGNhZTE4OTI5MDdiYjcyZDMyMWRjNmZhMmZkYjY5NjYxOGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1NjhmZTA2ODNmMjlkOGZmYzdmY2ZlZDY4ZTlhNGJkM2Q3ZDYxYzEwMTg3NTM2ODMxZTZkNGE5ZGQ4N2ZiNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L15-L18",
+          "version": "repo-lines-v1:sha256:d6396789fbfc2891fa9f1699d0329ba6188cf00bc54060db6bfdada11c71dae5:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2QzNGY4MDMwNDk2Mzg5MjA2NmVlYjc1MTk5ZTUxY2NiMzk4ZjEzNmJkNzAzM2UxMDlkNjExODQ3YTliNzJjYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjVmZGZjMzc5OGJjNTE4OTliMmIzNDg5MTI5NTNkZTEzYmI2OTAzODJjMWZkNzFiN2VlZmIzYjM3NjI5OWM3MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzhmNTUzNGU1YTcxYTYxYjljZDkyOWIyMjU1MmU1NTNlZGRjNjAwNDI1Y2Q2NTEwZTBiNWE3MTAwMmM4ZjFmOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjA0YzQwOTY2NTA5ZmQ5MzVkMDJiMjllYWFlMGVjMjliMGE0ZWY2Y2M1ZGI2OTI0ZWQzNzk3MGQ4MzIwODMwMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0a9795293c4d4e17b8d31f9ff5a9e510",
+      "statement": "emit(\"decisions\") replaces the ##DATA## placeholder with the full course JSON inlined into the page and sets the audience to deciders only, while emit(\"public\") (any non-decisions mode) replaces ##DATA## with the literal null so the public page must fetch its data at boot.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1271-L1287",
+          "version": "repo-lines-v1:sha256:40b8eac9e2ba695786256f2770942dd17208c27ffc0cc9cd03cfec667bdbf04c:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NTE5YmRhYTU5NzljZjhmZmZiZWUyZGQ1ZDFhODFjNWM1MDcyYTVkMDI3YjA4ZjA3Yzk3YmQ4MTZjNGViMjAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3ZDVkOTMwYThmNWZiZmM0MjZkMTk1NWVmNTkyOGMxOGUxMjZkMjc4MjRmOGJiMWYyYzc3MWU2MjdkMDA0ZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyYTljNjU3MTY1ZjhlMzVkOTg4ZGYyOGM1ZTQ1ZjExN2MzMGU3OTA0MGZhMjBjODkwZTkyM2FkYmFlOGYzNzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAzNGU4MDk2NGVkMjU2MTFjOTFkZjZhMDhlYmUzYTdjMDQzZjI0N2JkYjg1NzdkYTM1ZTUxMTU4ZjA5MTdmODMifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L444-L444",
+          "version": "repo-lines-v1:sha256:c45b895d7ce56ba3704666c25c1e6c64ed7476b069a776414d1ba2b049fce1a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQ1Yjg5NWQ3Y2U1NmJhMzcwNDY2NmMyNWMxZTZjNjRlZDc0NzZiMDY5YTc3NjQxNGQxYmEyYjA0OWZjZTFhMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzQ1Yjg5NWQ3Y2U1NmJhMzcwNDY2NmMyNWMxZTZjNjRlZDc0NzZiMDY5YTc3NjQxNGQxYmEyYjA0OWZjZTFhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDhiOGQ3YjgzMjc2YWVlMjg1MDY4OTU3MjIzY2JlMmI0Njk1ZGQ1NzYyYzJjYzY0MmVlYTI1NGUyZTVjMDE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjdiN2ZiODA3YjE3NjZmOTljYjM4NmEwYTI2YTE4ODRkNmMzOTNlMTc1YTcwOWJhYjJjOTU4ZDMwZWU3MDc2NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bb657889fb0744c6a4558a5186448cc4",
+      "statement": "The public viewer's boot sequence fetches ./equivalency-data.json when DATA is null; on fetch failure it shows a warning that the page must be served over http(s) rather than file://, sets DATA to an empty array, and continues rendering.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1234-L1257",
+          "version": "repo-lines-v1:sha256:268e457514e71a2dfca3fb874b937b0e74a454c0444d976149dfa9eb92b358f2:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkN2Q5NzNlMzUzNjc2M2U3ZTdkZTM2YTQzZGZjMWYyYjgxMzRjN2JiZWZlOTllNDk2YTU5MTBiYmE3MzA4OTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhjMzRiODVmNzQ1YWNhZTQwNzNhNzc5ODIxYWZlZWUzM2E4ZWFmZDhkYjc4ZmQ3ZmQyZmI1MGQ5YWU5MWRiNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNjZmY0OTVmNzJjY2FlZDNhZDhiZTY4NDlhZWM0ZjMxOTRjN2E1NWY0NDNmNDg1ZjAxODRlYzk5YTFmYTFjM2EifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L446-L446",
+          "version": "repo-lines-v1:sha256:99ec3703e0d306af3570264ab2eb47fe2344a1e568c9d8fae4da14051aacf2f4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTllYzM3MDNlMGQzMDZhZjM1NzAyNjRhYjJlYjQ3ZmUyMzQ0YTFlNTY4YzlkOGZhZTRkYTE0MDUxYWFjZjJmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTllYzM3MDNlMGQzMDZhZjM1NzAyNjRhYjJlYjQ3ZmUyMzQ0YTFlNTY4YzlkOGZhZTRkYTE0MDUxYWFjZjJmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGViNjg4ZGZkY2JkMDU1YjI1NjUzYjRjZjJiN2RkN2E4ZWQ2NGY2MTliNGEzNDQ2OTE5YjQ4NzEyYzkwNThjNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTYyZjM5YWQ5MjY2MzYxNjdlNjAxZGE2OTgzZjk3ZTk0NjVhYjgxZmIzY2JkMmM1MjhhMDE1MWM1Y2I5M2I2ZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d58f04c4a3604716908e2217cbbfe4b6",
+      "statement": "build_html.py injects APPS_SCRIPT_URL, DECIDER_ROLES, and INSTITUTIONS as JSON literals into both generated pages; INSTITUTIONS controls the institution filter and editor checkbox order, and DECIDER_ROLES populates the Decided-by dropdown of the decider editor, which is rendered only in decisions mode.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1291-L1293",
+          "version": "repo-lines-v1:sha256:de8858211c0e07c1dbb8e56f9876610463805df749f70308c7b8ed76fd0c3525:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWExMzc2ZDlkZTY5NzY4OGUxMmNkOTJkMmQzYjg5ODUzYTM0Yjg3ZWY1ZDFiNjQ0MDdlZjE5M2NhZDgxYTBhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDhmYjRmYWM5ZTdkYzlhOGUwOWQ2NjlkN2FjNWU5MjQ0YmQ3ZDJhNjg3MzgxNjFlODMwZDJkMzk0ZTM0NjgyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDM0ZTgwOTY0ZWQyNTYxMWM5MWRmNmEwOGViZTNhN2MwNDNmMjQ3YmRiODU3N2RhMzVlNTExNThmMDkxN2Y4MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjZlZTk5N2Q4NjJhYTVhOGU0NzA0N2MzOWY4NjhjMGFjMjgwMDU3ZjRkMGFjMTA4ZGIxZWZiZjIzYTY5NTU2YyJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L28-L44",
+          "version": "repo-lines-v1:sha256:f3217862c56692cd5969ccdb7d8bd8ca2332e50fa6e3084162726f18e7ae443e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwNzRlNWVlNWU3MzZiMmQ0ZGMwZDYxNzg1YTczODBjMGVkYTc5ZTg3NjdmMzFhZjVjYWU4ZjFhMzBjYTUzZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY5NDE2ZTA5Zjc4YmEzMTZjMDMyNTY4MjEzYjg1NWVlNzU2ZTQxNTY1ZDkxOGYwOTUxOWM4MWZkNjIwZjQwNjAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ1ZjJiNmI1Yzg3ZDUyMDlkMDM4MzRjM2Q4Y2RiYjMwNWNkYmM1NDFmOGJiOTY5ZGI3YjE0MDJjZDMzOTlmZTAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkYjFiNzZlZTM3Y2Y1ZjgwNmUwZDZlZTJkYzlmMjNhOWFmZWFmNmEzYWI3MzZmMjA2ZDUzMDQ2OTg2ZTNlOTQifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L439-L442",
+          "version": "repo-lines-v1:sha256:0ff0b9edd394c5c69fd6d6fe64bb848bb63dcbdc6ac02e2b6b9cb93045f99007:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGFiNjdhZmMxZTgyNmUyNjRjNDhhNjFlMmYwMGI2NGU3NTkxNjRmMzVmZWY0ZTIxZjdhYjZjZWM5NWZjYzQ0YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjQyYjFiNmVlZDMyZGUxOTkwZTVhMWM3MGY5NzY5MDZkYzZjNGYwNDJhMDEzMjAwYzJhZGJiMWIzYWM1NzNjNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOThiOWMzMGMyYTBkODM3NWUxNGZlZjJiYzA2Njg1NjE5YTAzYzg4NjMyNzBhNWE5MDAyMzQ2NTYzNTU2YTAyOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGViNjg4ZGZkY2JkMDU1YjI1NjUzYjRjZjJiN2RkN2E4ZWQ2NGY2MTliNGEzNDQ2OTE5YjQ4NzEyYzkwNThjNiJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L878-L878",
+          "version": "repo-lines-v1:sha256:2975941d88912ef95f87f248706688d33cccee09ad1680611aba11b5ce8ddee2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjk3NTk0MWQ4ODkxMmVmOTVmODdmMjQ4NzA2Njg4ZDMzY2NjZWUwOWFkMTY4MDYxMWFiYTExYjVjZThkZGVlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjk3NTk0MWQ4ODkxMmVmOTVmODdmMjQ4NzA2Njg4ZDMzY2NjZWUwOWFkMTY4MDYxMWFiYTExYjVjZThkZGVlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzhlNjBlNWYxMmY1YzMzY2EzYzVkOWE1OTIxNWQ4NjRlMDI5ZGQxMWEwMWUxYzFmYjVkM2I3YWE5Njg3Y2NlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzlmN2RhZGIxYThjYzNmZmZmOTIxYzk3YmMyMTYwZWQ3YmE5NjBlODVmMGQ1NWE5ODY5NTk4MjJjODU0MzA2NiJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L932-L932",
+          "version": "repo-lines-v1:sha256:16b542babfcf88e96d43055e7963fd5845ccfef479ed07ee07c99b12e0e51db9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZiNTQyYmFiZmNmODhlOTZkNDMwNTVlNzk2M2ZkNTg0NWNjZmVmNDc5ZWQwN2VlMDdjOTliMTJlMGU1MWRiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZiNTQyYmFiZmNmODhlOTZkNDMwNTVlNzk2M2ZkNTg0NWNjZmVmNDc5ZWQwN2VlMDdjOTliMTJlMGU1MWRiOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWI1NGJmYWE4NGM4MGU4NDZlZGY4NGE0ZTIwZjhhOWRlZjc0MjJjOGUzNzFkYmNkNGY4NTczY2Y2ODBlNDI3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmFhMWRiNjI0MGY2OGM4ZTM1OGMyZWMyYTE0OWExZmYzMWRjYzBmYTZjM2NhNTkzYjg4MzQ4NzAzMTQ4MzU1MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_62852ecfecf1409fb4d40664dc68a6f2",
+      "statement": "The sidecar equivalency-data.json is written from the same classified course list as the HTML outputs and is a separate file; the public page fetches it at runtime, and validate_dataset.py reads it by default, so validation checks the base classification layer only.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1301-L1303",
+          "version": "repo-lines-v1:sha256:7a013c8bc96b905ca3c848a4dfca92eb2450f6753e1b9c915d62cfb5dbedf041:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE5ZWYwZjc4YzUxYjgyMjAwMTFhNzkzNjZjYmFkMzU4OWU3ODAzZGQ3NjVlZGU4OWZmM2I0NDYxYjUyOTk2OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWE1YjQ0MjRkMDQ3YjQxOTU0OTdlMWFlODBhYjE1NWI4ZGMyNTAzZTU4OTQxYmY4YzhjYjhmNzEzNWI1YzhlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjRlNjQ4ZmY3NDFlMGQ1ZjJiOTE5NDA4YzEzNGE5MDBlY2QzOTgzZWVmMmRlMDc3NGVmZWI3YzliOTJhYzEwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjhmOGJiMGVhMjRlMDZjMTAwZjY1MzI3MDU1ZmYwZDA1NjZjZjU5OTBmYzAwY2JlYzM0YTZmZmEzMjQ1OWVlOSJ9"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L35-L35",
+          "version": "repo-lines-v1:sha256:e68e93d49517b4e2d03fcbd642e0e6ea0e22d7f3e47a8bc19583058e28b75f37:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY4ZTkzZDQ5NTE3YjRlMmQwM2ZjYmQ2NDJlMGU2ZWEwZTIyZDdmM2U0N2E4YmMxOTU4MzA1OGUyOGI3NWYzNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY4ZTkzZDQ5NTE3YjRlMmQwM2ZjYmQ2NDJlMGU2ZWEwZTIyZDdmM2U0N2E4YmMxOTU4MzA1OGUyOGI3NWYzNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWM5ODgyYzg5NmIxMjQ2YTc1ZmU3NjI5NzA3ODViZGVkOThlYzRiNzRmMTg0N2U3YWI0NTIxNjE1YjdhNmFiNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzAzN2Y5ZDMzNTU3MzAwNWQ0YzJjZjY4N2RiZTNhNjZhNzhhNmU5ZWI1MWQ5MjUwYjhjNDJmZDJhODZkYTllMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_271b508249754ad6a4ff70a55b3081c6",
+      "statement": "effective(c) computes the viewer's values without changing the base record: it first looks up a decision by course_code|institution, then falls back to a decision whose applies_to includes all matched on common_code or code, and replaces credit types and HS credits only when the decision supplies override values.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L553-L554",
+          "version": "repo-lines-v1:sha256:f7862ab5d876c1cd13da6ae1c2f487ea3b80e17f0c3fc90ca0ec4e6cd1afa143:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDVjZDJhN2I4MDA1ZjI5MGU2MWZkNGVlMGFmMDk1MjVmZjNhNmEwYzU2OTVkY2RjOGZiZmRiYmMxY2IzYWFlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWQ1ODZhYjU1ZTBjOTdjZjNjMDhkODI4ZDJhZWEyODNjN2I3NGE5MDkxYjg1N2JkMDlkM2ZiNjE0YWFhZTc1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzE1MDMwYTljNGE1ZjRhMjM2MDdjY2E2NzI3MzI1YWY1YzRkYjUyZDM1ZDI2MGI4Y2I3NGRmNjc4ZThhMTFkZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDIwNDE0MzJkOTk4MTEwYTc4MWZiZWFmOGQzODhmOTBjNWViOGFlMWViZDg3NDY1OTViNWVlN2YwMWViODU2NiJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L691-L715",
+          "version": "repo-lines-v1:sha256:324f48fb086e9faf14b744eca044695a9848b6b959ae0b5342e13f1c03b9b8ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJjYmNkNTcwZTY5MjFkYzZlYTNmMzVmMWE5NGUyN2ZjOTI5YmQyY2I3Y2M3MGRhM2FhZmFjZDI5MzU4ODdiMDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwZmY0NGEyNTgwZDhjNmE0YmEwZTI0NzZhMjgzYjM2MTc0NmYzMjhlMzcyMzNjZGU0YmVlYzA0MzgwYzc1ZmQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA5NWRjOGQxNmU0ZGU4ZTc3ZWJjNDk2NDg0OTI4OTZiZjFjNDQ1NTU0NmQ5M2JmNTgzYTQwNjkxNWIwMzU0YjUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_37244be1f9dd4f5fae418ab2fc50a564",
+      "statement": "dropRedundantElective removes the Elective credit type whenever another credit type is present, matching the rule the validator enforces on base records.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L487-L497",
+          "version": "repo-lines-v1:sha256:067d0176e80c6f42446736781f1cfc4f7c76df2da233f69217353672d3aba473:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImVlNWNhNjcwMzI4OTE5NmIyODIxYzI0MDI0NmM4N2FhMmJiMjRiZWE2ZDc4ZGUxOTM1YmI5N2MzMmI4NTYxMDUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIwYjk4MjJkNWYzNzk4NzZhZjZiOTI4NTQxZmRmN2E4N2ZkNTc1OTAxYTNiY2M5ZTNhZTAyNWE2ZWEyZjJmZDQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhlNDNhOGE1ZmRlNDFmMWZiMzZkYTg4YjhlZDMzNjkxMDEzNTVkN2IzYzIxNmEyNTAwYzUyNGMxMWNhYzc3NzcifQ"
+        },
+        {
+          "resource": "repo://validate_dataset.py#L216-L224",
+          "version": "repo-lines-v1:sha256:4a6ff713a5ec7e64fca5dcd5dd3ca586ca5974ce3fd784b4e374dbfaa374bed9:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWZhNmZmY2NjNTYyYTJlYWM0ZTI2MzczNWQxY2QyZjgxMDExODg1MmY0ZDZlMmVhM2M5MGNmYTc4ZDRjNGE2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTZjMmRlZWZiZTlhY2Q1NzkxMGE1YWZjZjU0NWI4MmI0MDhkMDExNjdkNjFkMjY1MWZkNGJiNTNlOWI3MjM3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmM3OTE1ZWM4MGQxNjg5ZTRmOTVjZjZmMjNjODhiNjIwMzMzNjRkNWIzYTE0NWY0MDdjZWIyMzM5YzMwYWUxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzM1N2Y1YzZhZjc5MzA3YWQ3NWZlMzFmM2NhNTdhNGUyMzNiODg3ZjU3Mjc1N2Y5M2I4OTBhYmJmYWNkNzU1MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_addc0462d2b84531934a31c2b782c05f",
+      "statement": "fetchDecisions and postDecision use the Apps Script URL: fetchDecisions calls action=list, adding the k key parameter only when a key is stored in decisions mode, and each returned row is normalized, keyed by course_code|institution, indexed, and cached in localStorage; on failure the page keeps the cached copy.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L457-L459",
+          "version": "repo-lines-v1:sha256:c62e5cbf175ac0b5b41db4910c5b89f2c40e0cd2f0c03161c9cb9880e32beb56:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDk5N2NkMjdhYmU4YWI5NWE3ZDhmY2I2Y2FjODM4ZThkOWJhYTdmMmQ1ODEwODE2ZGEzODExNWIzZWJkNTAwOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTllOGU1NWUxNWVjNzU2MTNlYWZhMDMyMGQ2MzRhYWYzNTBlYTNhYmFiNjYzMmRhMzMxMzIzNTkxMDgzOTRhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWQ4N2QwNGU4ZDEyYjg0ZjkzYWZhNDU4ZWUyYWQ4ZmYxZDNiZTBmOWU2NDNhNjMzOGM2ODk4ZjJjYTA3ODUxZiJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L593-L608",
+          "version": "repo-lines-v1:sha256:2e5ea2d69c614b90e68f20786c71f47200c10f59a15a7d42d8fe0af5f6c49dff:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzZGVmOWEwNzAxN2ZkZjg1YzE3ZGIwYmY3YzRjYTg2MDI2NGExODE2ZmY1MGU3NmQxNDY5NDZhMGI0NmUxMWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE3NjRkZmM2YTEwN2E2OTdhZGNmZDg5NWFjY2I1ZTlkODJhZWRkODk5ZTBmMGJjOWNhODI1ZDY1YzkyY2EzYTIifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L623-L655",
+          "version": "repo-lines-v1:sha256:aaa8262d41f98016b331838d04e9cad53059d4dd3a234eda681e24df03237bc7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU3Y2M5NDllMjU5NDY0ODM2YmY4YjYxYWY5YWE0ODBlMGI0YTNhMDA3YjM0MGU5ZDE3YmM5ZWI0NDQ5ZGM2ZGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjVhOWQwYTg2MzIwMWNjNjA4MGVkOTJiODc5NGVjNDdjY2Q4NjBmYzIxOWQwYzRlMzQ4ODFiNTI4OTFiOWM3NzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmMDIwNDk4NzhiZjVlNDI2N2E2YmRlZmU4NWNjYWRmZjJhOGM2N2JhOTIwMzIxZDY5MDRiZjA3ZmMyMzM0NzAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7fc1a6cb5bab445893ad7ab9be11aa4f",
+      "statement": "postDecision sends a text/plain POST to the Apps Script URL with the serialized decision and key, avoiding a CORS preflight; a response reporting an unauthorized key clears the stored key, and a successful response's decision row replaces the local entry. When APPS_SCRIPT_URL is unset, saves persist only to the local cache and return offline.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L610-L612",
+          "version": "repo-lines-v1:sha256:29193e4ac7e35b1b3059689ad071c38decf023520b8a5eea00bdd7b3052461d3:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg1M2NiNjUyNmIwZTAwOWU4YmRjNDUxNWYzMjczMGNmNGUxNTQwOTQyN2I4NWE5M2JjMDVkOTNkMjYzZmEzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2IxZGQ4ODNjNjhhMTU5ZjE2MWRiOTg2ZjMxZDQ2MTdiMWE5ZTc1NzhmOGRkMDM1NzVlOGNjODM1NjQzZDE1ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTRlOWMwZmI4ZmU5YWJlMTMyMTI5NDgwODY4YzM1NGUxNjUzMTkxZGVlZGY4MTFiZDY0NjI3NjBjYWEyMjhiOSJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L657-L689",
+          "version": "repo-lines-v1:sha256:5351823cbbb7a0cf53ac3e5fcd1e9ff22f86a1bd6488b2bde7dcdc04860d11c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVkNTVlNjE3ZTA4YjFlYjcxYzhjZjU2ODkxNmMyNWNjYWZhYTU0NzkzYjMzNWJhNjFjYWJiNTc5N2Q1NDFlY2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjE5YjE4MzdmM2ZjYjNhN2ZhYTFlYjQyOThhNzI4ZGQ2YmMyZWVmNDY2YTJmYTI2MzI2ODMyZjQwYWZhMjJiZTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8ac259e2ba904b82b87637d59a7ab71b",
+      "statement": "normalizeDecision converts the pipe-delimited applies_to and override_credit_types strings into arrays and defaults a missing institution to tcc; postDecision converts arrays back into pipe-joined strings before sending.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L556-L578",
+          "version": "repo-lines-v1:sha256:514ee8983bcdb6d062a814970f4116bc332bcb8228da77528cc74abc76813338:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1M2RlYWVjMzEyNjQwYTIzZDZjZjE2NDIxNGExYzBkNTJkNjZmZTdkYWI3Y2FlNzI5ZWE3OTAwYzAyZDdlMzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNjNzliNzcwOTA0ZDhlMDNmMDE0MDQ0MDBlMDZhNGNlYWQ0ZTZiOTA4ZTNhZDE0YzYyMzBhZTkxMDI2MWIzZWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyOTY2ODI3NDA3ZmNhZDllYzIyOTdmMDEzMzY5Yzc0YjhjYWE5YTNjNWNiZDNjMWRjYzI3ZDc1OTVlZWU0MjYifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L657-L663",
+          "version": "repo-lines-v1:sha256:38f56d0fe28a4d2884d3ff22b24410c8db05b819f4db66a5bdec02232b7f8d4f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ1NWU2MTdlMDhiMWViNzFjOGNmNTY4OTE2YzI1Y2NhZmFhNTQ3OTNiMzM1YmE2MWNhYmI1Nzk3ZDU0MWVjYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDJhMmNiMjVhMTIyYjQ0MjIxYTYyMzRlYzY2MGE3YjVmYjdmOWJkZTdiM2I5ZTJiM2M1NTlhMGQ5NmZhYzczOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmI1ODBlOTY0ZjgzYTQ3M2Y0M2Q0NDM4NDYyOTQ5ZDY4YjU2MDBmZGE3ODdmMTYzNzQ1ZDAwZGU4OWNiZjM2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Q5NDIyYjFhYzVmNmNkMDI3NGVlM2JlZGZiZWFmZjMxYzMxYTdiZTZjMjgzZjBjYTQxOWY2NTc0ODEyZTk1NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2deda1b0e9f444f989c1631f8e04edba",
+      "statement": "Clearing a decision in the editor appends a pending row with no overrides and rationale (cleared) through postDecision and then removes the local entry for that course and institution, so the base classification applies again in the viewer.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1133-L1158",
+          "version": "repo-lines-v1:sha256:0b5d5bdcca80f8ca8aa4df87a43689922ca35db06298dd47a329fc45389fae63:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjEzY2NiOWJhOWFkMjY5ZDBkOTJlNTUzYjAxZWYzOTk0NjA5YzI1MTg4MWEzZjU2YTAwZDkwYjNhZTIxMjhmYzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjMyOGUzYmU3YWUyMTQ0YjZiNmI4NDlkMzA2ZTFmOGExZjg5NzdhYzVmNDI3OGY5OGMwYWI2ZTZiZWJlMTRmNzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjlkNjhlM2IzYWEyZGFmMDNkZWNlZjA1MjczNjhiMDdlN2EzZTc1YTlhNDNkNmMxNjE1YTAxYWY1MmQ3OTUxMGQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c2fd422611144d2ba136777ccb03c949",
+      "statement": "Decision markers, decision rationale, the Sub-100, CTE, and review badges, the decision editor, and the refresh button are rendered only when MODE is decisions; the public view hides them and shows effective values without revealing how a decision was made.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1191-L1192",
+          "version": "repo-lines-v1:sha256:4ea8d9770f329e99801cfaf23d3117947dce897e65f229080d8f84bbfc10eff7:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjAzOWY1ZmY0Yjg1Y2M1NDVkYTg5ZmMyZjYwODM2ZTNjMmI1NTYyNWY0OWVlOTM3ODkzMDkwM2Q3ZDY0NDljNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjAxZGJkNDI0YzdlYTc1MTk4MmVlODZmOTQwZWFkNDUxYmVmYjc4ODljN2IxY2IyZWNkMzJjZGY5ZDg5NzdiZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY0ODZjZTYzYzMxNjU1MzVkMjAxNTg1NTFjZjljMTQ2OThjMTlkMjY1ZmI1YzdjODIzMDQwY2Y1ZmQ0NWM2ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzYxZTgzOWY3MmRiMWU0N2FmYzMyMDgxNDFmNmQyNjM2ZjBhZjA0MTg3ZTVlZDU1YjFjNDNmN2I0M2E5ZWYyNyJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L753-L765",
+          "version": "repo-lines-v1:sha256:0078f067c51298afbdcddb80e4cf5b8a8c5283ba73a3cd6a65a324b132c58195:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllYjRiZjAxM2NhMGFhODIzN2MxODkyZTFkOTBmMjI0ZmEwYzgwYWY3NDlkYjY2MGMzYjU1MmM1NjYyZGVmNjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjY0ODc0NmVmZjQ4Nzk3YzU3NzE4NzUwNjlkNmE3MThmNzI4NTQ1YTYxN2I5MGNiZDg5YjU5YTJmNzYzNDE4MzkiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFlZDVkNDFiOGQ2ZjIxYzZkNzM2MDE5NDBkMTU4ZWE4NWMzMjM1ZTYxNmJkNjRkZTMzNzhjYmVjNGUzNWE4MDMifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L884-L898",
+          "version": "repo-lines-v1:sha256:f900841626de3556bd97a2305c65a2e931ebfb768f1e4b30bc01d2c88f75c69d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1MzgyOGJjYzhiZTMyZWIzMDEwNzNlMDlmOGZmMTJlZTYyYzljMDVlZWRmZmU0YzdiNTc1NDVmNTcxMzE5NGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjczODMyYjFmNDIxNDY1NWFmMDEyMDhlOTk4MDhiNmE1OWY4ZDA2Y2VkMDgwZmUzM2QzZGYwMjRmODVlODYzMGUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0ZmUwOGIwYTJmMGUyM2E5ZDhmNTRlOGY4ZGFlZjBkMmM1YzY3NjIzMGUxZmY2YmYxYTM2MTViMzEzYzYzNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdkZjhhYmM3ZjRmYTZiZDFmNmFkYjRkNDZlMWZjNjg5YjI0MmY3MmE1YjVlYmVkOWVkMzhlMTYwMTdkYzUxOTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0001e9bcf5a743be87fc36596c46cd4e",
+      "statement": "Pierce credit values are flagged as derived: creditsAreDerived matches the DERIVED-from-contact-hours review flag, and the derived label rendered beside the HS credit in both public and decider views carries the full flag text, including the lecture/10 + lab/20 + clinical/30 formula and the instruction to confirm with the college, as its tooltip.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L717-L729",
+          "version": "repo-lines-v1:sha256:abc8637759c5bf6260cceec7a1aed83de108d6200b56b4e7b60c46bb237220ed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0NDE1MjU5ZDYwYjY5YTcxNTJkNzFkYWNiZWY0Y2Y4ODFjOWY2MDVlMjJhOTUxZGRkMDAzNWM1MDk2Y2ZhM2QiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyMDQwZTA5NWE5NGUyYWRhNzRlNDIxZjM3MTg3NTFhOTFhODEwYmZkNjZmNDhmNGU5MzljN2I3NDgwZWI2NzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjljODMyOGYxMGFlODQzZDE3ZmNmMjZiNTkzODMyMTkyODVmMzhjODAxNGRiYzc1ZWIxMzg0MzZjZGIyNTAyMjEifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L864-L864",
+          "version": "repo-lines-v1:sha256:8f2ab8a48f3962ed45e1f9f3a75e6d293218617628c2b298e29558f0b5a81300:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYyYWI4YTQ4ZjM5NjJlZDQ1ZTFmOWYzYTc1ZTZkMjkzMjE4NjE3NjI4YzJiMjk4ZTI5NTU4ZjBiNWE4MTMwMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGYyYWI4YTQ4ZjM5NjJlZDQ1ZTFmOWYzYTc1ZTZkMjkzMjE4NjE3NjI4YzJiMjk4ZTI5NTU4ZjBiNWE4MTMwMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2JkZGEyOTJlYThkYTU0ZWM3OGM3NGZkZDg0ZDQ0NDQ4NjhiNDdhZGI1YWQ2YzRiNzcxNmM0NjRkZTk2MTU0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODJkZTU2MzI0NWRiMmJiMWE5ZDQxMDdjM2M5OTgxZDEyOWM0ODViY2VmNDZjZDUwMjJhZTY2ZmFlNGZhOTVmMiJ9"
+        },
+        {
+          "resource": "repo://parsers/base.py#L147-L155",
+          "version": "repo-lines-v1:sha256:8cd843ea5edb5b569fd5ad5dd9ca71b8652ec24ada7e848455c1d8aba344943a:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI1ZGFlZDRjMWY0NDA0ODdlZWMyMjY4YWRiYzMyYWFhOGM0OWQ2NDBlMjY3ODk4NjAzNzdmMGM5ODBhMzFmMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWZlNjAzODMzZDU5NWFmN2EyNGUyYzRmZmE4MDIwNWUzZGVkZGZmZjVkNTBkNWY3NjY0YWEwMDEzZGJiMTIzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFjNzc0ODhiMWI3ODU0NmMzZWRmNTUyZDk4MmM1MzkxOTczNjA0YTliMjk0NjM3ZDRhZmUxZTc2NTE5MGViZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2b04d912cbfe4fb5a8a4fa158b2cd42c",
+      "statement": "The decisions API key is prompted at run time and stored in localStorage rather than embedded in the generated HTML, and the client sends it only in decisions mode, so the public page never sends a key.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1235-L1235",
+          "version": "repo-lines-v1:sha256:656021bdfd7ad509dce9e11dc00e904100c5eab4365e1616d9f792a909f73196:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjU2MDIxYmRmZDdhZDUwOWRjZTllMTFkYzAwZTkwNDEwMGM1ZWFiNDM2NWUxNjE2ZDlmNzkyYTkwOWY3MzE5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjU2MDIxYmRmZDdhZDUwOWRjZTllMTFkYzAwZTkwNDEwMGM1ZWFiNDM2NWUxNjE2ZDlmNzkyYTkwOWY3MzE5NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjRhNzFmMTg3NzYxYmE1OGJiZjBhYTE5OGI2NGE2ZTgzNjBlMWZjMDNjMDY1MTBiYzM3MDI4NGZhYTAwMDUwZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzJmODEwZDMzYjRlNWY1YWU5MjQ2NTg1YzAyZjM4MzU5ZDQ2MjhhNzk3MzUzMDA5NmFmODEwYWZhZTMyMGMyMCJ9"
+        },
+        {
+          "resource": "repo://build_html.py#L452-L467",
+          "version": "repo-lines-v1:sha256:e866c1c41499d297c3776c9b2efd5ecceb9aac521467772ac0f76b4a579bc9d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU0YzhmOGM5MGViNjY5MzdhYWVlNjQzYzBlYTgxNzUxMDUzODU4MzcyNjVkNTkyOTg5MGYxN2RhNjI1YWM3OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBhMTZkOTMxNzE5NGEzM2QwZTg3YjEyZTM5ZGI5OTU4MTNkNGFlMjRjODVjZDliOGI1OThhNDExODcyZDFmZjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjODE2NGIwZjFkMjRlYzNkOTYwMjBkYTk1ZGVlYzlkYjRhMGZhMzE5NTcxYzUxMWYwNGM5YjRkMmIwOGMyMDcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_01ac05ede7734634b8b2d43cff513809",
+      "statement": "deploy.sh rebuilds the outputs, gates staging on validate_dataset.py unless SKIP_VALIDATE=1, and copies only ctc-psd-equivalency.html (as docs/index.html) and equivalency-data.json into docs/; it deliberately does not copy the decider tool because the repository is public.",
+      "evidence": [
+        {
+          "resource": "repo://deploy.sh#L18-L49",
+          "version": "repo-lines-v1:sha256:1ce597f8712f148606d86d19b9f04b584c96377f1ef270df1f35fc1614e79ec9:eyJzZWxlY3RlZExpbmVDb3VudCI6MzIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhNDhlNzVhYTU3MDBlZjEyMmUzOGUwMmYzN2NiYTU1MTFhNGM2Y2NlM2MwMTNkNmM3NGJhM2QwMGE1NTliMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiZmEyZTE3YmU3NDk5OTQwYmU1ZjJlNjk4MzkxZmVhNzI3ZmIxODYyN2IzMzhiY2NmMGMzNmUzNjMyMjMyY2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjExNTc2ZjVkOGE5MDA1MDZmMDZiNmZlZjViYjYwMGRhMzQ2OTJlZWRhN2ZmYmE4NGRhNzU2YmFjZTU5NTM4YmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc3MGEyZjBlNmM2YjdiMzFmOGZlZjUxNmRmY2ZkMTU0NDFkOGRjMzczYWY1NWM1YjI0OTA5NWEzYWJlOTg1YzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_c71aea1db8a644eb92329d53ac545bae",
+      "statement": "serve.sh serves the repository root with python3 -m http.server because the public viewer's sidecar fetch is blocked under file://; the decider tool is local-only and is opened through serve.sh at ctc-psd-decisions.html.",
+      "evidence": [
+        {
+          "resource": "repo://deploy.sh#L45-L49",
+          "version": "repo-lines-v1:sha256:394e3dec93900ea32e899c00941ae17000ee197810aa26ca9d3f3ba90ba82e70:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjgwYTA1NTY3OTY5ODI1ZTE3NGNlODY4NWUyNTRiOTBkOTcxOGM3ZjQ4M2M3N2ZkYzRhNzgyOGY4MmUxODU0MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGJmYTJlMTdiZTc0OTk5NDBiZTVmMmU2OTgzOTFmZWE3MjdmYjE4NjI3YjMzOGJjY2YwYzM2ZTM2MzIyMzJjZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWE0ZDNhN2U3Y2M3ZDI0Y2VkY2FlY2QwMDRmZTA2NjMyNjViZWNjMGEzNWMzYTUxYTEwMDcyMWU0N2FmYWMwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzcwYTJmMGU2YzZiN2IzMWY4ZmVmNTE2ZGZjZmQxNTQ0MWQ4ZGMzNzNhZjU1YzViMjQ5MDk1YTNhYmU5ODVjOCJ9"
+        },
+        {
+          "resource": "repo://serve.sh#L1-L17",
+          "version": "repo-lines-v1:sha256:0c212c2eb271480a9ebf1a3c7fcc291add5481c8694a5d2a0aee72649ddf6e95:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFkOTVmYzA0YTgwYzk1MmY0OWNlNDE4ODYyN2M1M2IwZmJlOGM0NDA0MWI5NTJkNTkyYWNkMWRlOTk4NjE0NjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0NDBkN2NlYzk1NmY3NGQ5MjIyYTVlY2QzNjQ4NDhiYjYzYjg3YTYyYjhhN2FiZDBiNjE2N2JkNjUzNDhmZmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d039080dd964499d9db3adec981f4e48",
+      "statement": "exportCSV exports the filtered rows with effective credit types and HS credits plus decision status, decider, date, and rationale columns, taken from the effective decision, so public exports carry whatever decision fields the list response returns.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1070-L1099",
+          "version": "repo-lines-v1:sha256:b9cc17d837e22698fb57fc6e0df8117a16c44ff1b3dd92e078723b6b7bc03259:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5YWM4NmNkNDc4ODAxZThhYjI5ZmFjM2RlZDQxZjc4ZmI0YzJiMGRmMzNmMjk3YzAxMTUxNTIxYmI1YTQ1YzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5NTc3YmY2ZTYyMTJkOGM4MjE1NjA3MTc4NzYxZWRkNmVmMmQ2NWJhZWNlMTgwMGM1M2U4Nzk1NTg0Mjc4ZTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e1ca5550e58148578e1fbafd27925140",
+      "statement": "fetchDecisions runs at boot in both modes and then every 30 seconds while the tab is visible when a backend is configured; in decisions mode the periodic refresh pauses while a row editor is open so unsaved input is not overwritten.",
+      "evidence": [
+        {
+          "resource": "repo://build_html.py#L1204-L1215",
+          "version": "repo-lines-v1:sha256:efb22ebd66f7aff55d71de8f76214f001741f25dcd0d847ba750474ba8869213:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViMWEzZWYwZDQ1ZDdiZDdhZDU0NDg1MjZkMzEwOWUyYzc4NjNkOGY4MjlkYjg5Y2MwMDA3MzcxN2M4YmVlYzAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjM0ZTc5YWI3OGNjOGMzNWE1NzJlMDQ2ODQ0ODI2ZTIzMDljZTEwMWVkZjllOWE2YzI0MzkyNzRhN2E1MWM2ZDYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllZjJiNjkzZWZlYjQ4NzZlNWVjNjc2ZjA1MGVmY2RkOTEzNWZlNzQ5OWVmNmY3MzA1Yjc1ODIxOTJhMTFjMzQifQ"
+        },
+        {
+          "resource": "repo://build_html.py#L1256-L1256",
+          "version": "repo-lines-v1:sha256:77ebdd1a941583c37f37c4b6259e9027df83b9f204780d72d5167531b75cb6d2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzdlYmRkMWE5NDE1ODNjMzdmMzdjNGI2MjU5ZTkwMjdkZjgzYjlmMjA0NzgwZDcyZDUxNjc1MzFiNzVjYjZkMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzdlYmRkMWE5NDE1ODNjMzdmMzdjNGI2MjU5ZTkwMjdkZjgzYjlmMjA0NzgwZDcyZDUxNjc1MzFiNzVjYjZkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjliZWFmYWE0Y2FhNWQ1NDVhMzZlZDg2YzViZjVjNzY4OTViODlmNDYxOTdlNGZiMzZjNTQ4YmVhMDZiN2NiMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzRlMjhhZTVkYTMzZDk2NDVhODZjNDFlZDYwZDE2ZGUyMjIwYTNjZmU2NjMyOWUwNWMyNDc2YjliODNmNzk0ZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-07T08:19:51.609Z"
+  }
+}
