@@ -123,3 +123,7 @@ git add docs/ && git commit -m "Deploy" && git push
 ## License
 
 Internal Peninsula School District tool. Not for redistribution.
+
+## Systems
+
+- CTC ↔ PSD Course Equivalency: atlas:node/88250849-9512-4cc7-b216-d4757e71caef (system record in Atlas)
