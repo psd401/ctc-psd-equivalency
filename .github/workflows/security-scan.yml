@@ -14,4 +14,4 @@ jobs:
   security-scan:
     permissions:
       contents: read
-    uses: PSD401/.github/.github/workflows/reusable-security-scan.yml@406c3d2a3881c95086e2b92981b95992e78344d8 # v1.21.0
+    uses: PSD401/.github/.github/workflows/reusable-security-scan.yml@498efc8d277028669f871439e34e0a1998e8e61c # v1.25.0
