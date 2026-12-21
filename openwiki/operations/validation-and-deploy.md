@@ -13,9 +13,6 @@ openwiki:
     - "deploy.sh aborts when validate_dataset.py exits non-zero unless SKIP_VALIDATE=1."
     - "Only docs/index.html, docs/equivalency-data.json and docs/.nojekyll are deployed; the decider tool never is."
   validation_commands: ["python validate_dataset.py", "python validate_dataset.py --strict"]
-verified:
-  - by: openwiki/0.7.2
-    at: 2026-12-07T08:19:51.609Z
 sources:
   - id: openwiki-source-a2f4abc06f837a45024baadd
     resource: repo://.github/workflows/claude-review.yml
