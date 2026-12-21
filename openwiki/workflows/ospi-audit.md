@@ -12,9 +12,6 @@ openwiki:
     - "Audit artifacts and per-course reasoning stay local and are never committed."
     - "Decisions are append-only; existing deliberate decisions are not overwritten."
   validation_commands: ["python audit_credit_type.py \"Health\" --dry-run"]
-verified:
-  - by: openwiki/0.7.2
-    at: 2026-12-07T08:19:51.609Z
 sources:
   - id: openwiki-source-e119253b3c3737247dc63f2a
     resource: repo://.openwikiignore

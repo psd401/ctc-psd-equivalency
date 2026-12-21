@@ -7,9 +7,6 @@ openwiki:
   roles: [repository]
   source_paths: [README.md, PIPELINE.md, build_dataset.py, classify_courses.py, build_html.py, validate_dataset.py, parsers/__init__.py]
   validation_commands: ["python validate_dataset.py"]
-verified:
-  - by: openwiki/0.7.2
-    at: 2026-12-07T08:19:51.609Z
 sources:
   - id: openwiki-source-e119253b3c3737247dc63f2a
     resource: repo://.openwikiignore
