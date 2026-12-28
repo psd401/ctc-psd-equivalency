@@ -25,6 +25,9 @@ sources:
   - id: openwiki-source-374b3cc49daeedc423bd4b75
     resource: repo://validate_dataset.py
 generated: { by: "openwiki/0.7.2", at: "2026-12-07T08:19:51.609Z" }
+verified:
+  - by: openwiki/0.7.2
+    at: 2026-12-07T08:19:51.609Z
 ---
 
 # CTC to PSD Course Equivalency - quickstart

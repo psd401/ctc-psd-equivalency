@@ -14,6 +14,8 @@ openwiki:
     - "Only docs/index.html, docs/equivalency-data.json and docs/.nojekyll are deployed; the decider tool never is."
   validation_commands: ["python validate_dataset.py", "python validate_dataset.py --strict"]
 sources:
+  - id: openwiki-source-79b37831c9c81206da1d88ec
+    resource: repo://.github/dependabot.yml
   - id: openwiki-source-a2f4abc06f837a45024baadd
     resource: repo://.github/workflows/claude-review.yml
   - id: openwiki-source-0767dcdcf3570ba72e794f9b
@@ -30,7 +32,10 @@ sources:
     resource: repo://serve.sh
   - id: openwiki-source-374b3cc49daeedc423bd4b75
     resource: repo://validate_dataset.py
-generated: { by: "openwiki/0.7.2", at: "2026-12-07T08:19:51.609Z" }
+generated: { by: "openwiki/0.9.0", at: "2026-12-28T08:17:31.903Z" }
+verified:
+  - by: openwiki/0.9.0
+    at: 2026-12-28T08:17:31.903Z
 ---
 
 # Dataset validation, deploy and CI
@@ -97,13 +102,28 @@ The script runs under `set -euo pipefail` and does the following in order:
 
 ## GitHub Actions (`.github/workflows/`)
 
-The repository's workflows are thin callers of reusable workflows maintained in the organisation's `.github` repository. They do not validate data: none of them runs `validate_dataset.py` or `build_html.py`. Validation is a local pre-deploy step.
+Every workflow in this repository is a thin caller. Each one declares its own triggers and permissions, then `uses:` a reusable workflow in the organisation's `PSD401/.github` repository, pinned to a full commit SHA with a version comment. In this checkout, `security-scan`, `openwiki-update` and `dependabot-auto-merge` pin v1.25.0, and `claude-review` pins v1.28.4. The workflows do not validate data: none of them runs `validate_dataset.py` or `build_html.py`. Validation is a local pre-deploy step.
 
-- `security-scan.yml`: runs the organisation's reusable security scan on pull requests, pushes to `main`, a weekly schedule and manual dispatch.
-- `openwiki-update.yml`: regenerates this OpenWiki through the organisation's reusable OpenWiki workflow on pushes to `main`, a weekly schedule and manual dispatch. Do not hand-edit generated wiki pages (see `AGENTS.md`).
-- `claude-review.yml`: runs an AI pull-request review through the organisation's reusable review workflow when a pull request is opened, updated, marked ready or reopened. It skips Dependabot-authored pull requests.
-- `dependabot-auto-merge.yml`: for Dependabot pull requests only, enables squash auto-merge on those that qualify under the organisation's dependency policy. Other Dependabot pull requests wait for a person.
-- `.github/dependabot.yml` (not a workflow): weekly Dependabot updates for the `github-actions` ecosystem with a 7-day cooldown, which keeps the pinned workflow references current.
+```mermaid
+flowchart LR
+  PR["pull_request"] --> SS["security-scan"]
+  PR --> CR["claude-review, not dependabot"]
+  PR --> DA["dependabot-auto-merge, dependabot only"]
+  PUSH["push to main"] --> SS
+  PUSH --> OW["openwiki-update"]
+  C9["cron Monday 09:00"] --> SS
+  C8["cron Monday 08:00"] --> OW
+  MAN["workflow_dispatch"] --> SS
+  MAN --> OW
+```
+
+Caption: which triggers start each workflow; `claude-review` and `dependabot-auto-merge` are both pull-request triggered, with opposite actor filters.
+
+- `security-scan.yml`: runs the organisation's reusable security scan on `pull_request`, on pushes to `main`, on a weekly cron (Monday 09:00) and on `workflow_dispatch`. Its top-level and job-level permissions are both `contents: read`.
+- `openwiki-update.yml`: runs on `workflow_dispatch`, on pushes to `main` and on a weekly cron (Monday 08:00), and calls the reusable OpenWiki workflow with `base_branch: main`. The job requires `contents: write` (the caller must grant it, because the org default token is read-only) and `pull-requests: write`. It forwards `BEDROCK_API_KEY` and `PSD_AUTOMATION_APP_PRIVATE_KEY`. A single workflow-level concurrency group, `openwiki`, uses `cancel-in-progress: true`, so queued merges do not each start a full regeneration and only the latest run's output survives. This page is produced by that job, so hand edits to generated pages are overwritten.
+- `claude-review.yml`: triggers on `pull_request` with types `opened`, `synchronize`, `ready_for_review` and `reopened`. The job is skipped when the actor is `dependabot[bot]`, because Dependabot cannot read the `BEDROCK_API_KEY` Actions secret. It grants `pull-requests: write` (the reusable workflow posts the review), `contents: read` and `issues: read`, and forwards `BEDROCK_API_KEY`.
+- `dependabot-auto-merge.yml`: triggers on `pull_request`, and the job runs only when the pull request author is `dependabot[bot]`. Top-level permissions are empty (`{}`); the job grants `contents: write` and `pull-requests: write`. It calls the reusable auto-merge workflow with `merge_method: squash` and `psd_reusable_pins: true`. Under the organisation policy it enables squash auto-merge for patch updates to development dependencies and for patch or minor bumps of the shared PSD401/.github workflows; GitHub merges once the required checks pass. Other Dependabot pull requests wait for a person.
+- `.github/dependabot.yml` (not a workflow): weekly Dependabot updates for the `github-actions` ecosystem with a 7-day default cooldown. The `exclude` entry `PSD401/.github/*` makes the organisation's own reusable workflows skip the cooldown; the source comment records this as "Decided (a staff member, 2026-12-17)". The schedule keeps the SHA-pinned workflow references current.
 
 ## Narrow validation recipe
 
